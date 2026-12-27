@@ -60,7 +60,8 @@ body.entry-open .lang-corner{display:none}
   linear-gradient(118deg, rgba(255,255,255,.55) 0%, rgba(255,255,255,0) 34%),
   repeating-linear-gradient(135deg, rgba(255,255,255,.16) 0 18px, rgba(255,255,255,0) 18px 42px);
   pointer-events:none}
-.hero img{position:absolute;left:0;right:0;top:18px;width:100%;height:calc(100% - 250px);object-fit:contain;object-position:center 46%;background:transparent;filter:drop-shadow(0 22px 28px rgba(4,48,64,.35));transition:opacity .35s ease}
+.hero img{position:absolute;left:0;right:0;top:18px;width:100%;height:calc(100% - 250px);object-fit:contain;object-position:center 46%;background:transparent;filter:drop-shadow(0 22px 28px rgba(4,48,64,.35));opacity:0;transition:opacity .4s ease}
+.hero img.on{opacity:1}
 .hero .veil{position:absolute;left:0;right:0;bottom:0;height:250px;background:linear-gradient(180deg,rgba(8,120,150,0),rgba(6,78,102,.72) 46%,rgba(4,52,70,.94))}
 .hero-name{position:absolute;left:18px;top:18px;z-index:2;margin:0;padding:7px 12px;border-radius:999px;background:rgba(4,40,54,.78);color:#fff;font-size:12px;font-weight:800;letter-spacing:.04em}
 .hero-copy{position:relative;z-index:1;padding:28px 18px 32px;max-width:960px;margin:0 auto;width:100%}
@@ -221,7 +222,8 @@ body.entry-open .lang-corner{display:none}
 
 <main>
   <section class="hero" id="view-models">
-    <img id="heroImg" alt="Superbike" />
+    <img id="heroImg" class="on" alt="Ducati Panigale V4" src="images/hero/ducati-panigale-v4.png" />
+    <img id="heroImgB" alt="" />
     <p class="hero-name" id="heroName">Ducati Panigale V4</p>
     <div class="veil"></div>
     <div class="hero-copy">
@@ -1039,19 +1041,65 @@ body.entry-open .lang-corner{display:none}
 
   const heroIds = ["ducati-panigale-v4", "kawasaki-ninja-h2", "kawasaki-ninja-zx-10r", "suzuki-gsx-r1000r", "suzuki-hayabusa", "ducati-panigale-v4-r", "ducati-streetfighter-v4", "ktm-990-rc-r"];
   const heroPool = heroIds.map((id) => BIKES.find((c) => c.id === id)).filter(Boolean);
+  const heroShots = heroPool.map((bike) => ({
+    name: bike.name,
+    src: "images/hero/" + bike.id + ".png",
+    fallback: bike.img
+  }));
+  const heroFrontStart = document.getElementById("heroImg");
+  const heroBackStart = document.getElementById("heroImgB");
+  let heroFront = heroFrontStart;
+  let heroBack = heroBackStart;
   let hi = 0;
-  function showHero(index) {
-    const bike = heroPool[index];
-    if (!bike) return;
-    document.getElementById("heroImg").src = bike.img;
-    document.getElementById("heroImg").alt = bike.name;
-    document.getElementById("heroName").textContent = bike.name;
+  let heroBusy = false;
+  function heroSrc(shot) {
+    return shot.src;
   }
-  if (heroPool.length) showHero(0);
-  if (heroPool.length > 1) {
+  function loadHero(img, shot) {
+    return new Promise((resolve) => {
+      const finish = (ok) => {
+        img.onload = null;
+        img.onerror = null;
+        resolve(ok);
+      };
+      img.onload = () => finish(img.naturalWidth > 0);
+      img.onerror = () => {
+        if (img.getAttribute("src") !== shot.fallback) img.src = shot.fallback;
+        else finish(false);
+      };
+      if (img.getAttribute("src") === heroSrc(shot) && img.complete && img.naturalWidth > 0) finish(true);
+      else img.src = heroSrc(shot);
+    });
+  }
+  async function showHero(index) {
+    const shot = heroShots[index];
+    if (!shot || !heroBack || heroBusy) return;
+    heroBusy = true;
+    const ok = await loadHero(heroBack, shot);
+    if (ok) {
+      heroBack.alt = shot.name;
+      heroBack.classList.add("on");
+      if (heroFront) heroFront.classList.remove("on");
+      const swap = heroFront;
+      heroFront = heroBack;
+      heroBack = swap;
+      document.getElementById("heroName").textContent = shot.name;
+      hi = index;
+    }
+    heroBusy = false;
+  }
+  heroShots.forEach((shot) => {
+    const pre = new Image();
+    pre.src = shot.src;
+  });
+  if (heroShots.length) {
+    heroFrontStart.alt = heroShots[0].name;
+    document.getElementById("heroName").textContent = heroShots[0].name;
+  }
+  if (heroShots.length > 1) {
     setInterval(() => {
-      hi = (hi + 1) % heroPool.length;
-      showHero(hi);
+      if (heroBusy || document.hidden) return;
+      showHero((hi + 1) % heroShots.length);
     }, 3000);
   }
 })();
