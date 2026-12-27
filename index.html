@@ -35,6 +35,7 @@ a{color:inherit;text-decoration:none}
 .btn-lux{background:var(--race)!important;color:#041016!important;font-weight:800}
 .lang{position:relative}
 .lang-corner{position:fixed;top:12px;right:12px;z-index:70}
+body.entry-open .lang-corner{display:none}
 .lang-btn{
   display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid rgba(92,225,255,.35);
   background:rgba(8,14,20,.86);color:var(--ice);padding:6px 10px;border-radius:999px;cursor:pointer;font-size:12px;font-weight:750;
@@ -53,9 +54,15 @@ a{color:inherit;text-decoration:none}
 .lang-item{display:flex;justify-content:space-between;gap:8px;width:100%;border:0;background:transparent;color:var(--ice);padding:9px 12px;cursor:pointer;text-align:left;font-size:13px}
 .lang-item:hover{background:var(--race-soft)}
 .lang-item .code{font-size:10px;font-weight:800;color:#041016;background:var(--race);padding:2px 6px;border-radius:6px}
-.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:radial-gradient(120% 80% at 50% 20%,#1a1f27 0%,var(--asphalt) 62%)}
-.hero img{position:absolute;left:0;right:0;top:0;width:100%;height:calc(100% - 220px);object-fit:contain;object-position:center 42%;background:transparent}
-.hero .veil{position:absolute;left:0;right:0;bottom:0;height:250px;background:linear-gradient(180deg,rgba(7,8,10,0),rgba(7,8,10,.88) 48%,rgba(7,8,10,.98))}
+.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:
+  radial-gradient(circle at 50% 34%, #ffffff 0%, #b9f7ff 24%, #3ad7f2 52%, #0b86ad 100%)}
+.hero::before{content:"";position:absolute;inset:0;background:
+  linear-gradient(118deg, rgba(255,255,255,.55) 0%, rgba(255,255,255,0) 34%),
+  repeating-linear-gradient(135deg, rgba(255,255,255,.16) 0 18px, rgba(255,255,255,0) 18px 42px);
+  pointer-events:none}
+.hero img{position:absolute;left:0;right:0;top:18px;width:100%;height:calc(100% - 250px);object-fit:contain;object-position:center 46%;background:transparent;filter:drop-shadow(0 22px 28px rgba(4,48,64,.35));transition:opacity .35s ease}
+.hero .veil{position:absolute;left:0;right:0;bottom:0;height:250px;background:linear-gradient(180deg,rgba(8,120,150,0),rgba(6,78,102,.72) 46%,rgba(4,52,70,.94))}
+.hero-name{position:absolute;left:18px;top:18px;z-index:2;margin:0;padding:7px 12px;border-radius:999px;background:rgba(4,40,54,.78);color:#fff;font-size:12px;font-weight:800;letter-spacing:.04em}
 .hero-copy{position:relative;z-index:1;padding:28px 18px 32px;max-width:960px;margin:0 auto;width:100%}
 .hero h1{margin:8px 0 10px;font-size:clamp(2.2rem,6vw,4rem);letter-spacing:-.04em;font-weight:800}
 .hero p{margin:0;max-width:540px;color:rgba(244,246,248,.82)}
@@ -180,7 +187,7 @@ a{color:inherit;text-decoration:none}
   .search{flex-direction:column}
   .search button{width:100%}
   .hero{min-height:640px}
-  .hero img{height:calc(100% - 236px)}
+  .hero img{height:calc(100% - 268px);top:28px}
   .pack-grid{grid-template-columns:1fr}
   .ads{grid-template-columns:1fr}
   .grid{grid-template-columns:1fr}
@@ -215,10 +222,11 @@ a{color:inherit;text-decoration:none}
 <main>
   <section class="hero" id="view-models">
     <img id="heroImg" alt="Superbike" />
+    <p class="hero-name" id="heroName">Ducati Panigale V4</p>
     <div class="veil"></div>
     <div class="hero-copy">
       <div class="brand-sub">MOTORSPORT · 71 HEAVY MOTORCYCLES</div>
-      <h1>Motor<span style="color:var(--lux)">sport</span></h1>
+      <h1>Motor<span style="color:#fff">sport</span></h1>
       <p data-i18n="heroSub">Global superbike intelligence · USD pricing · dealer WhatsApp.</p>
       <div class="search">
         <input id="q" data-i18n-ph="search" placeholder="Search brand or model…" />
@@ -988,12 +996,14 @@ a{color:inherit;text-decoration:none}
   [eExp, eUse, eBody, eFocus].forEach((el) => el.addEventListener("change", validateEntry));
   function openEntry() {
     if (entry) entry.classList.add("show");
+    document.body.classList.add("entry-open");
   }
   try { localStorage.removeItem(KEY_DONE); } catch (_) {}
   window.setTimeout(openEntry, DELAY);
   eSave.addEventListener("click", () => {
     if (eSave.disabled) return;
     entry.classList.remove("show");
+    document.body.classList.remove("entry-open");
     toast("Preferences saved");
   });
 
@@ -1027,15 +1037,22 @@ a{color:inherit;text-decoration:none}
     console.info("[Motorsport geo]", geo.country || "unknown", "→ locale", locale, "→ market", marketId, safariBlocked ? "· safari-gate" : "· iphone-safari", geo.fromGeo ? "(ip)" : "(fallback)");
   });
 
-  const heroIds = ["ducati-panigale-v4", "kawasaki-ninja-zx-10r", "ducati-panigale-v4-r", "kawasaki-ninja-h2", "ducati-streetfighter-v4"];
+  const heroIds = ["ducati-panigale-v4", "kawasaki-ninja-h2", "kawasaki-ninja-zx-10r", "suzuki-gsx-r1000r", "suzuki-hayabusa", "ducati-panigale-v4-r", "ducati-streetfighter-v4", "ktm-990-rc-r"];
   const heroPool = heroIds.map((id) => BIKES.find((c) => c.id === id)).filter(Boolean);
   let hi = 0;
-  if (heroPool.length) document.getElementById("heroImg").src = heroPool[0].img;
+  function showHero(index) {
+    const bike = heroPool[index];
+    if (!bike) return;
+    document.getElementById("heroImg").src = bike.img;
+    document.getElementById("heroImg").alt = bike.name;
+    document.getElementById("heroName").textContent = bike.name;
+  }
+  if (heroPool.length) showHero(0);
   if (heroPool.length > 1) {
     setInterval(() => {
       hi = (hi + 1) % heroPool.length;
-      document.getElementById("heroImg").src = heroPool[hi].img;
-    }, 4500);
+      showHero(hi);
+    }, 3000);
   }
 })();
 </script>
