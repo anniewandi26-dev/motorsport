@@ -1,0 +1,21 @@
+[
+  {"id":"honda-gold-wing-tour","name":"Gold Wing Tour","path":"/motorcycle/touring/gold-wing-tour","usd":29700},
+  {"id":"honda-gold-wing","name":"Gold Wing","path":"/motorcycle/touring/gold-wing","usd":25700},
+  {"id":"honda-nt1100","name":"NT1100 DCT","path":"/motorcycle/touring/nt1100","usd":11999},
+  {"id":"honda-fury","name":"Fury","path":"/motorcycle/cruiser/fury","usd":11499},
+  {"id":"honda-shadow-phantom","name":"Shadow Phantom","path":"/motorcycle/cruiser/shadow-phantom","usd":8699},
+  {"id":"honda-rebel-1100t","name":"Rebel 1100T","path":"/motorcycle/cruiser/rebel-1100t","usd":10899},
+  {"id":"honda-rebel-1100","name":"Rebel 1100","path":"/motorcycle/cruiser/rebel-1100","usd":9699},
+  {"id":"honda-cbr1000rr-r-fireblade-sp","name":"CBR1000RR-R Fireblade SP","path":"/motorcycle/supersport/cbr1000rr-r-fireblade-sp","usd":28999},
+  {"id":"honda-cbr1000rr","name":"CBR1000RR","path":"/motorcycle/supersport/cbr1000rr","usd":17099},
+  {"id":"honda-cbr600rr","name":"CBR600RR","path":"/motorcycle/supersport/cbr600rr","usd":11499},
+  {"id":"honda-cbr650r","name":"CBR650R E-Clutch","path":"/motorcycle/sport/cbr650r","usd":9199},
+  {"id":"honda-cb1000-hornet-sp","name":"CB1000 Hornet SP","path":"/motorcycle/standard/cb1000-hornet-sp","usd":10999},
+  {"id":"honda-cb1000f","name":"CB1000F","path":"/motorcycle/standard/cb1000f","usd":10599},
+  {"id":"honda-cb750-hornet","name":"CB750 Hornet E-Clutch","path":"/motorcycle/standard/cb750-hornet","usd":7999},
+  {"id":"honda-cb650r","name":"CB650R E-Clutch","path":"/motorcycle/standard/cb650r","usd":8699},
+  {"id":"honda-africa-twin","name":"Africa Twin","path":"/motorcycle/adventure/africa-twin","usd":15199},
+  {"id":"honda-transalp","name":"Transalp E-Clutch","path":"/motorcycle/adventure/transalp","usd":10199},
+  {"id":"honda-nc750x","name":"NC750X DCT","path":"/motorcycle/adventure/nc750x","usd":9499},
+  {"id":"honda-xr650l","name":"XR650L","path":"/motorcycle/dual-sport/xr650l","usd":6999}
+]

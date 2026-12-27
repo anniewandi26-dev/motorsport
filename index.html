@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Motorsport · Heavy Motorcycle Platform (71 models)</title>
+<style>
+:root{
+  --ink:#12151a;--cream:#f4efe6;--lux:#c9a227;--white:#fff;--line:rgba(18,21,26,.12);--muted:#66707c;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{font-family:"Segoe UI",system-ui,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--cream)}
+button,input,select{font:inherit}
+a{color:inherit;text-decoration:none}
+.header{
+  position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  padding:12px 16px;backdrop-filter:blur(10px);
+  background:rgba(244,239,230,.96);color:var(--ink);border-bottom:1px solid var(--line);
+}
+.header.solid{background:rgba(244,239,230,.98);color:var(--ink);border-bottom:1px solid var(--line)}
+.logo{width:42px;height:42px;border-radius:10px;background:var(--ink);color:var(--lux);display:grid;place-items:center;font-weight:800;border:1px solid rgba(201,162,39,.45)}
+.brand-name{font-weight:700;font-size:17px}.brand-name span{color:var(--lux)}
+.brand-sub{font-size:9px;letter-spacing:.08em;color:var(--lux);font-weight:700}
+.nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto;align-items:center}
+.nav a,.nav button{
+  border:0;background:transparent;color:inherit;padding:7px 10px;border-radius:10px;font-weight:650;font-size:12px;cursor:pointer;opacity:.92
+}
+.nav a:hover,.nav button:hover{background:rgba(255,255,255,.12)}
+.header .nav a:hover,.header .nav button:hover,.header.solid .nav a:hover,.header.solid .nav button:hover{background:rgba(18,21,26,.06)}
+.btn-lux{background:var(--lux)!important;color:var(--ink)!important;font-weight:800}
+.lang{position:relative}
+.lang-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);padding:6px 10px;border-radius:10px;cursor:pointer;font-size:12px;font-weight:650
+}
+.header.solid .lang-btn{border-color:var(--line);background:#fff;color:var(--ink)}
+.lang-panel{
+  display:none;position:absolute;right:0;top:calc(100% + 8px);width:min(20rem,calc(100vw - 1.5rem));
+  max-height:70vh;overflow:auto;background:#fff;color:var(--ink);border:1px solid var(--line);
+  border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.2);z-index:50
+}
+.lang-panel.open{display:block}
+.lang-panel .lp-h{padding:10px 12px;border-bottom:1px solid var(--line);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lang-panel input{width:100%;border:0;border-bottom:1px solid var(--line);padding:10px 12px;outline:0}
+.lang-region{padding:8px 12px 4px;font-size:10px;font-weight:800;color:var(--lux);letter-spacing:.06em;text-transform:uppercase}
+.lang-item{display:flex;justify-content:space-between;gap:8px;width:100%;border:0;background:transparent;padding:9px 12px;cursor:pointer;text-align:left;font-size:13px}
+.lang-item:hover{background:rgba(201,162,39,.12)}
+.lang-item .code{font-size:10px;font-weight:800;color:var(--lux);background:rgba(201,162,39,.12);padding:2px 6px;border-radius:6px}
+.hero{position:relative;min-height:72vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#111}
+.hero img{position:absolute;left:0;right:0;top:0;width:100%;height:calc(100% - 250px);object-fit:contain;object-position:center;background:#111}
+.hero .veil{position:absolute;left:0;right:0;bottom:0;height:280px;background:linear-gradient(180deg,rgba(16,19,24,0),rgba(16,19,24,.92) 46%,rgba(16,19,24,.98))}
+.hero-copy{position:relative;z-index:1;padding:28px 18px 36px;max-width:960px;margin:0 auto;width:100%;text-shadow:0 2px 16px rgba(0,0,0,.55)}
+.hero h1{margin:8px 0 10px;font-size:clamp(2rem,5.5vw,3.6rem);letter-spacing:-.03em}
+.hero p{margin:0;max-width:540px;color:rgba(255,255,255,.85)}
+.search{margin-top:16px;display:flex;gap:8px;flex-wrap:wrap;background:rgba(255,255,255,.96);border-radius:14px;padding:8px;max-width:640px}
+.search input{flex:1;min-width:160px;border:0;outline:0;padding:12px 14px;border-radius:10px;color:var(--ink)}
+.search button{border:0;border-radius:10px;padding:12px 16px;background:var(--lux);color:var(--ink);font-weight:800;cursor:pointer}
+.marquee{display:flex;gap:24px;overflow:auto;padding:14px 18px;background:#fff;border-bottom:1px solid var(--line);font-weight:700;letter-spacing:.04em;color:var(--muted);font-size:11px;text-transform:uppercase;scrollbar-width:none}
+.marquee::-webkit-scrollbar{display:none}
+.marquee span{white-space:nowrap}
+.wrap{max-width:1240px;margin:0 auto;padding:18px 14px 80px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:700;cursor:pointer}
+.chip.on{border-color:var(--lux);background:rgba(201,162,39,.15);color:var(--ink)}
+.section-h{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:4px 0 14px;flex-wrap:wrap}
+.section-h h2{margin:0;font-size:1.3rem}
+.section-h p{margin:0;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 10px 28px rgba(18,21,26,.05);cursor:pointer}
+.card-media{aspect-ratio:16/10;background:#14171c;overflow:hidden;position:relative}
+.card-media img{width:100%;height:100%;object-fit:contain;display:block;padding:8px;transition:transform .4s}
+.card:hover img{transform:scale(1.04)}
+.shot-count{position:absolute;right:8px;bottom:8px;background:rgba(18,21,26,.78);color:#fff;font-size:10px;font-weight:800;padding:3px 7px;border-radius:999px}
+.card-body{padding:11px 12px 13px}
+.pill{display:inline-block;font-size:10px;font-weight:800;color:var(--lux);margin-bottom:3px;text-transform:uppercase;letter-spacing:.04em}
+.card h3{margin:0 0 3px;font-size:14px}
+.price{margin:0 0 8px;color:var(--muted);font-size:12px}
+.ghost{border:1px solid var(--line);background:#fff;border-radius:10px;padding:7px 9px;cursor:pointer;font-weight:650;font-size:12px}
+.ghost:hover{border-color:var(--lux)}
+.panel{display:none;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:10px}
+.panel.show{display:block}
+.panel h2{margin:0 0 8px}
+.panel p{color:var(--muted)}
+.field{margin:12px 0}
+.field label{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--lux);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:11px 13px;background:#fff;outline:none}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--lux);box-shadow:0 0 0 4px rgba(201,162,39,.18)}
+.footer{padding:24px 14px;text-align:center;color:var(--muted);font-size:12px;border-top:1px solid var(--line);background:#fff}
+.overlay{position:fixed;inset:0;z-index:60;background:rgba(18,21,26,.55);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:14px;overflow:auto}
+.overlay.show{display:flex}
+.safari-gate{position:fixed;inset:0;z-index:100;background:rgba(18,21,26,.72);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:16px}
+.safari-gate.show{display:flex}
+.safari-card{
+  width:min(440px,100%);background:linear-gradient(165deg,#fff 0%,var(--cream) 100%);
+  border-radius:20px;border:1px solid rgba(201,162,39,.45);box-shadow:0 28px 70px rgba(0,0,0,.4);
+  overflow:hidden;color:var(--ink)
+}
+.safari-card .sh{background:var(--ink);color:#fff;padding:18px 18px 16px}
+.safari-card .sh .eyebrow{margin:0;color:var(--lux);font-size:11px;letter-spacing:.2em;font-weight:800;text-transform:uppercase}
+.safari-card .sh h2{margin:10px 0 0;font-size:1.35rem;letter-spacing:-.02em;color:#fff}
+.safari-card .sb{padding:18px}
+.safari-card .sb .body{margin:0 0 12px;font-size:15px;line-height:1.55;color:var(--ink);font-weight:600}
+.safari-card .sb .note{margin:0 0 16px;font-size:12px;line-height:1.5;color:var(--muted);opacity:.75}
+.safari-card .cta{width:100%;border:0;border-radius:12px;padding:14px;background:var(--lux);color:var(--ink);font-weight:800;cursor:pointer;font-size:15px}
+.safari-card .cta:active{transform:scale(.99)}
+.safari-card .hint{margin:10px 0 0;font-size:11px;color:var(--muted);text-align:center;line-height:1.4}
+.modal{width:min(520px,100%);max-height:min(92vh,880px);display:flex;flex-direction:column;background:#fff;border-radius:18px;overflow:hidden;border:1px solid rgba(201,162,39,.35);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.modal-h{background:var(--ink);color:#fff;padding:16px 18px}
+.modal-h .eyebrow{color:var(--lux);font-size:11px;letter-spacing:.22em;font-weight:700;text-transform:uppercase;margin:0}
+.modal-h h2{margin:8px 0 4px;font-size:1.3rem}
+.modal-h p{margin:0;color:rgba(255,255,255,.7);font-size:13px}
+.modal-b{padding:14px 18px;overflow:auto;flex:1}
+.modal-f{padding:12px 18px;border-top:1px solid var(--line);background:#f7f3ea}
+.btn-main{width:100%;border:0;border-radius:12px;padding:13px;background:var(--lux);color:var(--ink);font-weight:800;cursor:pointer}
+.btn-main:disabled{opacity:.4;cursor:not-allowed}
+.hint{text-align:center;font-size:11px;color:var(--muted);margin:8px 0 0}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 16px;border-radius:12px;z-index:80;display:none}
+.toast.show{display:block}
+.pack-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pack{border:1px solid var(--line);border-radius:12px;padding:10px;cursor:pointer;font-size:13px;font-weight:650}
+.pack.on{border-color:var(--lux);background:rgba(201,162,39,.12)}
+.detail{display:none;position:fixed;inset:0;z-index:55;background:rgba(18,21,26,.6);align-items:center;justify-content:center;padding:14px}
+.detail.show{display:flex}
+.detail-box{width:min(860px,100%);background:#fff;border-radius:18px;overflow:hidden;max-height:92vh;display:flex;flex-direction:column}
+.detail-media{aspect-ratio:16/9;background:#111;position:relative}
+.detail-media img{width:100%;height:100%;object-fit:contain;background:#111}
+.gal-nav{position:absolute;top:50%;transform:translateY(-50%);border:0;background:rgba(18,21,26,.55);color:#fff;width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:18px}
+.gal-prev{left:10px}.gal-next{right:10px}
+.thumbs{display:flex;gap:6px;padding:8px;overflow:auto;background:#111}
+.thumbs img{width:84px;height:56px;object-fit:contain;background:#1a1d22;border-radius:6px;opacity:.65;cursor:pointer;border:2px solid transparent}
+.thumbs img.on{opacity:1;border-color:var(--lux)}
+.detail-body{padding:16px;overflow:auto}
+.ads{
+  display:grid;grid-template-columns:1.4fr .8fr;gap:12px;margin:0 0 16px
+}
+.ad-main,.ad-side{
+  position:relative;overflow:hidden;border-radius:18px;min-height:180px;background:#111;color:#fff;cursor:pointer
+}
+.ad-main img,.ad-side img{width:100%;height:100%;object-fit:contain;display:block;filter:brightness(.92);min-height:180px;background:#111}
+.ad-copy{position:absolute;left:14px;right:14px;bottom:12px}
+.ad-copy .kicker{color:var(--lux);font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.ad-copy h3{margin:4px 0 0;font-size:1.15rem}
+.ad-copy p{margin:4px 0 0;color:rgba(255,255,255,.82);font-size:12px}
+@media (max-width:720px){
+  .header{padding:10px 12px;gap:8px}
+  .nav{width:100%;margin-left:0;gap:2px}
+  .nav a,.nav button{padding:6px 8px;font-size:11px}
+  .hero{min-height:640px}
+  .hero img{height:calc(100% - 280px)}
+  .pack-grid{grid-template-columns:1fr}
+  .ads{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="header" id="header">
+  <div class="logo">MS</div>
+  <div>
+    <div class="brand-name">Motor<span>sport</span></div>
+    <div class="brand-sub">100% OFFICIAL DATA VERIFIED</div>
+  </div>
+  <nav class="nav">
+    <button type="button" data-view="models" data-i18n="models">Models</button>
+    <button type="button" data-view="launches" data-i18n="launches">Launches</button>
+    <button type="button" data-view="finance" data-i18n="finance">Finance</button>
+    <a href="#dealers" target="_blank" rel="noopener" id="linkDealers" data-i18n="dealers">Dealers</a>
+    <button type="button" data-view="tradein" data-i18n="tradein">Trade-in</button>
+    <a href="#vouchers" target="_blank" rel="noopener" id="linkVouchers" data-i18n="vouchers">Vouchers</a>
+    <a class="btn-lux" href="#subscribe" target="_blank" rel="noopener" id="linkSubscribe" data-i18n="subscribe">Subscribe</a>
+    <div class="lang" id="marketWrap">
+      <button type="button" class="lang-btn" id="marketBtn" aria-haspopup="listbox">
+        <span id="marketLabel">United States</span><span class="code" id="marketCur" style="font-size:10px;font-weight:800;opacity:.85">USD</span>
+      </button>
+      <div class="lang-panel" id="marketPanel" role="listbox">
+        <div class="lp-h" data-i18n="market">Market · currency</div>
+        <div id="marketList"></div>
+      </div>
+    </div>
+    <div class="lang" id="langWrap">
+      <button type="button" class="lang-btn" id="langBtn" aria-haspopup="listbox">
+        <span id="langLabel">English</span><span class="code" id="langShort" style="font-size:10px;font-weight:800;opacity:.85">EN</span>
+      </button>
+      <div class="lang-panel" id="langPanel" role="listbox">
+        <div class="lp-h" data-i18n="language">Language · 36</div>
+        <input id="langQ" placeholder="Search language…" />
+        <div id="langList"></div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="view-models">
+    <img id="heroImg" alt="Superbike" />
+    <div class="veil"></div>
+    <div class="hero-copy">
+      <div class="brand-sub">MOTORSPORT · 71 HEAVY MOTORCYCLES</div>
+      <h1>Motor<span style="color:var(--lux)">sport</span></h1>
+      <p data-i18n="heroSub">Global superbike intelligence · USD pricing · dealer WhatsApp · vouchers.</p>
+      <div class="search">
+        <input id="q" data-i18n-ph="search" placeholder="Search brand or model…" />
+        <button type="button" id="browseBtn" data-i18n="browse">Browse models →</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" id="brandRow"></div>
+
+  <div class="wrap" id="boardWrap">
+    <div class="ads" id="adStrip"></div>
+    <div class="section-h" id="sectionHead">
+      <div>
+        <h2 data-i18n="latest">Latest models</h2>
+        <p><span data-i18n="board">Full board</span> · <span id="countLabel">71 models</span></p>
+      </div>
+    </div>
+    <div class="filters" id="filters">
+      <button type="button" class="chip on" data-tier="">All</button>
+      <button type="button" class="chip" data-tier="value" data-i18n="filterValue">Value</button>
+      <button type="button" class="chip" data-tier="premium" data-i18n="filterPremium">Premium</button>
+      <button type="button" class="chip" data-tier="superbike" data-i18n="filterSuper">Superbike</button>
+      <button type="button" class="chip on" data-market="">All markets</button>
+      <button type="button" class="chip" data-market="malaysia" data-i18n="marketMy">Malaysia</button>
+      <button type="button" class="chip" data-market="international" data-i18n="marketIntl">International</button>
+    </div>
+    <div class="grid" id="cars"></div>
+
+    <section class="panel" id="view-launches">
+      <h2 data-i18n="launches">Launches</h2>
+      <p data-i18n="launchHint">Launch board — featured superbikes from the full catalog.</p>
+      <div class="grid" id="launchGrid" style="margin-top:12px"></div>
+    </section>
+
+    <section class="panel" id="view-finance">
+      <h2 data-i18n="finance">Finance</h2>
+      <p>Estimate monthly payment (demo).</p>
+      <div class="field"><label>Motorcycle</label><select id="finCar"></select></div>
+      <div class="field"><label>Down payment %</label><input id="finDown" type="number" value="20" /></div>
+      <div class="field"><label>Term (months)</label><input id="finTerm" type="number" value="48" /></div>
+      <button class="btn-main" type="button" id="finCalc">Estimate</button>
+      <p id="finOut" style="margin-top:12px;font-weight:800"></p>
+    </section>
+
+    <section class="panel" id="view-tradein">
+      <h2 data-i18n="tradein">Trade-in</h2>
+      <div class="field"><label>Brand</label><input id="tBrand" placeholder="Yamaha" /></div>
+      <div class="field"><label>Model</label><input id="tModel" placeholder="YZF-R1" /></div>
+      <div class="field"><label>Year</label><input id="tYear" placeholder="2020" /></div>
+      <button class="btn-main" type="button" id="tradeBtn">Get estimate</button>
+    </section>
+
+    <section class="panel" id="view-dealers">
+      <h2 data-i18n="dealers">Dealers</h2>
+      <p>Leave details — we help ask the local dealer (demo).</p>
+      <div class="field"><label>Name</label><input id="dName" placeholder="e.g. Amir" /></div>
+      <div class="field"><label>WhatsApp</label><input id="dPhone" placeholder="+1…" /></div>
+      <div class="field"><label>Question</label><textarea id="dQ" rows="3" placeholder="Your question"></textarea></div>
+      <button class="btn-main" type="button" id="dSend">Send</button>
+    </section>
+
+    <section class="panel" id="view-vouchers">
+      <h2 data-i18n="vouchers">My vouchers</h2>
+      <p id="voucherList" data-i18n="noVoucher">No vouchers yet — complete preferences to claim.</p>
+    </section>
+
+    <section class="panel" id="view-subscribe">
+      <h2 data-i18n="subscribe">Subscribe updates</h2>
+      <div class="field"><label>Email</label><input id="subEmail" type="email" placeholder="name@company.com" /></div>
+      <button class="btn-main" type="button" id="subBtn">Subscribe</button>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">Motorsport Full Platform Sample · 71 heavy motorcycles · 36 languages · USD pricing</footer>
+
+<div class="safari-gate" id="safariGate" role="alertdialog" aria-modal="true" aria-labelledby="safariTitle">
+  <div class="safari-card">
+    <div class="sh">
+      <p class="eyebrow" id="safariEyebrow">Safari recommended</p>
+      <h2 id="safariTitle">Open this page in Safari</h2>
+    </div>
+    <div class="sb">
+      <p class="body" id="safariBody">Using Safari to open this page gives smoother controls and a richer, more colourful viewing experience.</p>
+      <p class="note" id="safariNote">After you open this page in Safari, the site runs normally. This notice stays hidden in Safari.</p>
+      <button type="button" class="cta" id="safariCta">Open with Safari</button>
+      <p class="hint" id="safariHint">If Safari does not open automatically, copy the link and paste it into Safari.</p>
+    </div>
+  </div>
+</div>
+
+<div class="detail" id="detail">
+  <div class="detail-box">
+    <div class="detail-media">
+      <img id="detailImg" alt="" />
+      <button type="button" class="gal-nav gal-prev" id="galPrev" aria-label="Previous photo">‹</button>
+      <button type="button" class="gal-nav gal-next" id="galNext" aria-label="Next photo">›</button>
+    </div>
+    <div class="thumbs" id="detailThumbs"></div>
+    <div class="detail-body">
+      <p class="pill" id="detailTier"></p>
+      <h2 id="detailName" style="margin:0 0 6px"></h2>
+      <p id="detailPrice" style="margin:0 0 10px;font-weight:700"></p>
+      <p id="detailMeta" style="color:var(--muted);font-size:13px"></p>
+      <button class="btn-main" type="button" id="detailAsk" style="margin-top:12px" data-i18n="ask">Ask dealer</button>
+      <button class="ghost" type="button" id="detailClose" style="width:100%;margin-top:8px">Close</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="entryOverlay" role="dialog" aria-modal="true">
+  <div class="modal">
+    <div class="modal-h">
+      <p class="eyebrow">✦ MOTORSPORT</p>
+      <h2 data-i18n="entryTitle">What should we call you?</h2>
+      <p data-i18n="entryHint">Quick preferences so we can tailor the board.</p>
+    </div>
+    <div class="modal-b">
+      <div class="field"><label>Name (optional)</label><input id="eName" placeholder="e.g. Alex" data-i18n-ph="entryNamePh" /></div>
+      <div class="field"><label>Timeline</label>
+        <select id="eRole">
+          <option value="">When do you plan to decide?</option>
+          <option value="this-month">This month</option>
+          <option value="1-3">In 1–3 months</option>
+          <option value="3-6">In 3–6 months</option>
+          <option value="research">Just researching</option>
+          <option value="replace">Replacing current bike</option>
+          <option value="browse">No timeline yet</option>
+        </select>
+      </div>
+      <div class="field"><label>Budget</label>
+        <select id="eBudget">
+          <option value="">Comfortable budget?</option>
+          <option value="8">$6,000 – $12,000</option>
+          <option value="12">$12,000 – $22,000</option>
+          <option value="22">$22,000 – $40,000</option>
+          <option value="40">$40,000+</option>
+          <option value="flex">Flexible</option>
+        </select>
+      </div>
+      <div class="field"><label>Style</label>
+        <select id="eBody">
+          <option value="">Bike style?</option>
+          <option value="super">Supersport</option>
+          <option value="naked">Naked / streetfighter</option>
+          <option value="hyper">Hyperbike</option>
+          <option value="cafe">Café / neo-retro</option>
+          <option value="any">Open to all</option>
+        </select>
+      </div>
+      <div class="field"><label>Powertrain</label>
+        <select id="ePower">
+          <option value="">Powertrain?</option>
+          <option value="petrol">Petrol</option>
+          <option value="supercharged">Supercharged</option>
+          <option value="ev">Electric</option>
+          <option value="perf">Track superbike</option>
+          <option value="any">Open to all</option>
+        </select>
+      </div>
+    </div>
+    <div class="modal-f">
+      <button class="btn-main" type="button" id="eSave" disabled data-i18n="save">Save & continue →</button>
+      <p class="hint">Required once — then you can keep using the site.</p>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="promoOverlay" role="dialog" aria-modal="true">
+  <div class="modal">
+    <div class="modal-h">
+      <p class="eyebrow">LIMITED OFFERS</p>
+      <h2 data-i18n="promoTitle">Claim Cashback & promo pack</h2>
+      <p>Pick exactly 3 offers for the pack. Cashback can be claimed on its own.</p>
+    </div>
+    <div class="modal-b">
+      <div class="field"><label>$3000 OEM Cashback</label>
+        <button class="btn-main" type="button" id="claimCash" style="margin-top:6px" data-i18n="cash">Claim Cashback</button>
+      </div>
+      <p style="font-weight:800;margin:8px 0" data-i18n="packPick">Promo pack — select 3</p>
+      <div class="pack-grid" id="packs">
+        <div class="pack" data-id="finance">0% / low finance</div>
+        <div class="pack" data-id="tradein">Trade-in bonus</div>
+        <div class="pack" data-id="service">Service package</div>
+        <div class="pack" data-id="gear">Riding gear credit</div>
+        <div class="pack" data-id="gift">Welcome gift</div>
+        <div class="pack" data-id="parts">OEM parts credit</div>
+      </div>
+      <p class="hint" id="packCount">Selected 0/3</p>
+      <button class="btn-main" type="button" id="claimPack" disabled style="margin-top:10px" data-i18n="claimPack">Claim pack</button>
+      <button class="ghost" type="button" id="promoLater" style="width:100%;margin-top:8px" data-i18n="done">Done — view vouchers</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(async function () {
+  const [LOCALES, UI_BASE, MARKETS, SAFARI_UI, BIKES_RAW] = await Promise.all([
+    fetch("data/locales.json").then((r) => r.json()),
+    fetch("data/ui.json").then((r) => r.json()),
+    fetch("data/markets.json").then((r) => r.json()),
+    fetch("data/safari_ui.json").then((r) => r.json()),
+    fetch("data/bikes.json").then((r) => r.json()),
+  ]);
+
+  const FX = { USD:1, GBP:0.782334, EUR:0.934272, AUD:1.534458, CNY:6.6887, SGD:1.299118, THB:33.898845, IDR:18428.689482, MYR:4.158757 };
+  const MOTOR = {
+    en: { heroSub:"Global superbike intelligence · USD pricing · dealer WhatsApp · vouchers.", search:"Search brand or model…", browse:"Browse superbikes →", filterSuper:"Superbike", launchHint:"Launch board — featured superbikes from the full catalog.", entryNamePh:"e.g. Alex" },
+    "zh-CN": { heroSub:"全球超级摩托情报 · 美金报价 · 经销商 WhatsApp · 优惠券。", search:"搜索品牌或车型…", browse:"进入摩托库 →", filterSuper:"超级摩托", launchHint:"发布看板 — 从完整车型库精选超级摩托。", entryNamePh:"例如：小明" },
+    "zh-TW": { heroSub:"全球超級摩托情報 · 美金報價 · 經銷商 WhatsApp · 優惠券。", search:"搜尋品牌或車型…", browse:"進入摩托庫 →", filterSuper:"超級摩托", launchHint:"發表看板 — 從完整車型庫精選超級摩托。", entryNamePh:"例如：小明" },
+    ms: { heroSub:"Intel superbike global · harga USD · WhatsApp dealer · baucar.", search:"Cari jenama atau model…", browse:"Lihat superbike →", filterSuper:"Superbike", launchHint:"Papan pelancaran — superbike terpilih.", entryNamePh:"cth. Amir" },
+    ja: { heroSub:"グローバル・スーパーバイク情報 · USD価格 · ディーラーWhatsApp · バウチャー。", search:"ブランドまたは車種を検索…", browse:"モデルを見る →", filterSuper:"スーパーバイク", launchHint:"発売ボード — 注目スーパーバイク。", entryNamePh:"例：たろう" },
+    ko: { heroSub:"글로벌 슈퍼바이크 정보 · USD 가격 · 딜러 WhatsApp · 바우처.", search:"브랜드 또는 모델 검색…", browse:"모델 보기 →", filterSuper:"슈퍼바이크", launchHint:"출시 보드 — 주요 슈퍼바이크.", entryNamePh:"예: 민수" }
+  };
+
+  const UI = {};
+  Object.keys(UI_BASE).forEach((code) => {
+    UI[code] = Object.assign({}, UI_BASE[code], MOTOR[code] || MOTOR.en);
+    if (!MOTOR[code]) UI[code].filterSuper = UI[code].filterSuper === "Supercar" ? "Superbike" : (UI[code].filterSuper || "Superbike");
+  });
+
+  function photosOf(bike) {
+    const files = Array.isArray(bike.gallery) && bike.gallery.length ? bike.gallery : [];
+    if (files.length) return files.map((name) => "images/" + bike.id + "/" + name);
+    const n = bike.photos || 6;
+    const list = [];
+    for (let i = 1; i <= n; i++) list.push("images/" + bike.id + "/" + i + ".jpg");
+    return list;
+  }
+
+  const BIKES = BIKES_RAW.map((b) => {
+    const photos = photosOf(b);
+    return Object.assign({}, b, { photos: photos, img: photos[0] });
+  });
+
+  const KEY_DONE = "motorsport.full.entry.v3";
+  const KEY_VOUCHERS = "motorsport.full.vouchers.v3";
+  const KEY_GEO = "motorsport.full.geoLocale.v10";
+  const KEY_MARKET = "motorsport.full.market.v9";
+  const DELAY = 10000;
+  const params = new URLSearchParams(location.search);
+  if (params.has("entry") || params.has("restart")) {
+    localStorage.removeItem(KEY_DONE);
+    localStorage.removeItem(KEY_VOUCHERS);
+    history.replaceState(null, "", location.pathname + location.hash);
+  }
+  if (params.has("geo") || params.has("resetgeo")) {
+    localStorage.removeItem(KEY_GEO);
+    localStorage.removeItem(KEY_MARKET);
+  }
+
+  const COUNTRY_TO_LOCALE = {
+    US:"en",GB:"en",AU:"en",NZ:"en",IE:"en",CA:"en",SG:"en",ZA:"en",NG:"en",GH:"en",KE:"en",
+    TZ:"sw",UG:"sw",RW:"sw",IN:"hi",PK:"ur",BD:"bn",LK:"ta",AF:"fa",IR:"fa",IL:"he",
+    BR:"pt",PT:"pt",AO:"pt",MZ:"pt",ID:"id",MY:"ms",BN:"ms",PH:"fil",TH:"th",VN:"vi",
+    JP:"ja",KR:"ko",CN:"zh-CN",TW:"zh-TW",HK:"zh-TW",MO:"zh-TW",
+    DE:"de",AT:"de",CH:"de",LI:"de",FR:"fr",BE:"fr",LU:"fr",MC:"fr",
+    ES:"es",MX:"es",AR:"es",CL:"es",CO:"es",PE:"es",IT:"it",NL:"nl",PL:"pl",
+    RU:"ru",BY:"ru",KZ:"ru",UA:"uk",TR:"tr",
+    SA:"ar",AE:"ar",EG:"ar",IQ:"ar",JO:"ar",KW:"ar",QA:"ar",BH:"ar",OM:"ar",MA:"ar",DZ:"ar",TN:"ar",
+    SE:"sv",DK:"da",NO:"no",FI:"fi",CZ:"cs",RO:"ro",MD:"ro",HU:"hu",GR:"el",CY:"el"
+  };
+  const MARKET_IDS = new Set(MARKETS.map((m) => m.id));
+  function mapCountryToMarket(cc) {
+    const c = String(cc || "").toUpperCase();
+    if (MARKET_IDS.has(c)) return c;
+    const eu = new Set(["AT","CH","NL","BE","LU","PL","CZ","SK","HU","RO","BG","HR","SI","EE","LV","LT","FI","SE","DK","IE","PT","ES","GR"]);
+    if (eu.has(c)) return "DE";
+    if (c === "NZ") return "AU";
+    if (c === "CA" || c === "MX") return "US";
+    if (c === "HK" || c === "TW" || c === "MO") return "CN";
+    if (c === "BN") return "SG";
+    if (c === "JP" || c === "KR" || c === "PH" || c === "VN") return "SG";
+    return "US";
+  }
+
+  let locale = "en";
+  let marketId = "US";
+  let tier = "";
+  let boardMarket = "";
+  let query = "";
+
+  function ui() { return UI[locale] || UI.en; }
+  function safariUi() { return SAFARI_UI[locale] || SAFARI_UI.en; }
+  function marketMeta() { return MARKETS.find((m) => m.id === marketId) || MARKETS[0]; }
+  function formatUsd(n) { return "$" + Number(n).toLocaleString("en-US"); }
+  function priceOf(bike) {
+    const mm = marketMeta();
+    const usd = formatUsd(bike.usd);
+    if (mm.currency === "USD") return "from " + usd + " USD";
+    const rate = FX[mm.currency] || 1;
+    const local = Math.round(bike.usd * rate);
+    return "from " + usd + " USD · " + mm.symbol + local.toLocaleString("en-US");
+  }
+
+  function isIPhoneSafari() {
+    const ua = navigator.userAgent || "";
+    if (!/iPhone/i.test(ua)) return false;
+    if (/CriOS|FxiOS|EdgiOS|OPiOS|DuckDuckGo|YaBrowser|Chrome|Firefox|Edg/i.test(ua)) return false;
+    if (!/Safari/i.test(ua)) return false;
+    if (/(WebView|wv)/i.test(ua)) return false;
+    if (window.navigator.standalone === true) return true;
+    return true;
+  }
+  function safariHandoffUrl() {
+    try {
+      const u = new URL(location.href);
+      const proto = u.protocol === "http:" ? "x-safari-http:" : "x-safari-https:";
+      return proto + "//" + u.host + u.pathname + u.search + u.hash;
+    } catch {
+      return location.href;
+    }
+  }
+  function openWithSafari() {
+    const href = location.href;
+    const handoff = safariHandoffUrl();
+    const ua = navigator.userAgent || "";
+    const isAppleMobile = /iPhone|iPad|iPod/i.test(ua);
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(href).catch(function () {});
+      }
+    } catch (_) {}
+    if (isAppleMobile) {
+      location.href = handoff;
+      window.setTimeout(function () {
+        try { window.open(href, "_blank"); } catch (_) {}
+      }, 800);
+      return;
+    }
+    try {
+      const a = document.createElement("a");
+      a.href = handoff;
+      a.style.display = "none";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    } catch (_) {}
+    toast(safariUi().hint || "Open this link in Safari");
+  }
+  function applySafariI18n() {
+    const s = safariUi();
+    const map = {
+      safariEyebrow: s.eyebrow,
+      safariTitle: s.title,
+      safariBody: s.body,
+      safariNote: s.note,
+      safariCta: s.cta,
+      safariHint: s.hint,
+    };
+    Object.keys(map).forEach(function (id) {
+      const el = document.getElementById(id);
+      if (el) el.textContent = map[id];
+    });
+  }
+  function showSafariGate() {
+    const gate = document.getElementById("safariGate");
+    if (!gate) return;
+    applySafariI18n();
+    gate.classList.add("show");
+    document.documentElement.style.overflow = "hidden";
+  }
+  function bootSafariGate() {
+    if (isIPhoneSafari()) {
+      document.getElementById("safariGate").classList.remove("show");
+      document.documentElement.style.overflow = "";
+      return false;
+    }
+    showSafariGate();
+    if (/iPhone|iPad|iPod/i.test(navigator.userAgent || "")) {
+      try {
+        const iframe = document.createElement("iframe");
+        iframe.style.display = "none";
+        iframe.src = safariHandoffUrl();
+        document.body.appendChild(iframe);
+        window.setTimeout(function () { try { iframe.remove(); } catch (_) {} }, 1500);
+      } catch (_) {}
+    }
+    return true;
+  }
+
+  async function fetchJsonCountry(url, ms, pick) {
+    const ctrl = new AbortController();
+    const t = setTimeout(() => ctrl.abort(), ms);
+    try {
+      const res = await fetch(url, { signal: ctrl.signal });
+      clearTimeout(t);
+      if (!res.ok) return null;
+      const data = await res.json();
+      const code = String(pick(data) || "").toUpperCase();
+      return /^[A-Z]{2}$/.test(code) ? code : null;
+    } catch { clearTimeout(t); return null; }
+  }
+  async function fetchTextCountry(url, ms) {
+    const ctrl = new AbortController();
+    const t = setTimeout(() => ctrl.abort(), ms);
+    try {
+      const res = await fetch(url, { signal: ctrl.signal });
+      clearTimeout(t);
+      if (!res.ok) return null;
+      const text = (await res.text()).trim().toUpperCase().replace(/[^A-Z]/g, "").slice(0, 2);
+      return text.length === 2 ? text : null;
+    } catch { clearTimeout(t); return null; }
+  }
+  async function detectGeoFromIp() {
+    let cc =
+      (await fetchJsonCountry("https://ipapi.co/json/", 3500, (d) => d.country_code)) ||
+      (await fetchTextCountry("https://ipapi.co/country_code/", 2500)) ||
+      (await fetchJsonCountry("https://api.country.is/", 2500, (d) => d.country)) ||
+      (await fetchJsonCountry("https://ipwho.is/", 2500, (d) => d.country_code));
+    if (!cc) return { locale: "en", marketId: "US", fromGeo: false, country: null };
+    const nextLocale = COUNTRY_TO_LOCALE[cc] || "en";
+    const nextMarket = mapCountryToMarket(cc);
+    localStorage.setItem(KEY_GEO, nextLocale);
+    localStorage.setItem(KEY_MARKET, nextMarket);
+    return { locale: nextLocale, marketId: nextMarket, fromGeo: true, country: cc };
+  }
+
+  function applyI18n() {
+    const u = ui();
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const k = el.getAttribute("data-i18n");
+      if (u[k]) el.textContent = u[k];
+    });
+    document.querySelectorAll("[data-i18n-ph]").forEach((el) => {
+      const k = el.getAttribute("data-i18n-ph");
+      if (u[k]) el.setAttribute("placeholder", u[k]);
+    });
+    const meta = LOCALES.find((l) => l.code === locale);
+    document.getElementById("langLabel").textContent = meta ? meta.native : locale;
+    document.getElementById("langShort").textContent = meta ? meta.short : locale;
+    const mm = marketMeta();
+    document.getElementById("marketLabel").textContent = mm.nativeName || mm.name;
+    document.getElementById("marketCur").textContent = mm.currency;
+    document.getElementById("dPhone").placeholder = (mm.dial || "+") + " …";
+    document.documentElement.lang = locale;
+    document.documentElement.dir = meta && meta.dir === "rtl" ? "rtl" : "ltr";
+    const fAll = document.getElementById("filters").querySelector('[data-tier=""]');
+    const mAll = document.getElementById("filters").querySelector('[data-market=""]');
+    if (fAll) fAll.textContent = u.filterAll || "All";
+    if (mAll) mAll.textContent = u.marketAll || "All markets";
+    applySafariI18n();
+  }
+
+  function toast(msg) {
+    const el = document.getElementById("toast");
+    el.textContent = msg;
+    el.classList.add("show");
+    setTimeout(() => el.classList.remove("show"), 2200);
+  }
+
+  const langBtn = document.getElementById("langBtn");
+  const langPanel = document.getElementById("langPanel");
+  const langList = document.getElementById("langList");
+  const langQ = document.getElementById("langQ");
+  const marketBtn = document.getElementById("marketBtn");
+  const marketPanel = document.getElementById("marketPanel");
+  const marketList = document.getElementById("marketList");
+  langBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    marketPanel.classList.remove("open");
+    langPanel.classList.toggle("open");
+  });
+  marketBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    langPanel.classList.remove("open");
+    marketPanel.classList.toggle("open");
+  });
+  document.addEventListener("click", (e) => {
+    if (!document.getElementById("langWrap").contains(e.target)) langPanel.classList.remove("open");
+    if (!document.getElementById("marketWrap").contains(e.target)) marketPanel.classList.remove("open");
+  });
+
+  function renderLangList() {
+    const q = (langQ.value || "").trim().toLowerCase();
+    const filtered = LOCALES.filter((l) =>
+      !q ||
+      (l.native || "").toLowerCase().includes(q) ||
+      (l.label || "").toLowerCase().includes(q) ||
+      (l.code || "").toLowerCase().includes(q) ||
+      (l.short || "").toLowerCase().includes(q) ||
+      (l.region || "").toLowerCase().includes(q)
+    );
+    const groups = new Map();
+    filtered.forEach((l) => {
+      if (!groups.has(l.region)) groups.set(l.region, []);
+      groups.get(l.region).push(l);
+    });
+    langList.innerHTML = "";
+    for (const [region, list] of groups) {
+      const h = document.createElement("div");
+      h.className = "lang-region";
+      h.textContent = region;
+      langList.appendChild(h);
+      list.forEach((l) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "lang-item";
+        b.innerHTML = "<span>" + l.native + (locale === l.code ? " ✓" : "") + "</span><span class='code'>" + l.short + "</span>";
+        b.addEventListener("click", () => {
+          locale = l.code;
+          langPanel.classList.remove("open");
+          applyI18n();
+          renderCars();
+          toast(l.native);
+        });
+        langList.appendChild(b);
+      });
+    }
+  }
+  function renderMarketList() {
+    marketList.innerHTML = "";
+    MARKETS.forEach((m) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "lang-item";
+      b.innerHTML = "<span>" + m.nativeName + (marketId === m.id ? " ✓" : "") + "</span><span class='code'>" + m.currency + "</span>";
+      b.addEventListener("click", () => {
+        marketId = m.id;
+        marketPanel.classList.remove("open");
+        applyI18n();
+        renderCars();
+        renderFinanceOptions();
+        toast(m.currency + " · " + m.name);
+      });
+      marketList.appendChild(b);
+    });
+  }
+  langQ.addEventListener("input", renderLangList);
+  renderLangList();
+  renderMarketList();
+
+  const brands = [...new Set(BIKES.map((c) => c.brand))].sort();
+  document.getElementById("brandRow").innerHTML = brands.map((b) => "<span>" + b + "</span>").join("");
+
+  function renderFinanceOptions() {
+    const finCar = document.getElementById("finCar");
+    finCar.innerHTML = BIKES.map((c) => "<option value='" + c.id + "'>" + c.name + " · " + priceOf(c) + "</option>").join("");
+  }
+  renderFinanceOptions();
+
+  function cardHtml(c) {
+    const p = priceOf(c);
+    return (
+      '<article class="card" data-id="' + c.id + '" data-tier="' + c.tier + '" data-market="' + c.market + '">' +
+      '<div class="card-media"><img src="' + c.img + '" alt="' + c.name + '" loading="lazy" onerror="this.style.opacity=.25" /><span class="shot-count">' + c.photos.length + ' photos</span></div>' +
+      '<div class="card-body">' +
+      '<span class="pill">' + c.tier + " · " + c.brand + "</span>" +
+      "<h3>" + c.name + "</h3>" +
+      '<p class="price">' + p + "</p>" +
+      '<button type="button" class="ghost" data-open="' + c.id + '">Details</button> ' +
+      '<button type="button" class="ghost" data-ask="' + c.name + '">' + (ui().ask || "Ask dealer") + "</button>" +
+      "</div></article>"
+    );
+  }
+
+  function renderAds() {
+    const pool = BIKES.filter((c) => c.tier === "superbike").slice(0, 8);
+    if (pool.length < 2) return;
+    const a = pool[0], b = pool[1];
+    document.getElementById("adStrip").innerHTML =
+      '<article class="ad-main" data-open="' + a.id + '"><img src="' + a.img + '" alt="' + a.name + '" /><div class="ad-copy"><div class="kicker">Launch ad · Superbike</div><h3>' + a.name + '</h3><p>' + priceOf(a) + " · " + a.highlights[0] + "</p></div></article>" +
+      '<article class="ad-side" data-open="' + b.id + '"><img src="' + b.img + '" alt="' + b.name + '" /><div class="ad-copy"><div class="kicker">Featured drop</div><h3>' + b.name + '</h3><p>' + priceOf(b) + "</p></div></article>";
+  }
+
+  function renderLaunches() {
+    const launches = BIKES.filter((c) => c.tier === "superbike").slice(0, 4).concat(BIKES.filter((c) => c.tier !== "superbike").slice(0, 4));
+    document.getElementById("launchGrid").innerHTML = launches.map(cardHtml).join("");
+  }
+
+  function filteredCars() {
+    return BIKES.filter((c) => {
+      if (tier && c.tier !== tier) return false;
+      if (boardMarket && c.market !== boardMarket && c.market !== "international") return false;
+      if (query) {
+        const t = (c.name + " " + c.brand + " " + c.model + " " + priceOf(c)).toLowerCase();
+        if (!t.includes(query)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderCars() {
+    const list = filteredCars();
+    document.getElementById("cars").innerHTML = list.map(cardHtml).join("");
+    const u = ui();
+    document.getElementById("countLabel").textContent = (u.count || "{n} models").replace("{n}", String(list.length)) + " · USD";
+    bindCardButtons();
+    renderLaunches();
+    renderAds();
+  }
+
+  function bindCardButtons() {
+    document.querySelectorAll("[data-ask]").forEach((b) => {
+      b.onclick = (e) => {
+        e.stopPropagation();
+        showView("dealers");
+        document.getElementById("dQ").value = "Interested in " + b.getAttribute("data-ask");
+      };
+    });
+    document.querySelectorAll("[data-open]").forEach((b) => {
+      b.onclick = (e) => {
+        e.stopPropagation();
+        openDetail(b.getAttribute("data-open"));
+      };
+    });
+    document.querySelectorAll(".card").forEach((card) => {
+      card.onclick = () => openDetail(card.getAttribute("data-id"));
+    });
+  }
+
+  let detailBike = null;
+  let detailIndex = 0;
+  function showDetailPhoto(i) {
+    if (!detailBike) return;
+    const photos = detailBike.photos;
+    detailIndex = (i + photos.length) % photos.length;
+    document.getElementById("detailImg").src = photos[detailIndex];
+    document.querySelectorAll("#detailThumbs img").forEach((img, idx) => img.classList.toggle("on", idx === detailIndex));
+  }
+  function openDetail(id) {
+    const c = BIKES.find((x) => x.id === id);
+    if (!c) return;
+    detailBike = c;
+    detailIndex = 0;
+    document.getElementById("detailThumbs").innerHTML = c.photos.map((src, i) =>
+      '<img src="' + src + '" alt="' + c.name + " photo " + (i + 1) + '" data-idx="' + i + '" />'
+    ).join("");
+    document.querySelectorAll("#detailThumbs img").forEach((img) => {
+      img.onclick = () => showDetailPhoto(+img.getAttribute("data-idx"));
+    });
+    showDetailPhoto(0);
+    document.getElementById("detailTier").textContent = c.tier + " · " + c.market;
+    document.getElementById("detailName").textContent = c.name;
+    document.getElementById("detailPrice").textContent = priceOf(c);
+    document.getElementById("detailMeta").textContent =
+      (c.engine ? c.engine + " · " : "") +
+      (c.power ? c.power + " · " : "") +
+      (c.color ? "Popular color: " + c.color + " · " : "") +
+      (c.highlights && c.highlights.length ? c.highlights.join(" · ") : "");
+    document.getElementById("detail").classList.add("show");
+  }
+  document.getElementById("galPrev").onclick = (e) => { e.stopPropagation(); showDetailPhoto(detailIndex - 1); };
+  document.getElementById("galNext").onclick = (e) => { e.stopPropagation(); showDetailPhoto(detailIndex + 1); };
+  document.getElementById("detailClose").onclick = () => document.getElementById("detail").classList.remove("show");
+  document.getElementById("detail").addEventListener("click", (e) => {
+    if (e.target.id === "detail") document.getElementById("detail").classList.remove("show");
+  });
+  document.getElementById("detailAsk").onclick = () => {
+    document.getElementById("detail").classList.remove("show");
+    if (detailBike) {
+      showView("dealers");
+      document.getElementById("dQ").value = "Interested in " + detailBike.name;
+    }
+  };
+
+  document.getElementById("filters").addEventListener("click", (e) => {
+    const btn = e.target.closest(".chip");
+    if (!btn) return;
+    if (btn.hasAttribute("data-tier")) {
+      tier = btn.getAttribute("data-tier") || "";
+      document.querySelectorAll("[data-tier]").forEach((c) => c.classList.toggle("on", c === btn));
+    }
+    if (btn.hasAttribute("data-market")) {
+      boardMarket = btn.getAttribute("data-market") || "";
+      document.querySelectorAll("[data-market]").forEach((c) => c.classList.toggle("on", c === btn));
+    }
+    renderCars();
+  });
+
+  document.getElementById("q").addEventListener("input", (e) => {
+    query = e.target.value.trim().toLowerCase();
+    renderCars();
+  });
+  document.getElementById("browseBtn").addEventListener("click", () => {
+    document.getElementById("cars").scrollIntoView({ behavior: "smooth" });
+  });
+
+  const header = document.getElementById("header");
+  const onScroll = () => header.classList.toggle("solid", window.scrollY > 40);
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+
+  const fileUrl = location.href.split("#")[0].split("?")[0];
+  document.getElementById("linkDealers").href = fileUrl + "?view=dealers";
+  document.getElementById("linkVouchers").href = fileUrl + "?view=vouchers";
+  document.getElementById("linkSubscribe").href = fileUrl + "?view=subscribe";
+
+  function showView(name) {
+    document.querySelectorAll(".panel").forEach((p) => p.classList.remove("show"));
+    const models = document.getElementById("view-models");
+    const marquee = document.getElementById("brandRow");
+    const sectionHead = document.getElementById("sectionHead");
+    const filters = document.getElementById("filters");
+    const carsEl = document.getElementById("cars");
+    const ads = document.getElementById("adStrip");
+    if (name === "models") {
+      models.style.display = "";
+      marquee.style.display = "";
+      sectionHead.style.display = "";
+      filters.style.display = "";
+      carsEl.style.display = "";
+      ads.style.display = "";
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+    models.style.display = "none";
+    marquee.style.display = "none";
+    sectionHead.style.display = "none";
+    filters.style.display = "none";
+    carsEl.style.display = "none";
+    ads.style.display = "none";
+    const panel = document.getElementById("view-" + name);
+    if (panel) {
+      panel.classList.add("show");
+      panel.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
+  document.querySelectorAll("[data-view]").forEach((btn) => {
+    btn.addEventListener("click", () => showView(btn.getAttribute("data-view")));
+  });
+  const bootView = params.get("view");
+  if (bootView) showView(bootView);
+
+  document.getElementById("finCalc").addEventListener("click", () => {
+    const id = document.getElementById("finCar").value;
+    const c = BIKES.find((x) => x.id === id);
+    const down = (+document.getElementById("finDown").value || 0) / 100;
+    const term = +document.getElementById("finTerm").value || 1;
+    const financed = c ? c.usd * (1 - down) : 0;
+    const monthly = term ? Math.round(financed / term) : 0;
+    document.getElementById("finOut").textContent =
+      (c ? c.name + " · " + priceOf(c) : "") + " · demo " + Math.round(down * 100) + "% down / " + term + " mo · about " + formatUsd(monthly) + " USD / mo";
+  });
+  document.getElementById("tradeBtn").addEventListener("click", () => toast("Trade-in estimate recorded (demo)"));
+  document.getElementById("dSend").addEventListener("click", () => toast("Dealer enquiry sent (demo)"));
+  document.getElementById("subBtn").addEventListener("click", () => toast("Subscribed (demo)"));
+
+  const entry = document.getElementById("entryOverlay");
+  const eRole = document.getElementById("eRole");
+  const eBudget = document.getElementById("eBudget");
+  const eBody = document.getElementById("eBody");
+  const ePower = document.getElementById("ePower");
+  const eSave = document.getElementById("eSave");
+  function validateEntry() {
+    eSave.disabled = !(eRole.value && eBudget.value && eBody.value && ePower.value);
+  }
+  [eRole, eBudget, eBody, ePower].forEach((el) => el.addEventListener("change", validateEntry));
+  function openEntry() {
+    if (entry) entry.classList.add("show");
+  }
+  function openPromo() {
+    const promo = document.getElementById("promoOverlay");
+    if (promo) promo.classList.add("show");
+  }
+  try { localStorage.removeItem(KEY_DONE); } catch (_) {}
+  window.setTimeout(openEntry, DELAY);
+  eSave.addEventListener("click", () => {
+    if (eSave.disabled) return;
+    entry.classList.remove("show");
+    window.setTimeout(openPromo, 120);
+  });
+
+  const selected = new Set();
+  const packCount = document.getElementById("packCount");
+  const claimPack = document.getElementById("claimPack");
+  document.querySelectorAll("#packs .pack").forEach((p) => {
+    p.addEventListener("click", () => {
+      const id = p.getAttribute("data-id");
+      if (selected.has(id)) selected.delete(id);
+      else if (selected.size < 3) selected.add(id);
+      p.classList.toggle("on", selected.has(id));
+      packCount.textContent = "Selected " + selected.size + "/3";
+      claimPack.disabled = selected.size !== 3;
+    });
+  });
+  function readVouchers() {
+    try { return JSON.parse(localStorage.getItem(KEY_VOUCHERS) || "[]"); } catch { return []; }
+  }
+  function writeVouchers(list) {
+    localStorage.setItem(KEY_VOUCHERS, JSON.stringify(list));
+    renderVouchers();
+  }
+  function renderVouchers() {
+    const list = readVouchers();
+    const el = document.getElementById("voucherList");
+    if (!list.length) el.textContent = ui().noVoucher;
+    else el.innerHTML = list.map((v) => "<div class='pack' style='margin:6px 0'>" + v + "</div>").join("");
+  }
+  document.getElementById("claimCash").addEventListener("click", () => {
+    const list = readVouchers();
+    if (!list.includes("$3000 OEM Cashback")) list.push("$3000 OEM Cashback");
+    writeVouchers(list);
+    toast("Cashback saved");
+  });
+  claimPack.addEventListener("click", () => {
+    const list = readVouchers();
+    [...selected].forEach((id) => {
+      const label = "Pack · " + id;
+      if (!list.includes(label)) list.push(label);
+    });
+    writeVouchers(list);
+    toast("Promo pack saved");
+  });
+  document.getElementById("promoLater").addEventListener("click", () => {
+    document.getElementById("promoOverlay").classList.remove("show");
+    showView("vouchers");
+  });
+
+  applyI18n();
+  renderCars();
+  renderVouchers();
+
+  const safariBlocked = bootSafariGate();
+  document.getElementById("safariCta").addEventListener("click", openWithSafari);
+  document.getElementById("safariGate").addEventListener("click", function (e) {
+    e.stopPropagation();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && document.getElementById("safariGate").classList.contains("show")) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+    if (document.getElementById("detail").classList.contains("show")) {
+      if (e.key === "ArrowLeft") showDetailPhoto(detailIndex - 1);
+      if (e.key === "ArrowRight") showDetailPhoto(detailIndex + 1);
+    }
+  });
+
+  detectGeoFromIp().then((geo) => {
+    locale = geo.locale;
+    marketId = geo.marketId;
+    applyI18n();
+    applySafariI18n();
+    renderLangList();
+    renderMarketList();
+    renderFinanceOptions();
+    renderCars();
+    renderVouchers();
+    console.info("[Motorsport geo]", geo.country || "unknown", "→ locale", locale, "→ market", marketId, safariBlocked ? "· safari-gate" : "· iphone-safari", geo.fromGeo ? "(ip)" : "(fallback)");
+  });
+
+  const heroPool = BIKES.filter((c) => c.tier === "superbike").slice(0, 12);
+  let hi = 0;
+  if (heroPool.length) document.getElementById("heroImg").src = heroPool[0].img;
+  if (heroPool.length > 1) {
+    setInterval(() => {
+      hi = (hi + 1) % heroPool.length;
+      document.getElementById("heroImg").src = heroPool[hi].img;
+    }, 4500);
+  }
+})();
+</script>
+</body>
+</html>

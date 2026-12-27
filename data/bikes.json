@@ -1,0 +1,1774 @@
+[
+    {
+        "id":  "yamaha-yzf-r1m",
+        "brand":  "Yamaha",
+        "model":  "YZF-R1M",
+        "name":  "Yamaha YZF-R1M",
+        "usd":  27899,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "998cc CP4",
+        "power":  "200 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.webp",
+                        "2.webp",
+                        "3.webp",
+                        "4.webp",
+                        "5.webp",
+                        "6.webp"
+                    ],
+        "page":  "https://yamahamotorsports.com/models/yzf-r1m",
+        "highlights":  [
+                           "998cc CP4 · 200 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "yamaha-yzf-r1",
+        "brand":  "Yamaha",
+        "model":  "YZF-R1",
+        "name":  "Yamaha YZF-R1",
+        "usd":  19199,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "998cc CP4",
+        "power":  "200 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.webp",
+                        "2.webp",
+                        "3.webp",
+                        "4.webp",
+                        "5.webp",
+                        "6.webp"
+                    ],
+        "page":  "https://yamahamotorsports.com/models/yzf-r1",
+        "highlights":  [
+                           "998cc CP4 · 200 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "yamaha-yzf-r9",
+        "brand":  "Yamaha",
+        "model":  "YZF-R9",
+        "name":  "Yamaha YZF-R9",
+        "usd":  12499,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "890cc CP3",
+        "power":  "117 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.webp",
+                        "2.webp",
+                        "3.webp",
+                        "4.webp",
+                        "5.webp",
+                        "6.webp"
+                    ],
+        "page":  "https://yamahamotorsports.com/models/yzf-r9",
+        "highlights":  [
+                           "890cc CP3 · 117 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "yamaha-yzf-r7",
+        "brand":  "Yamaha",
+        "model":  "YZF-R7",
+        "name":  "Yamaha YZF-R7",
+        "usd":  9399,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "689cc CP2",
+        "power":  "72 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.webp",
+                        "2.webp",
+                        "3.webp",
+                        "4.webp",
+                        "5.webp",
+                        "6.webp"
+                    ],
+        "page":  "https://yamahamotorsports.com/models/yzf-r7",
+        "highlights":  [
+                           "689cc CP2 · 72 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "yamaha-mt-10-sp",
+        "brand":  "Yamaha",
+        "model":  "MT-10 SP",
+        "name":  "Yamaha MT-10 SP",
+        "usd":  17499,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "998cc CP4",
+        "power":  "164 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.webp",
+                        "2.webp",
+                        "3.webp",
+                        "4.webp",
+                        "5.webp",
+                        "6.webp"
+                    ],
+        "page":  "https://yamahamotorsports.com/models/mt-10-sp",
+        "highlights":  [
+                           "998cc CP4 · 164 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "yamaha-mt-10",
+        "brand":  "Yamaha",
+        "model":  "MT-10",
+        "name":  "Yamaha MT-10",
+        "usd":  14999,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "998cc CP4",
+        "power":  "164 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.webp",
+                        "2.webp",
+                        "3.webp",
+                        "4.webp",
+                        "5.webp",
+                        "6.webp"
+                    ],
+        "page":  "https://yamahamotorsports.com/models/mt-10",
+        "highlights":  [
+                           "998cc CP4 · 164 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "yamaha-mt-09-sp",
+        "brand":  "Yamaha",
+        "model":  "MT-09 SP",
+        "name":  "Yamaha MT-09 SP",
+        "usd":  12699,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "890cc CP3",
+        "power":  "117 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.webp",
+                        "2.webp",
+                        "3.webp",
+                        "4.webp",
+                        "5.webp",
+                        "6.webp"
+                    ],
+        "page":  "https://yamahamotorsports.com/models/mt-09-sp",
+        "highlights":  [
+                           "890cc CP3 · 117 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "yamaha-mt-09",
+        "brand":  "Yamaha",
+        "model":  "MT-09",
+        "name":  "Yamaha MT-09",
+        "usd":  10899,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "890cc CP3",
+        "power":  "117 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.webp",
+                        "2.webp",
+                        "3.webp",
+                        "4.webp",
+                        "5.webp",
+                        "6.webp"
+                    ],
+        "page":  "https://yamahamotorsports.com/models/mt-09",
+        "highlights":  [
+                           "890cc CP3 · 117 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "yamaha-mt-07",
+        "brand":  "Yamaha",
+        "model":  "MT-07",
+        "name":  "Yamaha MT-07",
+        "usd":  7999,
+        "tier":  "value",
+        "market":  "international",
+        "engine":  "689cc CP2",
+        "power":  "72 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.webp",
+                        "2.webp",
+                        "3.webp",
+                        "4.webp",
+                        "5.webp",
+                        "6.webp"
+                    ],
+        "page":  "https://yamahamotorsports.com/models/mt-07",
+        "highlights":  [
+                           "689cc CP2 · 72 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "yamaha-xsr900",
+        "brand":  "Yamaha",
+        "model":  "XSR900",
+        "name":  "Yamaha XSR900",
+        "usd":  10599,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "890cc CP3",
+        "power":  "117 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.webp",
+                        "2.webp",
+                        "3.webp",
+                        "4.webp",
+                        "5.webp",
+                        "6.webp"
+                    ],
+        "page":  "https://yamahamotorsports.com/models/xsr900",
+        "highlights":  [
+                           "890cc CP3 · 117 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "yamaha-xsr700",
+        "brand":  "Yamaha",
+        "model":  "XSR700",
+        "name":  "Yamaha XSR700",
+        "usd":  8599,
+        "tier":  "value",
+        "market":  "international",
+        "engine":  "689cc CP2",
+        "power":  "72 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.webp",
+                        "2.webp",
+                        "3.webp",
+                        "4.webp",
+                        "5.webp",
+                        "6.webp"
+                    ],
+        "page":  "https://yamahamotorsports.com/models/xsr700",
+        "highlights":  [
+                           "689cc CP2 · 72 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "yamaha-tenere-700",
+        "brand":  "Yamaha",
+        "model":  "Tenere 700",
+        "name":  "Yamaha Tenere 700",
+        "usd":  10199,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "689cc CP2",
+        "power":  "72 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.webp",
+                        "2.webp",
+                        "3.webp",
+                        "4.webp",
+                        "5.webp",
+                        "6.webp"
+                    ],
+        "page":  "https://yamahamotorsports.com/models/tenere-700",
+        "highlights":  [
+                           "689cc CP2 · 72 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "yamaha-tenere-700-world-raid",
+        "brand":  "Yamaha",
+        "model":  "Tenere 700 World Raid",
+        "name":  "Yamaha Tenere 700 World Raid",
+        "usd":  12999,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "689cc CP2",
+        "power":  "72 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.webp",
+                        "2.webp",
+                        "3.webp",
+                        "4.webp",
+                        "5.webp",
+                        "6.webp"
+                    ],
+        "page":  "https://yamahamotorsports.com/models/tenere-700-world-raid",
+        "highlights":  [
+                           "689cc CP2 · 72 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "yamaha-tracer-9",
+        "brand":  "Yamaha",
+        "model":  "Tracer 9",
+        "name":  "Yamaha Tracer 9",
+        "usd":  12599,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "890cc CP3",
+        "power":  "117 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.webp",
+                        "2.webp",
+                        "3.webp",
+                        "4.webp",
+                        "5.webp",
+                        "6.webp"
+                    ],
+        "page":  "https://yamahamotorsports.com/models/tracer-9",
+        "highlights":  [
+                           "890cc CP3 · 117 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "yamaha-bolt-r-spec",
+        "brand":  "Yamaha",
+        "model":  "Bolt R-Spec",
+        "name":  "Yamaha Bolt R-Spec",
+        "usd":  8999,
+        "tier":  "value",
+        "market":  "international",
+        "engine":  "942cc V-twin",
+        "power":  "65 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.webp",
+                        "2.webp",
+                        "3.webp",
+                        "4.webp",
+                        "5.webp",
+                        "6.webp"
+                    ],
+        "page":  "https://yamahamotorsports.com/models/bolt-r-spec",
+        "highlights":  [
+                           "942cc V-twin · 65 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "kawasaki-ninja-zx-10r",
+        "brand":  "Kawasaki",
+        "model":  "Ninja ZX-10R",
+        "name":  "Kawasaki Ninja ZX-10R",
+        "usd":  17399,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "998cc inline-four",
+        "power":  "203 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-10r",
+        "highlights":  [
+                           "998cc inline-four · 203 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "kawasaki-ninja-zx-6r",
+        "brand":  "Kawasaki",
+        "model":  "Ninja ZX-6R",
+        "name":  "Kawasaki Ninja ZX-6R",
+        "usd":  11999,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "636cc inline-four",
+        "power":  "127 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-6r",
+        "highlights":  [
+                           "636cc inline-four · 127 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "kawasaki-ninja-h2",
+        "brand":  "Kawasaki",
+        "model":  "Ninja H2",
+        "name":  "Kawasaki Ninja H2",
+        "usd":  31500,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "998cc supercharged",
+        "power":  "228 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.jpg",
+                        "3.jpg",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://www.kawasaki.com/en-us/motorcycle/ninja/hypersport/ninja-h2",
+        "highlights":  [
+                           "998cc supercharged · 228 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "kawasaki-ninja-h2-sx",
+        "brand":  "Kawasaki",
+        "model":  "Ninja H2 SX",
+        "name":  "Kawasaki Ninja H2 SX",
+        "usd":  27500,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "998cc supercharged",
+        "power":  "197 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.jpg",
+                        "3.jpg",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://www.kawasaki.com/en-us/motorcycle/ninja/hypersport/ninja-h2-sx",
+        "highlights":  [
+                           "998cc supercharged · 197 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "kawasaki-ninja-1100sx",
+        "brand":  "Kawasaki",
+        "model":  "Ninja 1100SX",
+        "name":  "Kawasaki Ninja 1100SX",
+        "usd":  13999,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "1099cc inline-four",
+        "power":  "134 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.jpg",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-1100sx",
+        "highlights":  [
+                           "1099cc inline-four · 134 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "kawasaki-ninja-650",
+        "brand":  "Kawasaki",
+        "model":  "Ninja 650",
+        "name":  "Kawasaki Ninja 650",
+        "usd":  8499,
+        "tier":  "value",
+        "market":  "international",
+        "engine":  "649cc parallel-twin",
+        "power":  "67 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://www.kawasaki.com/en-us/motorcycle/ninja/sport/ninja-650",
+        "highlights":  [
+                           "649cc parallel-twin · 67 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "kawasaki-ninja-zx-14r",
+        "brand":  "Kawasaki",
+        "model":  "Ninja ZX-14R",
+        "name":  "Kawasaki Ninja ZX-14R",
+        "usd":  16499,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "1441cc inline-four",
+        "power":  "197 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.jpg",
+                        "3.jpg",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://www.kawasaki.com/en-us/motorcycle/ninja/supersport/ninja-zx-14r",
+        "highlights":  [
+                           "1441cc inline-four · 197 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "kawasaki-z-h2",
+        "brand":  "Kawasaki",
+        "model":  "Z H2",
+        "name":  "Kawasaki Z H2",
+        "usd":  19199,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "998cc supercharged",
+        "power":  "197 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.jpg",
+                        "3.jpg",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://www.kawasaki.com/en-us/motorcycle/z/z-hypernaked/z-h2",
+        "highlights":  [
+                           "998cc supercharged · 197 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "kawasaki-z1100",
+        "brand":  "Kawasaki",
+        "model":  "Z1100",
+        "name":  "Kawasaki Z1100",
+        "usd":  12999,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "1099cc inline-four",
+        "power":  "134 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.jpg",
+                        "3.jpg",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z1100",
+        "highlights":  [
+                           "1099cc inline-four · 134 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "kawasaki-z900",
+        "brand":  "Kawasaki",
+        "model":  "Z900",
+        "name":  "Kawasaki Z900",
+        "usd":  9699,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "948cc inline-four",
+        "power":  "123 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z900",
+        "highlights":  [
+                           "948cc inline-four · 123 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "kawasaki-z900rs",
+        "brand":  "Kawasaki",
+        "model":  "Z900RS",
+        "name":  "Kawasaki Z900RS",
+        "usd":  12199,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "948cc inline-four",
+        "power":  "110 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://www.kawasaki.com/en-us/motorcycle/z/retro-sport/z900rs",
+        "highlights":  [
+                           "948cc inline-four · 110 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "kawasaki-z650",
+        "brand":  "Kawasaki",
+        "model":  "Z650",
+        "name":  "Kawasaki Z650",
+        "usd":  8099,
+        "tier":  "value",
+        "market":  "international",
+        "engine":  "649cc parallel-twin",
+        "power":  "67 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.jpg",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://www.kawasaki.com/en-us/motorcycle/z/supernaked/z650",
+        "highlights":  [
+                           "649cc parallel-twin · 67 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "kawasaki-z650rs",
+        "brand":  "Kawasaki",
+        "model":  "Z650RS",
+        "name":  "Kawasaki Z650RS",
+        "usd":  8999,
+        "tier":  "value",
+        "market":  "international",
+        "engine":  "649cc parallel-twin",
+        "power":  "67 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.jpg",
+                        "3.jpg",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://www.kawasaki.com/en-us/motorcycle/z/retro-sport/z650rs",
+        "highlights":  [
+                           "649cc parallel-twin · 67 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "kawasaki-versys-1100",
+        "brand":  "Kawasaki",
+        "model":  "Versys 1100 SE LT",
+        "name":  "Kawasaki Versys 1100 SE LT",
+        "usd":  17299,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "1099cc inline-four",
+        "power":  "133 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.jpg",
+                        "3.jpg",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-1100-se-lt",
+        "highlights":  [
+                           "1099cc inline-four · 133 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "kawasaki-versys-650",
+        "brand":  "Kawasaki",
+        "model":  "Versys 650",
+        "name":  "Kawasaki Versys 650",
+        "usd":  9799,
+        "tier":  "value",
+        "market":  "international",
+        "engine":  "649cc parallel-twin",
+        "power":  "66 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.jpg",
+                        "3.jpg",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://www.kawasaki.com/en-us/motorcycle/versys/adventure-touring/versys-650",
+        "highlights":  [
+                           "649cc parallel-twin · 66 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "kawasaki-w800",
+        "brand":  "Kawasaki",
+        "model":  "W800",
+        "name":  "Kawasaki W800",
+        "usd":  9999,
+        "tier":  "value",
+        "market":  "international",
+        "engine":  "773cc parallel-twin",
+        "power":  "47 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.jpg",
+                        "3.jpg",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://www.kawasaki.com/en-us/motorcycle/w/retro-classic/w800",
+        "highlights":  [
+                           "773cc parallel-twin · 47 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "kawasaki-vulcan-s",
+        "brand":  "Kawasaki",
+        "model":  "Vulcan S",
+        "name":  "Kawasaki Vulcan S",
+        "usd":  7899,
+        "tier":  "value",
+        "market":  "international",
+        "engine":  "649cc parallel-twin",
+        "power":  "60 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://www.kawasaki.com/en-us/motorcycle/vulcan/sport-cruiser/vulcan-s",
+        "highlights":  [
+                           "649cc parallel-twin · 60 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "suzuki-gsx-r1000r",
+        "brand":  "Suzuki",
+        "model":  "GSX-R1000R",
+        "name":  "Suzuki GSX-R1000R",
+        "usd":  17939,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "1000cc inline-four",
+        "power":  "199 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://suzukicycles.com/sportbike/2027/gsx-r1000r",
+        "highlights":  [
+                           "1000cc inline-four · 199 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "suzuki-gsx-r1000",
+        "brand":  "Suzuki",
+        "model":  "GSX-R1000",
+        "name":  "Suzuki GSX-R1000",
+        "usd":  16399,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "1000cc inline-four",
+        "power":  "199 hp",
+        "photos":  5,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png"
+                    ],
+        "page":  "https://suzukicycles.com/sportbike/2027/gsx-r1000",
+        "highlights":  [
+                           "1000cc inline-four · 199 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "suzuki-gsx-r1000rs",
+        "brand":  "Suzuki",
+        "model":  "GSX-R1000RS",
+        "name":  "Suzuki GSX-R1000RS",
+        "usd":  18639,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "1000cc inline-four",
+        "power":  "199 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://suzukicycles.com/sportbike/2027/gsx-r1000rs",
+        "highlights":  [
+                           "1000cc inline-four · 199 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "suzuki-hayabusa",
+        "brand":  "Suzuki",
+        "model":  "Hayabusa",
+        "name":  "Suzuki Hayabusa",
+        "usd":  19699,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "1340cc inline-four",
+        "power":  "187 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://suzukicycles.com/sportbike/2027/hayabusa",
+        "highlights":  [
+                           "1340cc inline-four · 187 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "suzuki-gsx-r750",
+        "brand":  "Suzuki",
+        "model":  "GSX-R750",
+        "name":  "Suzuki GSX-R750",
+        "usd":  13549,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "750cc inline-four",
+        "power":  "148 hp",
+        "photos":  5,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.jpg"
+                    ],
+        "page":  "https://suzukicycles.com/sportbike/2027/gsx-r750",
+        "highlights":  [
+                           "750cc inline-four · 148 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "suzuki-gsx-r600",
+        "brand":  "Suzuki",
+        "model":  "GSX-R600",
+        "name":  "Suzuki GSX-R600",
+        "usd":  12499,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "599cc inline-four",
+        "power":  "124 hp",
+        "photos":  5,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.jpg"
+                    ],
+        "page":  "https://suzukicycles.com/sportbike/2027/gsx-r600",
+        "highlights":  [
+                           "599cc inline-four · 124 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "suzuki-gsx-8r",
+        "brand":  "Suzuki",
+        "model":  "GSX-8R",
+        "name":  "Suzuki GSX-8R",
+        "usd":  9199,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "776cc parallel-twin",
+        "power":  "82 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://suzukicycles.com/street/2027/gsx-8r",
+        "highlights":  [
+                           "776cc parallel-twin · 82 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "suzuki-gsx-8s",
+        "brand":  "Suzuki",
+        "model":  "GSX-8S",
+        "name":  "Suzuki GSX-8S",
+        "usd":  8749,
+        "tier":  "value",
+        "market":  "international",
+        "engine":  "776cc parallel-twin",
+        "power":  "82 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://suzukicycles.com/street/2027/gsx-8s",
+        "highlights":  [
+                           "776cc parallel-twin · 82 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "suzuki-gsx-8t",
+        "brand":  "Suzuki",
+        "model":  "GSX-8T",
+        "name":  "Suzuki GSX-8T",
+        "usd":  10649,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "776cc parallel-twin",
+        "power":  "82 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.jpg",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://suzukicycles.com/street/2027/gsx-8t",
+        "highlights":  [
+                           "776cc parallel-twin · 82 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "suzuki-gsx-8tt",
+        "brand":  "Suzuki",
+        "model":  "GSX-8TT",
+        "name":  "Suzuki GSX-8TT",
+        "usd":  11149,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "776cc parallel-twin",
+        "power":  "82 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.jpg",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://suzukicycles.com/street/2027/gsx-8tt",
+        "highlights":  [
+                           "776cc parallel-twin · 82 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "suzuki-gsx-s1000",
+        "brand":  "Suzuki",
+        "model":  "GSX-S1000",
+        "name":  "Suzuki GSX-S1000",
+        "usd":  10798,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "999cc inline-four",
+        "power":  "150 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://suzukicycles.com/street/2027/gsx-s1000",
+        "highlights":  [
+                           "999cc inline-four · 150 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "suzuki-gsx-s1000gt",
+        "brand":  "Suzuki",
+        "model":  "GSX-S1000GT+",
+        "name":  "Suzuki GSX-S1000GT+",
+        "usd":  14599,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "999cc inline-four",
+        "power":  "150 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.jpg",
+                        "4.png",
+                        "5.png",
+                        "6.jpg"
+                    ],
+        "page":  "https://suzukicycles.com/street/2027/gsx-s1000gt-plus",
+        "highlights":  [
+                           "999cc inline-four · 150 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "suzuki-gsx-s1000gx",
+        "brand":  "Suzuki",
+        "model":  "GSX-S1000GX+",
+        "name":  "Suzuki GSX-S1000GX+",
+        "usd":  18949,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "999cc inline-four",
+        "power":  "150 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.jpg",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://suzukicycles.com/crossover/2027/gsx-s1000gx-plus",
+        "highlights":  [
+                           "999cc inline-four · 150 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "suzuki-vstrom-1050",
+        "brand":  "Suzuki",
+        "model":  "V-Strom 1050",
+        "name":  "Suzuki V-Strom 1050",
+        "usd":  15699,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "1037cc V-twin",
+        "power":  "106 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.jpg",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.jpg"
+                    ],
+        "page":  "https://suzukicycles.com/adventure/2027/v-strom-1050",
+        "highlights":  [
+                           "1037cc V-twin · 106 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "ktm-1390-super-duke-r-evo",
+        "brand":  "KTM",
+        "model":  "1390 Super Duke R EVO",
+        "name":  "KTM 1390 Super Duke R EVO",
+        "usd":  22149,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "1350cc V-twin",
+        "power":  "190 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-1390-superdukerevo.html",
+        "highlights":  [
+                           "1350cc V-twin · 190 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "ktm-990-duke-r",
+        "brand":  "KTM",
+        "model":  "990 Duke R",
+        "name":  "KTM 990 Duke R",
+        "usd":  13399,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "947cc parallel-twin",
+        "power":  "128 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.png"
+                    ],
+        "page":  "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-990-duker.html",
+        "highlights":  [
+                           "947cc parallel-twin · 128 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "ktm-990-duke",
+        "brand":  "KTM",
+        "model":  "990 Duke",
+        "name":  "KTM 990 Duke",
+        "usd":  11999,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "947cc parallel-twin",
+        "power":  "123 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.jpg",
+                        "5.jpg",
+                        "6.png"
+                    ],
+        "page":  "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-990-duke.html",
+        "highlights":  [
+                           "947cc parallel-twin · 123 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "ktm-790-duke",
+        "brand":  "KTM",
+        "model":  "790 Duke",
+        "name":  "KTM 790 Duke",
+        "usd":  8999,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "799cc parallel-twin",
+        "power":  "105 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ktm.com/en-us/models/naked-bike/2027-ktm-790-duke.html",
+        "highlights":  [
+                           "799cc parallel-twin · 105 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "ktm-990-rc-r",
+        "brand":  "KTM",
+        "model":  "990 RC R",
+        "name":  "KTM 990 RC R",
+        "usd":  13949,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "947cc parallel-twin",
+        "power":  "128 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ktm.com/en-us/models/supersport/2027-ktm-990-rc-r.html",
+        "highlights":  [
+                           "947cc parallel-twin · 128 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "ktm-1390-super-adventure-s-evo",
+        "brand":  "KTM",
+        "model":  "1390 Super Adventure S EVO",
+        "name":  "KTM 1390 Super Adventure S EVO",
+        "usd":  22699,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "1350cc V-twin",
+        "power":  "173 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.jpg",
+                        "6.png"
+                    ],
+        "page":  "https://www.ktm.com/en-us/models/adventure/2027-ktm-1390-superadventuresevo.html",
+        "highlights":  [
+                           "1350cc V-twin · 173 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "ktm-1390-super-adventure-r",
+        "brand":  "KTM",
+        "model":  "1390 Super Adventure R",
+        "name":  "KTM 1390 Super Adventure R",
+        "usd":  21649,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "1350cc V-twin",
+        "power":  "173 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ktm.com/en-us/models/adventure/2026-ktm-1390-superadventurer.html",
+        "highlights":  [
+                           "1350cc V-twin · 173 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "ktm-890-adventure-r",
+        "brand":  "KTM",
+        "model":  "890 Adventure R",
+        "name":  "KTM 890 Adventure R",
+        "usd":  16299,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "889cc parallel-twin",
+        "power":  "105 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.jpg",
+                        "5.png",
+                        "6.jpg"
+                    ],
+        "page":  "https://www.ktm.com/en-us/models/adventure/2027-ktm-890-adventurer.html",
+        "highlights":  [
+                           "889cc parallel-twin · 105 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "ktm-790-adventure",
+        "brand":  "KTM",
+        "model":  "790 Adventure",
+        "name":  "KTM 790 Adventure",
+        "usd":  11349,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "799cc parallel-twin",
+        "power":  "95 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ktm.com/en-us/models/adventure/2027-ktm-790-adventure.html",
+        "highlights":  [
+                           "799cc parallel-twin · 95 hp",
+                           "US MSRP from official sales page"
+                       ]
+    },
+    {
+        "id":  "ducati-panigale-v4",
+        "brand":  "Ducati",
+        "model":  "Panigale V4",
+        "name":  "Ducati Panigale V4",
+        "usd":  27995,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "1103cc V4",
+        "power":  "209 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ducati.com/us/en/bikes/panigale/panigale-v4",
+        "highlights":  [
+                           "1103cc V4 · 209 hp",
+                           "US MSRP from official Ducati sales page"
+                       ]
+    },
+    {
+        "id":  "ducati-panigale-v4-s",
+        "brand":  "Ducati",
+        "model":  "Panigale V4 S",
+        "name":  "Ducati Panigale V4 S",
+        "usd":  35995,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "1103cc V4",
+        "power":  "209 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ducati.com/us/en/bikes/panigale/panigale-v4",
+        "highlights":  [
+                           "1103cc V4 · 209 hp",
+                           "US MSRP from official Ducati sales page"
+                       ]
+    },
+    {
+        "id":  "ducati-panigale-v2",
+        "brand":  "Ducati",
+        "model":  "Panigale V2",
+        "name":  "Ducati Panigale V2",
+        "usd":  16995,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "890cc V2",
+        "power":  "120 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ducati.com/us/en/bikes/panigale/panigale-v2",
+        "highlights":  [
+                           "890cc V2 · 120 hp",
+                           "US MSRP from official Ducati sales page"
+                       ]
+    },
+    {
+        "id":  "ducati-panigale-v2-s",
+        "brand":  "Ducati",
+        "model":  "Panigale V2 S",
+        "name":  "Ducati Panigale V2 S",
+        "usd":  19995,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "890cc V2",
+        "power":  "120 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ducati.com/us/en/bikes/panigale/panigale-v2",
+        "highlights":  [
+                           "890cc V2 · 120 hp",
+                           "US MSRP from official Ducati sales page"
+                       ]
+    },
+    {
+        "id":  "ducati-panigale-v4-r",
+        "brand":  "Ducati",
+        "model":  "Panigale V4 R",
+        "name":  "Ducati Panigale V4 R",
+        "usd":  49995,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "998cc V4",
+        "power":  "208 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ducati.com/us/en/bikes/panigale/panigale-v4-r",
+        "highlights":  [
+                           "998cc V4 · 208 hp",
+                           "US MSRP from official Ducati sales page"
+                       ]
+    },
+    {
+        "id":  "ducati-streetfighter-v4",
+        "brand":  "Ducati",
+        "model":  "Streetfighter V4",
+        "name":  "Ducati Streetfighter V4",
+        "usd":  24995,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "1103cc V4",
+        "power":  "205 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ducati.com/us/en/bikes/streetfighter/streetfighter-v4",
+        "highlights":  [
+                           "1103cc V4 · 205 hp",
+                           "US MSRP from official Ducati sales page"
+                       ]
+    },
+    {
+        "id":  "ducati-streetfighter-v4-s",
+        "brand":  "Ducati",
+        "model":  "Streetfighter V4 S",
+        "name":  "Ducati Streetfighter V4 S",
+        "usd":  30995,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "1103cc V4",
+        "power":  "205 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ducati.com/us/en/bikes/streetfighter/streetfighter-v4",
+        "highlights":  [
+                           "1103cc V4 · 205 hp",
+                           "US MSRP from official Ducati sales page"
+                       ]
+    },
+    {
+        "id":  "ducati-streetfighter-v2",
+        "brand":  "Ducati",
+        "model":  "Streetfighter V2",
+        "name":  "Ducati Streetfighter V2",
+        "usd":  15995,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "890cc V2",
+        "power":  "120 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ducati.com/us/en/bikes/streetfighter/streetfighter-v2",
+        "highlights":  [
+                           "890cc V2 · 120 hp",
+                           "US MSRP from official Ducati sales page"
+                       ]
+    },
+    {
+        "id":  "ducati-multistrada-v2",
+        "brand":  "Ducati",
+        "model":  "Multistrada V2",
+        "name":  "Ducati Multistrada V2",
+        "usd":  16995,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "890cc V2",
+        "power":  "115 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ducati.com/us/en/bikes/multistrada/multistrada-v2",
+        "highlights":  [
+                           "890cc V2 · 115 hp",
+                           "US MSRP from official Ducati sales page"
+                       ]
+    },
+    {
+        "id":  "ducati-multistrada-v4-pikes-peak",
+        "brand":  "Ducati",
+        "model":  "Multistrada V4 Pikes Peak",
+        "name":  "Ducati Multistrada V4 Pikes Peak",
+        "usd":  33995,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "1158cc V4",
+        "power":  "170 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ducati.com/us/en/bikes/multistrada/multistrada-v4-pikes-peak",
+        "highlights":  [
+                           "1158cc V4 · 170 hp",
+                           "US MSRP from official Ducati sales page"
+                       ]
+    },
+    {
+        "id":  "ducati-multistrada-v4-rs",
+        "brand":  "Ducati",
+        "model":  "Multistrada V4 RS",
+        "name":  "Ducati Multistrada V4 RS",
+        "usd":  39995,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "1103cc V4",
+        "power":  "180 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ducati.com/us/en/bikes/multistrada/multistrada-v4-rs",
+        "highlights":  [
+                           "1103cc V4 · 180 hp",
+                           "US MSRP from official Ducati sales page"
+                       ]
+    },
+    {
+        "id":  "ducati-multistrada-v4-rally",
+        "brand":  "Ducati",
+        "model":  "Multistrada V4 Rally",
+        "name":  "Ducati Multistrada V4 Rally",
+        "usd":  32995,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "1158cc V4",
+        "power":  "170 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ducati.com/us/en/bikes/multistrada/multistrada-v4-rally",
+        "highlights":  [
+                           "1158cc V4 · 170 hp",
+                           "US MSRP from official Ducati sales page"
+                       ]
+    },
+    {
+        "id":  "ducati-diavel-v4",
+        "brand":  "Ducati",
+        "model":  "Diavel V4",
+        "name":  "Ducati Diavel V4",
+        "usd":  28995,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "1158cc V4",
+        "power":  "168 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ducati.com/us/en/bikes/diavel/diavel-v4",
+        "highlights":  [
+                           "1158cc V4 · 168 hp",
+                           "US MSRP from official Ducati sales page"
+                       ]
+    },
+    {
+        "id":  "ducati-diavel-v4-rs",
+        "brand":  "Ducati",
+        "model":  "Diavel V4 RS",
+        "name":  "Ducati Diavel V4 RS",
+        "usd":  39995,
+        "tier":  "superbike",
+        "market":  "international",
+        "engine":  "1103cc V4",
+        "power":  "182 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ducati.com/us/en/bikes/diavel/diavel-v4-rs",
+        "highlights":  [
+                           "1103cc V4 · 182 hp",
+                           "US MSRP from official Ducati sales page"
+                       ]
+    },
+    {
+        "id":  "ducati-monster",
+        "brand":  "Ducati",
+        "model":  "Monster",
+        "name":  "Ducati Monster",
+        "usd":  13295,
+        "tier":  "value",
+        "market":  "international",
+        "engine":  "937cc V2",
+        "power":  "111 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ducati.com/us/en/bikes/monster/monster",
+        "highlights":  [
+                           "937cc V2 · 111 hp",
+                           "US MSRP from official Ducati sales page"
+                       ]
+    },
+    {
+        "id":  "ducati-hypermotard-v2",
+        "brand":  "Ducati",
+        "model":  "Hypermotard V2",
+        "name":  "Ducati Hypermotard V2",
+        "usd":  16995,
+        "tier":  "premium",
+        "market":  "international",
+        "engine":  "890cc V2",
+        "power":  "120 hp",
+        "photos":  6,
+        "gallery":  [
+                        "1.png",
+                        "2.png",
+                        "3.png",
+                        "4.png",
+                        "5.png",
+                        "6.png"
+                    ],
+        "page":  "https://www.ducati.com/us/en/bikes/hypermotard/hypermotard-v2",
+        "highlights":  [
+                           "890cc V2 · 120 hp",
+                           "US MSRP from official Ducati sales page"
+                       ]
+    }
+]
