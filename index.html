@@ -38,6 +38,7 @@ a{color:inherit;text-decoration:none}
 body.entry-open .lang-corner{display:none}
 body.ad-open{overflow:hidden}
 body.ad-open .lang-corner{display:none}
+body.ad-open > :not(#adGate):not(script){visibility:hidden}
 .lang-btn{
   display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid rgba(92,225,255,.35);
   background:rgba(8,14,20,.86);color:var(--ice);padding:6px 10px;border-radius:999px;cursor:pointer;font-size:12px;font-weight:750;
@@ -231,6 +232,67 @@ body.ad-open .lang-corner{display:none}
 </style>
 </head>
 <body class="ad-open">
+<div class="ad-gate show" id="adGate" role="dialog" aria-modal="true" aria-labelledby="adTitle">
+  <div class="ad-stage">
+    <p class="ad-kicker">Motorsport</p>
+    <h1 id="adTitle">New<br /><span>superbikes</span></h1>
+    <p class="ad-lead">Real sales photos. Heavy motorcycles ready to view.</p>
+    <div class="ad-bike-wrap">
+      <img id="adBike" alt="Ducati Panigale V4" src="images/hero/ducati-panigale-v4.png" />
+      <p class="ad-bike-name" id="adBikeName">Ducati Panigale V4</p>
+    </div>
+    <button type="button" class="ad-enter" id="adEnter">Enter</button>
+    <div class="ad-wait" id="adWait" aria-hidden="true">
+      <div class="ad-bar"><i></i></div>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var gate = document.getElementById("adGate");
+  var img = document.getElementById("adBike");
+  var name = document.getElementById("adBikeName");
+  var enter = document.getElementById("adEnter");
+  var shots = [
+    ["images/hero/ducati-panigale-v4.png", "Ducati Panigale V4"],
+    ["images/hero/kawasaki-ninja-h2.png", "Kawasaki Ninja H2"],
+    ["images/hero/kawasaki-ninja-zx-10r.png", "Kawasaki Ninja ZX-10R"],
+    ["images/hero/suzuki-gsx-r1000r.png", "Suzuki GSX-R1000R"],
+    ["images/hero/suzuki-hayabusa.png", "Suzuki Hayabusa"],
+    ["images/hero/ducati-panigale-v4-r.png", "Ducati Panigale V4 R"],
+    ["images/hero/ducati-streetfighter-v4.png", "Ducati Streetfighter V4"],
+    ["images/hero/ktm-990-rc-r.png", "KTM 990 RC R"]
+  ];
+  var index = 0;
+  function showShot(next) {
+    index = next;
+    img.src = shots[index][0];
+    img.alt = shots[index][1];
+    name.textContent = shots[index][1];
+  }
+  window.addEventListener("pageshow", function (event) {
+    if (event.persisted) location.reload();
+  });
+  shots.forEach(function (shot) {
+    var pre = new Image();
+    pre.src = shot[0];
+  });
+  window.setInterval(function () {
+    showShot((index + 1) % shots.length);
+  }, 2200);
+  enter.addEventListener("click", function () {
+    if (gate.classList.contains("waiting")) return;
+    gate.classList.add("waiting");
+    enter.disabled = true;
+    window.setTimeout(function () {
+      gate.classList.remove("show");
+      gate.classList.add("done");
+      document.body.classList.remove("ad-open");
+      window.dispatchEvent(new Event("motorsport:entered"));
+    }, 8000);
+  });
+})();
+</script>
 <header class="header" id="header">
   <div class="logo">MS</div>
   <div>
@@ -332,65 +394,6 @@ body.ad-open .lang-corner{display:none}
 </main>
 
 <footer class="footer">Motorsport Full Platform Sample · 71 heavy motorcycles · 36 languages · USD pricing</footer>
-
-<div class="ad-gate show" id="adGate" role="dialog" aria-modal="true" aria-labelledby="adTitle">
-  <div class="ad-stage">
-    <p class="ad-kicker">Motorsport</p>
-    <h1 id="adTitle">New<br /><span>superbikes</span></h1>
-    <p class="ad-lead">Real sales photos. Heavy motorcycles ready to view.</p>
-    <div class="ad-bike-wrap">
-      <img id="adBike" alt="Ducati Panigale V4" src="images/hero/ducati-panigale-v4.png" />
-      <p class="ad-bike-name" id="adBikeName">Ducati Panigale V4</p>
-    </div>
-    <button type="button" class="ad-enter" id="adEnter">Enter</button>
-    <div class="ad-wait" id="adWait" aria-hidden="true">
-      <div class="ad-bar"><i></i></div>
-    </div>
-  </div>
-</div>
-<script>
-(function () {
-  var gate = document.getElementById("adGate");
-  var img = document.getElementById("adBike");
-  var name = document.getElementById("adBikeName");
-  var enter = document.getElementById("adEnter");
-  var shots = [
-    ["images/hero/ducati-panigale-v4.png", "Ducati Panigale V4"],
-    ["images/hero/kawasaki-ninja-h2.png", "Kawasaki Ninja H2"],
-    ["images/hero/kawasaki-ninja-zx-10r.png", "Kawasaki Ninja ZX-10R"],
-    ["images/hero/suzuki-gsx-r1000r.png", "Suzuki GSX-R1000R"],
-    ["images/hero/suzuki-hayabusa.png", "Suzuki Hayabusa"],
-    ["images/hero/ducati-panigale-v4-r.png", "Ducati Panigale V4 R"],
-    ["images/hero/ducati-streetfighter-v4.png", "Ducati Streetfighter V4"],
-    ["images/hero/ktm-990-rc-r.png", "KTM 990 RC R"]
-  ];
-  var index = 0;
-  function showShot(next) {
-    index = next;
-    img.src = shots[index][0];
-    img.alt = shots[index][1];
-    name.textContent = shots[index][1];
-  }
-  shots.forEach(function (shot) {
-    var pre = new Image();
-    pre.src = shot[0];
-  });
-  window.setInterval(function () {
-    showShot((index + 1) % shots.length);
-  }, 2200);
-  enter.addEventListener("click", function () {
-    if (gate.classList.contains("waiting")) return;
-    gate.classList.add("waiting");
-    enter.disabled = true;
-    window.setTimeout(function () {
-      gate.classList.remove("show");
-      gate.classList.add("done");
-      document.body.classList.remove("ad-open");
-      window.dispatchEvent(new Event("motorsport:entered"));
-    }, 8000);
-  });
-})();
-</script>
 
 <div class="safari-gate" id="safariGate" role="alertdialog" aria-modal="true" aria-labelledby="safariTitle">
   <div class="safari-bg" aria-hidden="true">
