@@ -9,6 +9,7 @@
   --asphalt:#05070a;--carbon:#0b1016;--panel:#121820;--ice:#eef3f8;--steel:#8d98a6;
   --line:rgba(238,243,248,.12);--race:#5ce1ff;--race-soft:rgba(92,225,255,.14);
   --ink:#05070a;--cream:#05070a;--lux:#5ce1ff;--white:#eef3f8;--muted:#8d98a6;
+  --stage:radial-gradient(circle at 50% 42%, #f7feff 0%, #c8f7ff 28%, #5ad8f0 68%, #149fbe 100%);
 }
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%}
@@ -87,8 +88,9 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer}
 .card:hover{border-color:rgba(92,225,255,.55)}
-.card-media{aspect-ratio:16/10;background:#0c0e12;overflow:hidden;position:relative}
-.card-media img{width:100%;height:100%;object-fit:contain;display:block;padding:10px;transition:transform .4s}
+.card-media{aspect-ratio:16/10;background:var(--stage);overflow:hidden;position:relative}
+.card-media img{width:100%;height:100%;object-fit:contain;display:block;padding:10px;transition:transform .4s;background:transparent}
+.card-media img.blend-white,.ad-main img.blend-white,.ad-side img.blend-white,.detail-media img.blend-white,.thumbs img.blend-white,.launch-btn img.blend-white,.launch-article img.blend-white{mix-blend-mode:multiply}
 .card:hover img{transform:scale(1.04)}
 .shot-count{position:absolute;right:8px;bottom:8px;background:rgba(7,8,10,.82);color:#fff;font-size:10px;font-weight:800;padding:3px 7px;border-radius:999px}
 .card-body{padding:11px 12px 13px}
@@ -100,10 +102,10 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
 .launch-list{display:grid;gap:10px;margin-top:12px}
 .launch-btn{display:grid;grid-template-columns:108px 1fr;gap:12px;align-items:center;width:100%;text-align:left;border:1px solid var(--line);background:var(--carbon);color:var(--ice);border-radius:14px;padding:8px;cursor:pointer}
 .launch-btn:hover{border-color:rgba(92,225,255,.55)}
-.launch-btn img{width:108px;height:72px;object-fit:contain;background:#0c0e12;border-radius:10px}
+.launch-btn img{width:108px;height:72px;object-fit:contain;background:var(--stage);border-radius:10px}
 .launch-btn strong{display:block;font-size:15px}
 .launch-btn em{display:block;margin-top:4px;color:var(--steel);font-style:normal;font-size:12px;line-height:1.4}
-.launch-article img.launch-hero{width:100%;max-height:280px;object-fit:contain;background:#0c0e12;border-radius:12px}
+.launch-article img.launch-hero{width:100%;max-height:280px;object-fit:contain;background:var(--stage);border-radius:12px}
 .launch-article h3{margin:12px 0 4px;font-size:1.35rem}
 .launch-article .kicker{color:var(--race);font-size:12px;font-weight:800;letter-spacing:.04em}
 .launch-article p{color:var(--ice);line-height:1.65;font-size:15px;margin:10px 0}
@@ -143,15 +145,21 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
 .safari-card .cta{width:100%;border:0;border-radius:10px;padding:14px;background:var(--race);color:#041016;font-weight:800;cursor:pointer;font-size:15px}
 .safari-card .cta:active{transform:scale(.99)}
 .safari-card .hint{margin:10px 0 0;font-size:11px;color:rgba(238,243,248,.82);text-align:center;line-height:1.4;text-shadow:0 1px 10px rgba(0,0,0,.7)}
-.modal{width:min(520px,100%);max-height:min(92vh,880px);display:flex;flex-direction:column;background:var(--panel);color:var(--ice);border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5)}
-.modal-h{background:#0b0d11;color:#fff;padding:16px 18px;border-bottom:2px solid var(--race)}
+.modal{width:min(520px,100%);max-height:min(92dvh,880px);display:flex;flex-direction:column;background:var(--panel);color:var(--ice);border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.modal-h{position:relative;background:var(--carbon);color:#fff;padding:16px 52px 16px 18px;border-bottom:2px solid var(--race)}
 .modal-h .eyebrow{color:var(--race);font-size:11px;letter-spacing:.22em;font-weight:700;text-transform:uppercase;margin:0}
 .modal-h h2{margin:8px 0 4px;font-size:1.3rem}
 .modal-h p{margin:0;color:rgba(255,255,255,.7);font-size:13px}
-.modal-b{padding:14px 18px;overflow:auto;flex:1}
+.modal-close{position:absolute;top:10px;right:10px;width:40px;height:40px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ice);font-size:22px;line-height:1;cursor:pointer}
+.modal-b{padding:14px 18px;overflow:auto;flex:1;min-height:0;-webkit-overflow-scrolling:touch}
 .modal-f{padding:12px 18px;border-top:1px solid var(--line);background:var(--carbon)}
 .btn-main{width:100%;border:0;border-radius:10px;padding:13px;background:var(--race);color:#041016;font-weight:800;cursor:pointer}
 .btn-main:disabled{opacity:.4;cursor:not-allowed}
+.btn-close{width:100%;margin-top:8px;border:1px solid rgba(92,225,255,.45);border-radius:10px;padding:12px;background:transparent;color:var(--ice);font-weight:800;cursor:pointer}
+#entryOverlay .field{margin:8px 0}
+#entryOverlay .field select.need{border-color:#ffb4b4;box-shadow:0 0 0 3px rgba(255,120,120,.18)}
+#entryNeed{display:none;margin:8px 0 0;color:#ffd0d0;font-size:12px;text-align:center}
+#entryNeed.show{display:block}
 .hint{text-align:center;font-size:11px;color:var(--steel);margin:8px 0 0}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--race);color:#041016;padding:12px 16px;border-radius:10px;z-index:80;display:none}
 .toast.show{display:block}
@@ -161,22 +169,22 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
 .detail{display:none;position:fixed;inset:0;z-index:55;background:rgba(7,8,10,.72);align-items:center;justify-content:center;padding:14px}
 .detail.show{display:flex}
 .detail-box{width:min(860px,100%);background:var(--panel);color:var(--ice);border-radius:16px;overflow:hidden;max-height:92vh;display:flex;flex-direction:column;border:1px solid var(--line)}
-.detail-media{aspect-ratio:16/9;background:#0c0e12;position:relative}
-.detail-media img{width:100%;height:100%;object-fit:contain;background:#0c0e12}
-.gal-nav{position:absolute;top:50%;transform:translateY(-50%);border:0;background:rgba(7,8,10,.7);color:#fff;width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:18px}
+.detail-media{aspect-ratio:16/9;background:var(--stage);position:relative}
+.detail-media img{width:100%;height:100%;object-fit:contain;background:transparent}
+.gal-nav{position:absolute;top:50%;transform:translateY(-50%);border:0;background:rgba(4,32,42,.78);color:#fff;width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:18px}
 .gal-prev{left:10px}.gal-next{right:10px}
-.thumbs{display:flex;gap:6px;padding:8px;overflow:auto;background:#0c0e12}
-.thumbs img{width:84px;height:56px;object-fit:contain;background:#14181e;border-radius:6px;opacity:.65;cursor:pointer;border:2px solid transparent}
+.thumbs{display:flex;gap:6px;padding:8px;overflow:auto;background:#083644}
+.thumbs img{width:84px;height:56px;object-fit:contain;background:var(--stage);border-radius:6px;opacity:.72;cursor:pointer;border:2px solid transparent}
 .thumbs img.on{opacity:1;border-color:var(--race)}
 .detail-body{padding:16px;overflow:auto}
 .ads{
   display:grid;grid-template-columns:1.4fr .8fr;gap:12px;margin:0 0 16px
 }
 .ad-main,.ad-side{
-  position:relative;overflow:hidden;border-radius:14px;min-height:190px;background:#0c0e12;color:#fff;cursor:pointer;border:1px solid var(--line)
+  position:relative;overflow:hidden;border-radius:14px;min-height:190px;background:var(--stage);color:#fff;cursor:pointer;border:1px solid var(--line)
 }
-.ad-main img,.ad-side img{width:100%;height:100%;object-fit:contain;display:block;min-height:190px;background:#0c0e12}
-.ad-copy{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;background:linear-gradient(180deg,rgba(7,8,10,0),rgba(7,8,10,.92))}
+.ad-main img,.ad-side img{width:100%;height:100%;object-fit:contain;display:block;min-height:190px;background:transparent}
+.ad-copy{position:absolute;left:0;right:0;bottom:0;padding:36px 14px 12px;background:linear-gradient(180deg,rgba(4,40,54,0),rgba(4,32,42,.88) 42%,rgba(4,24,32,.96))}
 .ad-copy .kicker{color:var(--race);font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
 .ad-copy h3{margin:4px 0 0;font-size:1.15rem}
 .ad-copy p{margin:4px 0 0;color:rgba(255,255,255,.82);font-size:12px}
@@ -228,6 +236,14 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
   .pack-grid{grid-template-columns:1fr}
   .ads{grid-template-columns:1fr}
   .grid{grid-template-columns:1fr}
+  #entryOverlay{padding:8px;align-items:stretch}
+  #entryOverlay .modal{max-height:calc(100dvh - 16px);width:100%}
+  #entryOverlay .modal-h{padding:12px 48px 10px 14px}
+  #entryOverlay .modal-h h2{font-size:1.15rem;margin:4px 0}
+  #entryOverlay .modal-b{padding:8px 14px}
+  #entryOverlay .modal-f{padding:10px 14px}
+  #entryOverlay .field{margin:6px 0}
+  #entryOverlay .field input,#entryOverlay .field select{padding:9px 11px}
 }
 </style>
 </head>
@@ -437,52 +453,55 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
 <div class="overlay" id="entryOverlay" role="dialog" aria-modal="true">
   <div class="modal">
     <div class="modal-h">
+      <button type="button" class="modal-close" id="eCloseX" aria-label="Close">×</button>
       <p class="eyebrow">✦ MOTORSPORT</p>
       <h2 data-i18n="entryTitle">A few quick questions</h2>
       <p data-i18n="entryHint">Basic riding preferences so the board fits you.</p>
     </div>
     <div class="modal-b">
-      <div class="field"><label>Name (optional)</label><input id="eName" placeholder="e.g. Alex" data-i18n-ph="entryNamePh" /></div>
-      <div class="field"><label>Experience</label>
+      <div class="field"><label data-i18n="entryName">Name (optional)</label><input id="eName" placeholder="e.g. Alex" data-i18n-ph="entryNamePh" /></div>
+      <div class="field"><label data-i18n="entryExp">Experience</label>
         <select id="eExp">
-          <option value="">How long have you been riding?</option>
-          <option value="new">New rider</option>
-          <option value="1-3">1–3 years</option>
-          <option value="3plus">More than 3 years</option>
-          <option value="track">Track experience</option>
+          <option value="" data-i18n="entryExpPh">How long have you been riding?</option>
+          <option value="new" data-i18n="entryExpNew">New rider</option>
+          <option value="1-3" data-i18n="entryExpMid">1–3 years</option>
+          <option value="3plus" data-i18n="entryExpPlus">More than 3 years</option>
+          <option value="track" data-i18n="entryExpTrack">Track experience</option>
         </select>
       </div>
-      <div class="field"><label>Main use</label>
+      <div class="field"><label data-i18n="entryUse">Main use</label>
         <select id="eUse">
-          <option value="">What will you mainly use it for?</option>
-          <option value="city">City commuting</option>
-          <option value="weekend">Weekend rides</option>
-          <option value="tour">Touring</option>
-          <option value="track">Track days</option>
+          <option value="" data-i18n="entryUsePh">What will you mainly use it for?</option>
+          <option value="city" data-i18n="entryUseCity">City commuting</option>
+          <option value="weekend" data-i18n="entryUseWeekend">Weekend rides</option>
+          <option value="tour" data-i18n="entryUseTour">Touring</option>
+          <option value="track" data-i18n="entryUseTrack">Track days</option>
         </select>
       </div>
-      <div class="field"><label>Style</label>
+      <div class="field"><label data-i18n="entryStyle">Style</label>
         <select id="eBody">
-          <option value="">Which style do you prefer?</option>
-          <option value="super">Supersport</option>
-          <option value="naked">Naked / streetfighter</option>
-          <option value="adv">Adventure</option>
-          <option value="any">Open to all</option>
+          <option value="" data-i18n="entryStylePh">Which style do you prefer?</option>
+          <option value="super" data-i18n="entryStyleSuper">Supersport</option>
+          <option value="naked" data-i18n="entryStyleNaked">Naked / streetfighter</option>
+          <option value="adv" data-i18n="entryStyleAdv">Adventure</option>
+          <option value="any" data-i18n="entryStyleAny">Open to all</option>
         </select>
       </div>
-      <div class="field"><label>Priority</label>
+      <div class="field"><label data-i18n="entryFocus">Priority</label>
         <select id="eFocus">
-          <option value="">What matters most?</option>
-          <option value="power">Performance</option>
-          <option value="comfort">Comfort</option>
-          <option value="price">Value</option>
-          <option value="looks">Design</option>
+          <option value="" data-i18n="entryFocusPh">What matters most?</option>
+          <option value="power" data-i18n="entryFocusPower">Performance</option>
+          <option value="comfort" data-i18n="entryFocusComfort">Comfort</option>
+          <option value="price" data-i18n="entryFocusPrice">Value</option>
+          <option value="looks" data-i18n="entryFocusLooks">Design</option>
         </select>
       </div>
     </div>
     <div class="modal-f">
-      <button class="btn-main" type="button" id="eSave" disabled data-i18n="save">Save & continue →</button>
-      <p class="hint">Required once — then you can keep using the site.</p>
+      <button class="btn-main" type="button" id="eSave" data-i18n="save">Save & continue →</button>
+      <button class="btn-close" type="button" id="eClose" data-i18n="entryClose">Close</button>
+      <p class="hint" id="entryNeed" data-i18n="entryNeed">Choose the remaining answers, then continue.</p>
+      <p class="hint" data-i18n="entryOnce">Required once — then you can keep using the site.</p>
     </div>
   </div>
 </div>
@@ -502,12 +521,12 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
 
   const FX = { USD:1, GBP:0.782334, EUR:0.934272, AUD:1.534458, CNY:6.6887, SGD:1.299118, THB:33.898845, IDR:18428.689482, MYR:4.158757 };
   const MOTOR = {
-    en: { heroSub:"Global superbike intelligence · USD pricing · dealer WhatsApp.", search:"Search brand or model…", browse:"Browse superbikes →", filterSuper:"Superbike", launchHint:"Fifteen superbike launches, each with a full introduction, horsepower, and configuration.", entryNamePh:"e.g. Alex", entryTitle:"A few quick questions", entryHint:"Basic riding preferences so the board fits you." },
-    "zh-CN": { heroSub:"全球超级摩托情报 · 美金报价 · 经销商 WhatsApp。", search:"搜索品牌或车型…", browse:"进入摩托库 →", filterSuper:"超级摩托", launchHint:"十五场超级摩托发布会，每场都有完整介绍、马力和配置。", entryNamePh:"例如：小明", entryTitle:"几个简单问题", entryHint:"先了解你的骑行习惯，方便筛选车型。" },
-    "zh-TW": { heroSub:"全球超級摩托情報 · 美金報價 · 經銷商 WhatsApp。", search:"搜尋品牌或車型…", browse:"進入摩托庫 →", filterSuper:"超級摩托", launchHint:"十五場超級摩托發表會，每場都有完整介紹、馬力與配置。", entryNamePh:"例如：小明", entryTitle:"幾個簡單問題", entryHint:"先了解你的騎乘習慣，方便篩選車型。" },
-    ms: { heroSub:"Intel superbike global · harga USD · WhatsApp dealer.", search:"Cari jenama atau model…", browse:"Lihat superbike →", filterSuper:"Superbike", launchHint:"Lima belas pelancaran superbike, setiap satu dengan pengenalan penuh, kuasa kuda, dan konfigurasi.", entryNamePh:"cth. Amir", entryTitle:"Beberapa soalan ringkas", entryHint:"Keutamaan menunggang supaya papan lebih sesuai." },
-    ja: { heroSub:"グローバル・スーパーバイク情報 · USD価格 · ディーラーWhatsApp。", search:"ブランドまたは車種を検索…", browse:"モデルを見る →", filterSuper:"スーパーバイク", launchHint:"15のスーパーバイク発表。紹介、馬力、構成を掲載。", entryNamePh:"例：たろう", entryTitle:"かんたんな質問", entryHint:"ライディングの好みを教えてください。" },
-    ko: { heroSub:"글로벌 슈퍼바이크 정보 · USD 가격 · 딜러 WhatsApp.", search:"브랜드 또는 모델 검색…", browse:"모델 보기 →", filterSuper:"슈퍼바이크", launchHint:"슈퍼바이크 발표 15건. 소개, 마력, 구성을 담았습니다.", entryNamePh:"예: 민수", entryTitle:"간단한 질문", entryHint:"라이딩 취향을 알려 주세요." }
+    en: { heroSub:"Global superbike intelligence · USD pricing · dealer WhatsApp.", search:"Search brand or model…", browse:"Browse superbikes →", filterSuper:"Superbike", launchHint:"Fifteen superbike launches, each with a full introduction, horsepower, and configuration.", entryNamePh:"e.g. Alex", entryTitle:"A few quick questions", entryHint:"Basic riding preferences so the board fits you.", entryName:"Name (optional)", entryExp:"Experience", entryExpPh:"How long have you been riding?", entryExpNew:"New rider", entryExpMid:"1–3 years", entryExpPlus:"More than 3 years", entryExpTrack:"Track experience", entryUse:"Main use", entryUsePh:"What will you mainly use it for?", entryUseCity:"City commuting", entryUseWeekend:"Weekend rides", entryUseTour:"Touring", entryUseTrack:"Track days", entryStyle:"Style", entryStylePh:"Which style do you prefer?", entryStyleSuper:"Supersport", entryStyleNaked:"Naked / streetfighter", entryStyleAdv:"Adventure", entryStyleAny:"Open to all", entryFocus:"Priority", entryFocusPh:"What matters most?", entryFocusPower:"Performance", entryFocusComfort:"Comfort", entryFocusPrice:"Value", entryFocusLooks:"Design", entryClose:"Close", entryNeed:"Choose the remaining answers, then continue.", entryOnce:"Required once — then you can keep using the site." },
+    "zh-CN": { heroSub:"全球超级摩托情报 · 美金报价 · 经销商 WhatsApp。", search:"搜索品牌或车型…", browse:"进入摩托库 →", filterSuper:"超级摩托", launchHint:"十五场超级摩托发布会，每场都有完整介绍、马力和配置。", entryNamePh:"例如：小明", entryTitle:"几个简单问题", entryHint:"先了解你的骑行习惯，方便筛选车型。", entryName:"称呼（可选）", entryExp:"骑行经验", entryExpPh:"你骑了多久？", entryExpNew:"新手", entryExpMid:"1–3 年", entryExpPlus:"3 年以上", entryExpTrack:"有赛道经验", entryUse:"主要用途", entryUsePh:"你主要用来做什么？", entryUseCity:"城市通勤", entryUseWeekend:"周末骑行", entryUseTour:"长途旅行", entryUseTrack:"赛道日", entryStyle:"偏好风格", entryStylePh:"你更喜欢哪种风格？", entryStyleSuper:"仿赛", entryStyleNaked:"街车", entryStyleAdv:"探险", entryStyleAny:"都可以", entryFocus:"最看重", entryFocusPh:"你最在意什么？", entryFocusPower:"性能", entryFocusComfort:"舒适", entryFocusPrice:"性价比", entryFocusLooks:"外观", entryClose:"关闭", entryNeed:"请先选完剩下的问题，再继续。", entryOnce:"只需填写一次，之后可继续浏览。", save:"保存并继续 →" },
+    "zh-TW": { heroSub:"全球超級摩托情報 · 美金報價 · 經銷商 WhatsApp。", search:"搜尋品牌或車型…", browse:"進入摩托庫 →", filterSuper:"超級摩托", launchHint:"十五場超級摩托發表會，每場都有完整介紹、馬力與配置。", entryNamePh:"例如：小明", entryTitle:"幾個簡單問題", entryHint:"先了解你的騎乘習慣，方便篩選車型。", entryName:"稱呼（可選）", entryExp:"騎乘經驗", entryExpPh:"你騎了多久？", entryExpNew:"新手", entryExpMid:"1–3 年", entryExpPlus:"3 年以上", entryExpTrack:"有賽道經驗", entryUse:"主要用途", entryUsePh:"你主要用來做什麼？", entryUseCity:"城市通勤", entryUseWeekend:"週末騎乘", entryUseTour:"長途旅行", entryUseTrack:"賽道日", entryStyle:"偏好風格", entryStylePh:"你更喜歡哪種風格？", entryStyleSuper:"仿賽", entryStyleNaked:"街車", entryStyleAdv:"探險", entryStyleAny:"都可以", entryFocus:"最看重", entryFocusPh:"你最在意什麼？", entryFocusPower:"性能", entryFocusComfort:"舒適", entryFocusPrice:"性價比", entryFocusLooks:"外觀", entryClose:"關閉", entryNeed:"請先選完剩下的問題，再繼續。", entryOnce:"只需填寫一次，之後可繼續瀏覽。", save:"儲存並繼續 →" },
+    ms: { heroSub:"Intel superbike global · harga USD · WhatsApp dealer.", search:"Cari jenama atau model…", browse:"Lihat superbike →", filterSuper:"Superbike", launchHint:"Lima belas pelancaran superbike, setiap satu dengan pengenalan penuh, kuasa kuda, dan konfigurasi.", entryNamePh:"cth. Amir", entryTitle:"Beberapa soalan ringkas", entryHint:"Keutamaan menunggang supaya papan lebih sesuai.", entryName:"Nama (pilihan)", entryExp:"Pengalaman", entryExpPh:"Sudah berapa lama anda menunggang?", entryExpNew:"Penunggang baharu", entryExpMid:"1–3 tahun", entryExpPlus:"Lebih 3 tahun", entryExpTrack:"Pengalaman litar", entryUse:"Kegunaan utama", entryUsePh:"Untuk apa anda guna terutamanya?", entryUseCity:"Ulang-alik bandar", entryUseWeekend:"Tunggangan hujung minggu", entryUseTour:"Jelajah", entryUseTrack:"Hari litar", entryStyle:"Gaya", entryStylePh:"Gaya mana yang anda suka?", entryStyleSuper:"Supersport", entryStyleNaked:"Naked / streetfighter", entryStyleAdv:"Adventure", entryStyleAny:"Terbuka kepada semua", entryFocus:"Keutamaan", entryFocusPh:"Apa yang paling penting?", entryFocusPower:"Prestasi", entryFocusComfort:"Keselesaan", entryFocusPrice:"Nilai", entryFocusLooks:"Reka bentuk", entryClose:"Tutup", entryNeed:"Pilih jawapan yang tinggal, kemudian teruskan.", entryOnce:"Isi sekali sahaja.", save:"Simpan & teruskan →" },
+    ja: { heroSub:"グローバル・スーパーバイク情報 · USD価格 · ディーラーWhatsApp。", search:"ブランドまたは車種を検索…", browse:"モデルを見る →", filterSuper:"スーパーバイク", launchHint:"15のスーパーバイク発表。紹介、馬力、構成を掲載。", entryNamePh:"例：たろう", entryTitle:"かんたんな質問", entryHint:"ライディングの好みを教えてください。", entryName:"名前（任意）", entryExp:"経験", entryExpPh:"どのくらい乗っていますか？", entryExpNew:"初心者", entryExpMid:"1〜3年", entryExpPlus:"3年以上", entryExpTrack:"サーキット経験", entryUse:"主な用途", entryUsePh:"主に何に使いますか？", entryUseCity:"街乗り", entryUseWeekend:"週末のライド", entryUseTour:"ツーリング", entryUseTrack:"サーキット", entryStyle:"スタイル", entryStylePh:"どのスタイルが好みですか？", entryStyleSuper:"スーパースポーツ", entryStyleNaked:"ネイキッド", entryStyleAdv:"アドベンチャー", entryStyleAny:"どれでも", entryFocus:"重視する点", entryFocusPh:"いちばん大事なことは？", entryFocusPower:"性能", entryFocusComfort:"快適さ", entryFocusPrice:"価格", entryFocusLooks:"デザイン", entryClose:"閉じる", entryNeed:"残りの質問を選んでから続けてください。", entryOnce:"一度だけで、その後はそのまま使えます。", save:"保存して続ける →" },
+    ko: { heroSub:"글로벌 슈퍼바이크 정보 · USD 가격 · 딜러 WhatsApp.", search:"브랜드 또는 모델 검색…", browse:"모델 보기 →", filterSuper:"슈퍼바이크", launchHint:"슈퍼바이크 발표 15건. 소개, 마력, 구성을 담았습니다.", entryNamePh:"예: 민수", entryTitle:"간단한 질문", entryHint:"라이딩 취향을 알려 주세요.", entryName:"이름 (선택)", entryExp:"경험", entryExpPh:"얼마나 오래 타셨나요?", entryExpNew:"초보", entryExpMid:"1–3년", entryExpPlus:"3년 이상", entryExpTrack:"트랙 경험", entryUse:"주요 용도", entryUsePh:"주로 어디에 쓰나요?", entryUseCity:"도심 출퇴근", entryUseWeekend:"주말 라이딩", entryUseTour:"투어링", entryUseTrack:"트랙 데이", entryStyle:"스타일", entryStylePh:"어떤 스타일을 선호하나요?", entryStyleSuper:"슈퍼스포츠", entryStyleNaked:"네이키드", entryStyleAdv:"어드벤처", entryStyleAny:"모두 괜찮음", entryFocus:"우선순위", entryFocusPh:"무엇이 가장 중요한가요?", entryFocusPower:"성능", entryFocusComfort:"편안함", entryFocusPrice:"가격", entryFocusLooks:"디자인", entryClose:"닫기", entryNeed:"남은 항목을 고른 뒤 계속하세요.", entryOnce:"한 번만 입력하면 이후에는 바로 이용할 수 있습니다.", save:"저장하고 계속 →" }
   };
 
   const UI = {};
@@ -515,6 +534,32 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
     UI[code] = Object.assign({}, UI_BASE[code], MOTOR[code] || MOTOR.en);
     if (!MOTOR[code]) UI[code].filterSuper = UI[code].filterSuper === "Supercar" ? "Superbike" : (UI[code].filterSuper || "Superbike");
   });
+
+  function stagePhoto(img) {
+    if (!img || img.dataset.stage) return;
+    const mark = () => {
+      try {
+        const canvas = document.createElement("canvas");
+        canvas.width = 16;
+        canvas.height = 16;
+        const ctx = canvas.getContext("2d", { willReadFrequently: true });
+        ctx.drawImage(img, 0, 0, 16, 16);
+        const spots = [[0, 0], [15, 0], [0, 15], [15, 15], [8, 0], [8, 15]];
+        let white = 0;
+        spots.forEach((spot) => {
+          const px = ctx.getImageData(spot[0], spot[1], 1, 1).data;
+          if (px[3] > 220 && px[0] > 232 && px[1] > 232 && px[2] > 232) white += 1;
+        });
+        img.classList.toggle("blend-white", white >= 4);
+        img.dataset.stage = "1";
+      } catch (_) {}
+    };
+    if (img.complete && img.naturalWidth) mark();
+    else img.addEventListener("load", mark, { once: true });
+  }
+  function stagePhotos(root) {
+    (root || document).querySelectorAll(".card-media img, .ad-main img, .ad-side img, .detail-media img, .thumbs img, .launch-btn img, .launch-hero").forEach(stagePhoto);
+  }
 
   function photosOf(bike) {
     const files = Array.isArray(bike.gallery) && bike.gallery.length ? bike.gallery : [];
@@ -889,6 +934,7 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
           "</article>";
         document.getElementById("launchBack").onclick = () => { openLaunch = ""; renderLaunches(); };
         document.getElementById("launchPhotos").onclick = () => openDetail(bike.id);
+        stagePhotos(root);
         return;
       }
     }
@@ -906,6 +952,7 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
         root.scrollIntoView({ behavior: "smooth", block: "start" });
       };
     });
+    stagePhotos(root);
   }
 
   function filteredCars() {
@@ -928,6 +975,7 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
     bindCardButtons();
     renderLaunches();
     renderAds();
+    stagePhotos(document);
   }
 
   function bindCardButtons() {
@@ -955,7 +1003,11 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
     if (!detailBike) return;
     const photos = detailBike.photos;
     detailIndex = (i + photos.length) % photos.length;
-    document.getElementById("detailImg").src = photos[detailIndex];
+    const detailImg = document.getElementById("detailImg");
+    detailImg.classList.remove("blend-white");
+    delete detailImg.dataset.stage;
+    detailImg.src = photos[detailIndex];
+    stagePhoto(detailImg);
     document.querySelectorAll("#detailThumbs img").forEach((img, idx) => img.classList.toggle("on", idx === detailIndex));
   }
   function openDetail(id) {
@@ -969,6 +1021,7 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
     document.querySelectorAll("#detailThumbs img").forEach((img) => {
       img.onclick = () => showDetailPhoto(+img.getAttribute("data-idx"));
     });
+    stagePhotos(document.getElementById("detailThumbs"));
     showDetailPhoto(0);
     document.getElementById("detailTier").textContent = c.tier + " · " + c.brand;
     document.getElementById("detailName").textContent = c.name;
@@ -1089,13 +1142,28 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
   const eBody = document.getElementById("eBody");
   const eFocus = document.getElementById("eFocus");
   const eSave = document.getElementById("eSave");
-  function validateEntry() {
-    eSave.disabled = !(eExp.value && eUse.value && eBody.value && eFocus.value);
+  const eClose = document.getElementById("eClose");
+  const eCloseX = document.getElementById("eCloseX");
+  const entryNeed = document.getElementById("entryNeed");
+  function entryReady() {
+    return !!(eExp.value && eUse.value && eBody.value && eFocus.value);
   }
-  [eExp, eUse, eBody, eFocus].forEach((el) => el.addEventListener("change", validateEntry));
+  function validateEntry(showNeed) {
+    [eExp, eUse, eBody, eFocus].forEach((el) => el.classList.toggle("need", !!showNeed && !el.value));
+    if (entryNeed) entryNeed.classList.toggle("show", !!showNeed && !entryReady());
+  }
+  function closeEntry() {
+    if (entry) entry.classList.remove("show");
+    document.body.classList.remove("entry-open");
+  }
+  [eExp, eUse, eBody, eFocus].forEach((el) => {
+    el.addEventListener("change", () => validateEntry(false));
+    el.addEventListener("input", () => validateEntry(false));
+  });
   function openEntry() {
     if (entry) entry.classList.add("show");
     document.body.classList.add("entry-open");
+    validateEntry(false);
   }
   try { localStorage.removeItem(KEY_DONE); } catch (_) {}
   function startEntryClock() {
@@ -1107,11 +1175,17 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
     startEntryClock();
   }
   eSave.addEventListener("click", () => {
-    if (eSave.disabled) return;
-    entry.classList.remove("show");
-    document.body.classList.remove("entry-open");
+    if (!entryReady()) {
+      validateEntry(true);
+      const miss = [eExp, eUse, eBody, eFocus].find((el) => !el.value);
+      if (miss) miss.scrollIntoView({ block: "center", behavior: "smooth" });
+      return;
+    }
+    closeEntry();
     toast("Preferences saved");
   });
+  if (eClose) eClose.addEventListener("click", closeEntry);
+  if (eCloseX) eCloseX.addEventListener("click", closeEntry);
 
   applyI18n();
   renderCars();
