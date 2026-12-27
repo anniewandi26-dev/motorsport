@@ -200,7 +200,7 @@ a{color:inherit;text-decoration:none}
     <div class="hero-copy">
       <div class="brand-sub">MOTORSPORT · 71 HEAVY MOTORCYCLES</div>
       <h1>Motor<span style="color:var(--lux)">sport</span></h1>
-      <p data-i18n="heroSub">Global superbike intelligence · USD pricing · dealer WhatsApp · vouchers.</p>
+      <p data-i18n="heroSub">Global superbike intelligence · USD pricing · dealer WhatsApp.</p>
       <div class="search">
         <input id="q" data-i18n-ph="search" placeholder="Search brand or model…" />
         <button type="button" id="browseBtn" data-i18n="browse">Browse models →</button>
@@ -259,11 +259,6 @@ a{color:inherit;text-decoration:none}
       <button class="btn-main" type="button" id="dSend">Send</button>
     </section>
 
-    <section class="panel" id="view-vouchers">
-      <h2 data-i18n="vouchers">My vouchers</h2>
-      <p id="voucherList" data-i18n="noVoucher">No vouchers yet — complete preferences to claim.</p>
-    </section>
-
     <section class="panel" id="view-subscribe">
       <h2 data-i18n="subscribe">Subscribe updates</h2>
       <div class="field"><label>Email</label><input id="subEmail" type="email" placeholder="name@company.com" /></div>
@@ -312,83 +307,51 @@ a{color:inherit;text-decoration:none}
   <div class="modal">
     <div class="modal-h">
       <p class="eyebrow">✦ MOTORSPORT</p>
-      <h2 data-i18n="entryTitle">What should we call you?</h2>
-      <p data-i18n="entryHint">Quick preferences so we can tailor the board.</p>
+      <h2 data-i18n="entryTitle">A few quick questions</h2>
+      <p data-i18n="entryHint">Basic riding preferences so the board fits you.</p>
     </div>
     <div class="modal-b">
       <div class="field"><label>Name (optional)</label><input id="eName" placeholder="e.g. Alex" data-i18n-ph="entryNamePh" /></div>
-      <div class="field"><label>Timeline</label>
-        <select id="eRole">
-          <option value="">When do you plan to decide?</option>
-          <option value="this-month">This month</option>
-          <option value="1-3">In 1–3 months</option>
-          <option value="3-6">In 3–6 months</option>
-          <option value="research">Just researching</option>
-          <option value="replace">Replacing current bike</option>
-          <option value="browse">No timeline yet</option>
+      <div class="field"><label>Experience</label>
+        <select id="eExp">
+          <option value="">How long have you been riding?</option>
+          <option value="new">New rider</option>
+          <option value="1-3">1–3 years</option>
+          <option value="3plus">More than 3 years</option>
+          <option value="track">Track experience</option>
         </select>
       </div>
-      <div class="field"><label>Budget</label>
-        <select id="eBudget">
-          <option value="">Comfortable budget?</option>
-          <option value="8">$6,000 – $12,000</option>
-          <option value="12">$12,000 – $22,000</option>
-          <option value="22">$22,000 – $40,000</option>
-          <option value="40">$40,000+</option>
-          <option value="flex">Flexible</option>
+      <div class="field"><label>Main use</label>
+        <select id="eUse">
+          <option value="">What will you mainly use it for?</option>
+          <option value="city">City commuting</option>
+          <option value="weekend">Weekend rides</option>
+          <option value="tour">Touring</option>
+          <option value="track">Track days</option>
         </select>
       </div>
       <div class="field"><label>Style</label>
         <select id="eBody">
-          <option value="">Bike style?</option>
+          <option value="">Which style do you prefer?</option>
           <option value="super">Supersport</option>
           <option value="naked">Naked / streetfighter</option>
-          <option value="hyper">Hyperbike</option>
-          <option value="cafe">Café / neo-retro</option>
+          <option value="adv">Adventure</option>
           <option value="any">Open to all</option>
         </select>
       </div>
-      <div class="field"><label>Powertrain</label>
-        <select id="ePower">
-          <option value="">Powertrain?</option>
-          <option value="petrol">Petrol</option>
-          <option value="supercharged">Supercharged</option>
-          <option value="ev">Electric</option>
-          <option value="perf">Track superbike</option>
-          <option value="any">Open to all</option>
+      <div class="field"><label>Priority</label>
+        <select id="eFocus">
+          <option value="">What matters most?</option>
+          <option value="power">Performance</option>
+          <option value="comfort">Comfort</option>
+          <option value="price">Value</option>
+          <option value="looks">Design</option>
         </select>
       </div>
     </div>
     <div class="modal-f">
       <button class="btn-main" type="button" id="eSave" disabled data-i18n="save">Save & continue →</button>
       <p class="hint">Required once — then you can keep using the site.</p>
-    </div>
-  </div>
-</div>
-
-<div class="overlay" id="promoOverlay" role="dialog" aria-modal="true">
-  <div class="modal">
-    <div class="modal-h">
-      <p class="eyebrow">LIMITED OFFERS</p>
-      <h2 data-i18n="promoTitle">Claim Cashback & promo pack</h2>
-      <p>Pick exactly 3 offers for the pack. Cashback can be claimed on its own.</p>
-    </div>
-    <div class="modal-b">
-      <div class="field"><label>$3000 OEM Cashback</label>
-        <button class="btn-main" type="button" id="claimCash" style="margin-top:6px" data-i18n="cash">Claim Cashback</button>
-      </div>
-      <p style="font-weight:800;margin:8px 0" data-i18n="packPick">Promo pack — select 3</p>
-      <div class="pack-grid" id="packs">
-        <div class="pack" data-id="finance">0% / low finance</div>
-        <div class="pack" data-id="tradein">Trade-in bonus</div>
-        <div class="pack" data-id="service">Service package</div>
-        <div class="pack" data-id="gear">Riding gear credit</div>
-        <div class="pack" data-id="gift">Welcome gift</div>
-        <div class="pack" data-id="parts">OEM parts credit</div>
-      </div>
-      <p class="hint" id="packCount">Selected 0/3</p>
-      <button class="btn-main" type="button" id="claimPack" disabled style="margin-top:10px" data-i18n="claimPack">Claim pack</button>
-      <button class="ghost" type="button" id="promoLater" style="width:100%;margin-top:8px" data-i18n="done">Done — view vouchers</button>
     </div>
   </div>
 </div>
@@ -407,12 +370,12 @@ a{color:inherit;text-decoration:none}
 
   const FX = { USD:1, GBP:0.782334, EUR:0.934272, AUD:1.534458, CNY:6.6887, SGD:1.299118, THB:33.898845, IDR:18428.689482, MYR:4.158757 };
   const MOTOR = {
-    en: { heroSub:"Global superbike intelligence · USD pricing · dealer WhatsApp · vouchers.", search:"Search brand or model…", browse:"Browse superbikes →", filterSuper:"Superbike", launchHint:"Launch board — featured superbikes from the full catalog.", entryNamePh:"e.g. Alex" },
-    "zh-CN": { heroSub:"全球超级摩托情报 · 美金报价 · 经销商 WhatsApp · 优惠券。", search:"搜索品牌或车型…", browse:"进入摩托库 →", filterSuper:"超级摩托", launchHint:"发布看板 — 从完整车型库精选超级摩托。", entryNamePh:"例如：小明" },
-    "zh-TW": { heroSub:"全球超級摩托情報 · 美金報價 · 經銷商 WhatsApp · 優惠券。", search:"搜尋品牌或車型…", browse:"進入摩托庫 →", filterSuper:"超級摩托", launchHint:"發表看板 — 從完整車型庫精選超級摩托。", entryNamePh:"例如：小明" },
-    ms: { heroSub:"Intel superbike global · harga USD · WhatsApp dealer · baucar.", search:"Cari jenama atau model…", browse:"Lihat superbike →", filterSuper:"Superbike", launchHint:"Papan pelancaran — superbike terpilih.", entryNamePh:"cth. Amir" },
-    ja: { heroSub:"グローバル・スーパーバイク情報 · USD価格 · ディーラーWhatsApp · バウチャー。", search:"ブランドまたは車種を検索…", browse:"モデルを見る →", filterSuper:"スーパーバイク", launchHint:"発売ボード — 注目スーパーバイク。", entryNamePh:"例：たろう" },
-    ko: { heroSub:"글로벌 슈퍼바이크 정보 · USD 가격 · 딜러 WhatsApp · 바우처.", search:"브랜드 또는 모델 검색…", browse:"모델 보기 →", filterSuper:"슈퍼바이크", launchHint:"출시 보드 — 주요 슈퍼바이크.", entryNamePh:"예: 민수" }
+    en: { heroSub:"Global superbike intelligence · USD pricing · dealer WhatsApp.", search:"Search brand or model…", browse:"Browse superbikes →", filterSuper:"Superbike", launchHint:"Launch board — featured superbikes from the full catalog.", entryNamePh:"e.g. Alex", entryTitle:"A few quick questions", entryHint:"Basic riding preferences so the board fits you." },
+    "zh-CN": { heroSub:"全球超级摩托情报 · 美金报价 · 经销商 WhatsApp。", search:"搜索品牌或车型…", browse:"进入摩托库 →", filterSuper:"超级摩托", launchHint:"发布看板 — 从完整车型库精选超级摩托。", entryNamePh:"例如：小明", entryTitle:"几个简单问题", entryHint:"先了解你的骑行习惯，方便筛选车型。" },
+    "zh-TW": { heroSub:"全球超級摩托情報 · 美金報價 · 經銷商 WhatsApp。", search:"搜尋品牌或車型…", browse:"進入摩托庫 →", filterSuper:"超級摩托", launchHint:"發表看板 — 從完整車型庫精選超級摩托。", entryNamePh:"例如：小明", entryTitle:"幾個簡單問題", entryHint:"先了解你的騎乘習慣，方便篩選車型。" },
+    ms: { heroSub:"Intel superbike global · harga USD · WhatsApp dealer.", search:"Cari jenama atau model…", browse:"Lihat superbike →", filterSuper:"Superbike", launchHint:"Papan pelancaran — superbike terpilih.", entryNamePh:"cth. Amir", entryTitle:"Beberapa soalan ringkas", entryHint:"Keutamaan menunggang supaya papan lebih sesuai." },
+    ja: { heroSub:"グローバル・スーパーバイク情報 · USD価格 · ディーラーWhatsApp。", search:"ブランドまたは車種を検索…", browse:"モデルを見る →", filterSuper:"スーパーバイク", launchHint:"発売ボード — 注目スーパーバイク。", entryNamePh:"例：たろう", entryTitle:"かんたんな質問", entryHint:"ライディングの好みを教えてください。" },
+    ko: { heroSub:"글로벌 슈퍼바이크 정보 · USD 가격 · 딜러 WhatsApp.", search:"브랜드 또는 모델 검색…", browse:"모델 보기 →", filterSuper:"슈퍼바이크", launchHint:"출시 보드 — 주요 슈퍼바이크.", entryNamePh:"예: 민수", entryTitle:"간단한 질문", entryHint:"라이딩 취향을 알려 주세요." }
   };
 
   const UI = {};
@@ -436,14 +399,12 @@ a{color:inherit;text-decoration:none}
   });
 
   const KEY_DONE = "motorsport.full.entry.v3";
-  const KEY_VOUCHERS = "motorsport.full.vouchers.v3";
   const KEY_GEO = "motorsport.full.geoLocale.v10";
   const KEY_MARKET = "motorsport.full.market.v9";
   const DELAY = 10000;
   const params = new URLSearchParams(location.search);
   if (params.has("entry") || params.has("restart")) {
     localStorage.removeItem(KEY_DONE);
-    localStorage.removeItem(KEY_VOUCHERS);
     history.replaceState(null, "", location.pathname + location.hash);
   }
   if (params.has("geo") || params.has("resetgeo")) {
@@ -882,10 +843,12 @@ a{color:inherit;text-decoration:none}
     carsEl.style.display = "none";
     ads.style.display = "none";
     const panel = document.getElementById("view-" + name);
-    if (panel) {
-      panel.classList.add("show");
-      panel.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (!panel) {
+      showView("models");
+      return;
     }
+    panel.classList.add("show");
+    panel.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   document.querySelectorAll("[data-view]").forEach((btn) => {
@@ -909,79 +872,28 @@ a{color:inherit;text-decoration:none}
   document.getElementById("subBtn").addEventListener("click", () => toast("Subscribed (demo)"));
 
   const entry = document.getElementById("entryOverlay");
-  const eRole = document.getElementById("eRole");
-  const eBudget = document.getElementById("eBudget");
+  const eExp = document.getElementById("eExp");
+  const eUse = document.getElementById("eUse");
   const eBody = document.getElementById("eBody");
-  const ePower = document.getElementById("ePower");
+  const eFocus = document.getElementById("eFocus");
   const eSave = document.getElementById("eSave");
   function validateEntry() {
-    eSave.disabled = !(eRole.value && eBudget.value && eBody.value && ePower.value);
+    eSave.disabled = !(eExp.value && eUse.value && eBody.value && eFocus.value);
   }
-  [eRole, eBudget, eBody, ePower].forEach((el) => el.addEventListener("change", validateEntry));
+  [eExp, eUse, eBody, eFocus].forEach((el) => el.addEventListener("change", validateEntry));
   function openEntry() {
     if (entry) entry.classList.add("show");
-  }
-  function openPromo() {
-    const promo = document.getElementById("promoOverlay");
-    if (promo) promo.classList.add("show");
   }
   try { localStorage.removeItem(KEY_DONE); } catch (_) {}
   window.setTimeout(openEntry, DELAY);
   eSave.addEventListener("click", () => {
     if (eSave.disabled) return;
     entry.classList.remove("show");
-    window.setTimeout(openPromo, 120);
-  });
-
-  const selected = new Set();
-  const packCount = document.getElementById("packCount");
-  const claimPack = document.getElementById("claimPack");
-  document.querySelectorAll("#packs .pack").forEach((p) => {
-    p.addEventListener("click", () => {
-      const id = p.getAttribute("data-id");
-      if (selected.has(id)) selected.delete(id);
-      else if (selected.size < 3) selected.add(id);
-      p.classList.toggle("on", selected.has(id));
-      packCount.textContent = "Selected " + selected.size + "/3";
-      claimPack.disabled = selected.size !== 3;
-    });
-  });
-  function readVouchers() {
-    try { return JSON.parse(localStorage.getItem(KEY_VOUCHERS) || "[]"); } catch { return []; }
-  }
-  function writeVouchers(list) {
-    localStorage.setItem(KEY_VOUCHERS, JSON.stringify(list));
-    renderVouchers();
-  }
-  function renderVouchers() {
-    const list = readVouchers();
-    const el = document.getElementById("voucherList");
-    if (!list.length) el.textContent = ui().noVoucher;
-    else el.innerHTML = list.map((v) => "<div class='pack' style='margin:6px 0'>" + v + "</div>").join("");
-  }
-  document.getElementById("claimCash").addEventListener("click", () => {
-    const list = readVouchers();
-    if (!list.includes("$3000 OEM Cashback")) list.push("$3000 OEM Cashback");
-    writeVouchers(list);
-    toast("Cashback saved");
-  });
-  claimPack.addEventListener("click", () => {
-    const list = readVouchers();
-    [...selected].forEach((id) => {
-      const label = "Pack · " + id;
-      if (!list.includes(label)) list.push(label);
-    });
-    writeVouchers(list);
-    toast("Promo pack saved");
-  });
-  document.getElementById("promoLater").addEventListener("click", () => {
-    document.getElementById("promoOverlay").classList.remove("show");
-    showView("vouchers");
+    toast("Preferences saved");
   });
 
   applyI18n();
   renderCars();
-  renderVouchers();
 
   const safariBlocked = bootSafariGate();
   document.getElementById("safariCta").addEventListener("click", openWithSafari);
@@ -1007,7 +919,6 @@ a{color:inherit;text-decoration:none}
     renderLangList();
     renderFinanceOptions();
     renderCars();
-    renderVouchers();
     console.info("[Motorsport geo]", geo.country || "unknown", "→ locale", locale, "→ market", marketId, safariBlocked ? "· safari-gate" : "· iphone-safari", geo.fromGeo ? "(ip)" : "(fallback)");
   });
 
