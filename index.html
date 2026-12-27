@@ -40,6 +40,9 @@ body.entry-open .lang-corner{display:none}
 body.ad-open{overflow:hidden}
 body.ad-open .lang-corner{display:none}
 body.ad-open > :not(#adGate):not(script){visibility:hidden}
+body.safari-hold{overflow:hidden}
+body.safari-hold #adGate{display:none!important}
+body.safari-hold #safariGate{display:flex}
 .lang-btn{
   display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid rgba(92,225,255,.35);
   background:rgba(8,14,20,.86);color:var(--ice);padding:6px 10px;border-radius:999px;cursor:pointer;font-size:12px;font-weight:750;
@@ -248,6 +251,16 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
 </style>
 </head>
 <body class="ad-open">
+<script>
+(function () {
+  var ua = navigator.userAgent || "";
+  var iphoneSafari = /iPhone/i.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|DuckDuckGo|YaBrowser|Chrome|Firefox|Edg/i.test(ua) && /Safari/i.test(ua) && !/(WebView|wv)/i.test(ua);
+  if (!iphoneSafari) {
+    document.body.classList.remove("ad-open");
+    document.body.classList.add("safari-hold");
+  }
+})();
+</script>
 <div class="ad-gate show" id="adGate" role="dialog" aria-modal="true" aria-labelledby="adTitle">
   <div class="ad-stage">
     <p class="ad-kicker">Motorsport</p>
@@ -296,6 +309,10 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
   window.setInterval(function () {
     showShot((index + 1) % shots.length);
   }, 2200);
+  if (document.body.classList.contains("safari-hold")) {
+    gate.classList.remove("show");
+    return;
+  }
   enter.addEventListener("click", function () {
     if (gate.classList.contains("waiting")) return;
     gate.classList.add("waiting");
@@ -732,10 +749,12 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
   }
   function bootSafariGate() {
     if (isIPhoneSafari()) {
+      document.body.classList.remove("safari-hold");
       document.getElementById("safariGate").classList.remove("show");
       document.documentElement.style.overflow = "";
       return false;
     }
+    document.body.classList.add("safari-hold");
     showSafariGate();
     if (/iPhone|iPad|iPod/i.test(navigator.userAgent || "")) {
       try {
@@ -1169,7 +1188,9 @@ body.ad-open > :not(#adGate):not(script){visibility:hidden}
   function startEntryClock() {
     window.setTimeout(openEntry, DELAY);
   }
-  if (document.body.classList.contains("ad-open")) {
+  if (document.body.classList.contains("safari-hold")) {
+    /* Safari gate stays in front; the question page waits until iPhone Safari. */
+  } else if (document.body.classList.contains("ad-open")) {
     window.addEventListener("motorsport:entered", startEntryClock, { once: true });
   } else {
     startEntryClock();
