@@ -97,22 +97,26 @@ a{color:inherit;text-decoration:none}
 .footer{padding:24px 14px;text-align:center;color:var(--steel);font-size:12px;border-top:1px solid var(--line);background:var(--carbon)}
 .overlay{position:fixed;inset:0;z-index:60;background:rgba(7,8,10,.72);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:14px;overflow:auto}
 .overlay.show{display:flex}
-.safari-gate{position:fixed;inset:0;z-index:100;background:rgba(7,8,10,.78);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:16px}
+.safari-gate{position:fixed;inset:0;z-index:100;background:#05070a;display:none;align-items:center;justify-content:center;padding:16px;overflow:hidden}
 .safari-gate.show{display:flex}
+.safari-bg{position:absolute;inset:0}
+.safari-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity .55s ease}
+.safari-bg img.on{opacity:1}
+.safari-veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,10,.28),rgba(5,7,10,.55) 48%,rgba(5,7,10,.72))}
 .safari-card{
-  width:min(440px,100%);background:var(--panel);
-  border-radius:16px;border:1px solid rgba(92,225,255,.4);box-shadow:0 28px 70px rgba(0,0,0,.5);
+  position:relative;z-index:1;width:min(440px,100%);background:transparent;
+  border-radius:16px;border:1px solid transparent;box-shadow:none;
   overflow:hidden;color:var(--ice)
 }
-.safari-card .sh{background:#0b0d11;color:#fff;padding:18px 18px 16px;border-bottom:2px solid var(--race)}
-.safari-card .sh .eyebrow{margin:0;color:var(--race);font-size:11px;letter-spacing:.2em;font-weight:800;text-transform:uppercase}
-.safari-card .sh h2{margin:10px 0 0;font-size:1.35rem;letter-spacing:-.02em;color:#fff}
-.safari-card .sb{padding:18px}
-.safari-card .sb .body{margin:0 0 12px;font-size:15px;line-height:1.55;color:var(--ice);font-weight:600}
-.safari-card .sb .note{margin:0 0 16px;font-size:12px;line-height:1.5;color:var(--steel)}
+.safari-card .sh{background:transparent;color:#fff;padding:8px 8px 4px;border-bottom:0}
+.safari-card .sh .eyebrow{margin:0;color:var(--race);font-size:11px;letter-spacing:.2em;font-weight:800;text-transform:uppercase;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.safari-card .sh h2{margin:10px 0 0;font-size:1.45rem;letter-spacing:-.02em;color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.75)}
+.safari-card .sb{padding:12px 8px 8px}
+.safari-card .sb .body{margin:0 0 14px;font-size:1.2rem;line-height:1.35;color:#fff;font-weight:800;letter-spacing:-.02em;text-shadow:0 2px 18px rgba(0,0,0,.8)}
+.safari-card .sb .note{margin:0 0 16px;font-size:12px;line-height:1.5;color:rgba(238,243,248,.86);text-shadow:0 1px 10px rgba(0,0,0,.7)}
 .safari-card .cta{width:100%;border:0;border-radius:10px;padding:14px;background:var(--race);color:#041016;font-weight:800;cursor:pointer;font-size:15px}
 .safari-card .cta:active{transform:scale(.99)}
-.safari-card .hint{margin:10px 0 0;font-size:11px;color:var(--steel);text-align:center;line-height:1.4}
+.safari-card .hint{margin:10px 0 0;font-size:11px;color:rgba(238,243,248,.82);text-align:center;line-height:1.4;text-shadow:0 1px 10px rgba(0,0,0,.7)}
 .modal{width:min(520px,100%);max-height:min(92vh,880px);display:flex;flex-direction:column;background:var(--panel);color:var(--ice);border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5)}
 .modal-h{background:#0b0d11;color:#fff;padding:16px 18px;border-bottom:2px solid var(--race)}
 .modal-h .eyebrow{color:var(--race);font-size:11px;letter-spacing:.22em;font-weight:700;text-transform:uppercase;margin:0}
@@ -270,13 +274,18 @@ a{color:inherit;text-decoration:none}
 <footer class="footer">Motorsport Full Platform Sample · 71 heavy motorcycles · 36 languages · USD pricing</footer>
 
 <div class="safari-gate" id="safariGate" role="alertdialog" aria-modal="true" aria-labelledby="safariTitle">
+  <div class="safari-bg" aria-hidden="true">
+    <img id="safariBgA" alt="" />
+    <img id="safariBgB" alt="" />
+  </div>
+  <div class="safari-veil" aria-hidden="true"></div>
   <div class="safari-card">
     <div class="sh">
       <p class="eyebrow" id="safariEyebrow">Safari recommended</p>
       <h2 id="safariTitle">Open this page in Safari</h2>
     </div>
     <div class="sb">
-      <p class="body" id="safariBody">Using Safari to open this page gives smoother controls and a richer, more colourful viewing experience.</p>
+      <p class="body" id="safariBody">New heavy motorcycles. Real photos. USD pricing.</p>
       <p class="note" id="safariNote">After you open this page in Safari, the site runs normally. This notice stays hidden in Safari.</p>
       <button type="button" class="cta" id="safariCta">Open with Safari</button>
       <p class="hint" id="safariHint">If Safari does not open automatically, copy the link and paste it into Safari.</p>
@@ -516,11 +525,41 @@ a{color:inherit;text-decoration:none}
       if (el) el.textContent = map[id];
     });
   }
+  let safariSlideTimer = 0;
+  function startSafariSlides() {
+    const shots = BIKES.flatMap((bike) => bike.photos || []).filter(Boolean);
+    const front0 = document.getElementById("safariBgA");
+    const back0 = document.getElementById("safariBgB");
+    if (!shots.length || !front0 || !back0) return;
+    let index = 0;
+    let front = front0;
+    let back = back0;
+    front.src = shots[0];
+    front.classList.add("on");
+    if (safariSlideTimer) clearInterval(safariSlideTimer);
+    safariSlideTimer = setInterval(() => {
+      index = (index + 1) % shots.length;
+      const next = shots[index];
+      const reveal = () => {
+        back.classList.add("on");
+        front.classList.remove("on");
+        const swap = front;
+        front = back;
+        back = swap;
+      };
+      back.onload = () => {
+        back.onload = null;
+        reveal();
+      };
+      back.src = next;
+    }, 2500);
+  }
   function showSafariGate() {
     const gate = document.getElementById("safariGate");
     if (!gate) return;
     applySafariI18n();
     gate.classList.add("show");
+    startSafariSlides();
     document.documentElement.style.overflow = "hidden";
   }
   function bootSafariGate() {
