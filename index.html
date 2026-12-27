@@ -36,6 +36,8 @@ a{color:inherit;text-decoration:none}
 .lang{position:relative}
 .lang-corner{position:fixed;top:12px;right:12px;z-index:70}
 body.entry-open .lang-corner{display:none}
+body.ad-open{overflow:hidden}
+body.ad-open .lang-corner{display:none}
 .lang-btn{
   display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid rgba(92,225,255,.35);
   background:rgba(8,14,20,.86);color:var(--ice);padding:6px 10px;border-radius:999px;cursor:pointer;font-size:12px;font-weight:750;
@@ -177,6 +179,39 @@ body.entry-open .lang-corner{display:none}
 .ad-copy .kicker{color:var(--race);font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
 .ad-copy h3{margin:4px 0 0;font-size:1.15rem}
 .ad-copy p{margin:4px 0 0;color:rgba(255,255,255,.82);font-size:12px}
+.ad-gate{
+  position:fixed;inset:0;z-index:120;display:none;align-items:stretch;justify-content:center;
+  overflow:hidden;color:#04202a;
+  background:
+    radial-gradient(circle at 50% 28%, #ffffff 0%, #c8fbff 26%, #3ad7f2 58%, #087ea3 100%);
+}
+.ad-gate.show{display:flex}
+.ad-gate::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(118deg, rgba(255,255,255,.5) 0%, rgba(255,255,255,0) 36%),
+    repeating-linear-gradient(135deg, rgba(255,255,255,.18) 0 18px, rgba(255,255,255,0) 18px 42px);
+}
+.ad-stage{position:relative;z-index:1;width:min(520px,100%);min-height:100%;display:flex;flex-direction:column;padding:22px 20px 20px}
+.ad-kicker{margin:0;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:#06485c}
+.ad-stage h1{margin:10px 0 0;font-size:clamp(2.4rem,9vw,4.2rem);line-height:.92;letter-spacing:-.05em;color:#04202a}
+.ad-stage h1 span{color:#fff;text-shadow:0 8px 24px rgba(4,48,64,.28)}
+.ad-lead{margin:10px 0 0;max-width:28ch;font-size:15px;line-height:1.45;font-weight:700;color:#06485c}
+.ad-bike-wrap{position:relative;flex:1;min-height:280px;margin:2px 0 8px}
+.ad-bike-wrap img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center 38%;filter:drop-shadow(0 22px 28px rgba(4,48,64,.32))}
+.ad-bike-name{position:absolute;left:0;bottom:8px;margin:0;padding:7px 12px;border-radius:999px;background:rgba(4,32,42,.82);color:#fff;font-size:12px;font-weight:800}
+.ad-enter{
+  width:100%;border:0;border-radius:14px;padding:16px 18px;background:#04202a;color:#fff;
+  font-size:18px;font-weight:800;letter-spacing:.08em;cursor:pointer
+}
+.ad-enter:active{transform:scale(.99)}
+.ad-wait{display:none;padding:8px 2px 6px}
+.ad-gate.waiting .ad-enter{display:none}
+.ad-gate.waiting .ad-wait{display:block}
+.ad-bar{height:8px;border-radius:999px;background:rgba(4,32,42,.16);overflow:hidden}
+.ad-bar i{display:block;height:100%;width:0;border-radius:inherit;background:#04202a}
+.ad-gate.waiting .ad-bar i{animation:adFill 8s linear forwards}
+@keyframes adFill{from{width:0}to{width:100%}}
 @media (max-width:720px){
   .header{padding:10px 12px;gap:8px}
   .header{grid-template-columns:auto 1fr auto auto;padding:8px 10px}
@@ -195,7 +230,7 @@ body.entry-open .lang-corner{display:none}
 }
 </style>
 </head>
-<body>
+<body class="ad-open">
 <header class="header" id="header">
   <div class="logo">MS</div>
   <div>
@@ -297,6 +332,65 @@ body.entry-open .lang-corner{display:none}
 </main>
 
 <footer class="footer">Motorsport Full Platform Sample · 71 heavy motorcycles · 36 languages · USD pricing</footer>
+
+<div class="ad-gate show" id="adGate" role="dialog" aria-modal="true" aria-labelledby="adTitle">
+  <div class="ad-stage">
+    <p class="ad-kicker">Motorsport</p>
+    <h1 id="adTitle">New<br /><span>superbikes</span></h1>
+    <p class="ad-lead">Real sales photos. Heavy motorcycles ready to view.</p>
+    <div class="ad-bike-wrap">
+      <img id="adBike" alt="Ducati Panigale V4" src="images/hero/ducati-panigale-v4.png" />
+      <p class="ad-bike-name" id="adBikeName">Ducati Panigale V4</p>
+    </div>
+    <button type="button" class="ad-enter" id="adEnter">Enter</button>
+    <div class="ad-wait" id="adWait" aria-hidden="true">
+      <div class="ad-bar"><i></i></div>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var gate = document.getElementById("adGate");
+  var img = document.getElementById("adBike");
+  var name = document.getElementById("adBikeName");
+  var enter = document.getElementById("adEnter");
+  var shots = [
+    ["images/hero/ducati-panigale-v4.png", "Ducati Panigale V4"],
+    ["images/hero/kawasaki-ninja-h2.png", "Kawasaki Ninja H2"],
+    ["images/hero/kawasaki-ninja-zx-10r.png", "Kawasaki Ninja ZX-10R"],
+    ["images/hero/suzuki-gsx-r1000r.png", "Suzuki GSX-R1000R"],
+    ["images/hero/suzuki-hayabusa.png", "Suzuki Hayabusa"],
+    ["images/hero/ducati-panigale-v4-r.png", "Ducati Panigale V4 R"],
+    ["images/hero/ducati-streetfighter-v4.png", "Ducati Streetfighter V4"],
+    ["images/hero/ktm-990-rc-r.png", "KTM 990 RC R"]
+  ];
+  var index = 0;
+  function showShot(next) {
+    index = next;
+    img.src = shots[index][0];
+    img.alt = shots[index][1];
+    name.textContent = shots[index][1];
+  }
+  shots.forEach(function (shot) {
+    var pre = new Image();
+    pre.src = shot[0];
+  });
+  window.setInterval(function () {
+    showShot((index + 1) % shots.length);
+  }, 2200);
+  enter.addEventListener("click", function () {
+    if (gate.classList.contains("waiting")) return;
+    gate.classList.add("waiting");
+    enter.disabled = true;
+    window.setTimeout(function () {
+      gate.classList.remove("show");
+      gate.classList.add("done");
+      document.body.classList.remove("ad-open");
+      window.dispatchEvent(new Event("motorsport:entered"));
+    }, 8000);
+  });
+})();
+</script>
 
 <div class="safari-gate" id="safariGate" role="alertdialog" aria-modal="true" aria-labelledby="safariTitle">
   <div class="safari-bg" aria-hidden="true">
@@ -1001,7 +1095,14 @@ body.entry-open .lang-corner{display:none}
     document.body.classList.add("entry-open");
   }
   try { localStorage.removeItem(KEY_DONE); } catch (_) {}
-  window.setTimeout(openEntry, DELAY);
+  function startEntryClock() {
+    window.setTimeout(openEntry, DELAY);
+  }
+  if (document.body.classList.contains("ad-open")) {
+    window.addEventListener("motorsport:entered", startEntryClock, { once: true });
+  } else {
+    startEntryClock();
+  }
   eSave.addEventListener("click", () => {
     if (eSave.disabled) return;
     entry.classList.remove("show");
