@@ -1,0 +1,700 @@
+{
+  "ui": {
+    "en": { "back": "All launches", "specs": "Configuration", "photos": "View photos", "price": "Board price" },
+    "ms": { "back": "Semua pelancaran", "specs": "Konfigurasi", "photos": "Lihat foto", "price": "Harga papan" },
+    "zh-CN": { "back": "全部发布会", "specs": "配置", "photos": "查看照片", "price": "看板价格" },
+    "zh-TW": { "back": "全部發表會", "specs": "配置", "photos": "查看照片", "price": "看板價格" }
+  },
+  "items": [
+    {
+      "id": "ducati-panigale-v4",
+      "bikeId": "ducati-panigale-v4",
+      "copy": {
+        "en": {
+          "title": "Ducati Panigale V4",
+          "kicker": "1,103 cc Desmosedici Stradale V4 · 209 hp",
+          "body": [
+            "The Panigale V4 is Ducati’s current road-going superbike built around the Desmosedici Stradale. The 1,103 cc 90-degree V4 uses a counter-rotating crankshaft and desmodromic valves, the same architecture Ducati developed from its MotoGP engine. For the US market Ducati lists 209 hp at 12,750 rpm and 121.3 Nm at 11,250 rpm. The European figure is 216 hp at 13,500 rpm. Wet weight without fuel is 191 kg, and the seat height is 850 mm.",
+            "The current generation adds a 6.9-inch TFT display and the Ducati Vehicle Observer, an algorithm taken from Ducati Corse that estimates chassis behaviour for traction and wheelie control. Braking is managed by Race eCBS cornering ABS, which can add rear brake pressure when the rider uses the front lever. Standard equipment also includes Ducati Quick Shift up and down, power launch, slide control, and a Sachs steering damper.",
+            "On this board the Panigale V4 starts from $27,995 USD. Open the photo set if you want to check the fairing, wings, and cockpit before comparing it with the V4 S or the track-focused V4 R."
+          ],
+          "specs": [["Engine", "1,103 cc Desmosedici Stradale 90° V4, desmodromic, counter-rotating crank"], ["Power", "209 hp at 12,750 rpm (US); 216 hp at 13,500 rpm (EU)"], ["Torque", "121.3 Nm at 11,250 rpm"], ["Weight", "191 kg wet, without fuel"], ["Seat", "850 mm"], ["Electronics", "6-axis IMU, DVO, DTC, wheelie, slide, launch, Race eCBS, DQS 2.0"], ["Display", "6.9-inch TFT"]]
+        },
+        "ms": {
+          "title": "Ducati Panigale V4",
+          "kicker": "V4 Desmosedici Stradale 1,103 cc · 209 hp",
+          "body": [
+            "Panigale V4 ialah superbike jalan raya Ducati yang dibina di sekitar enjin Desmosedici Stradale. Enjin V4 90 darjah 1,103 cc ini menggunakan engkol berputar lawan arah dan injap desmodromik, seni bina yang dibangunkan daripada enjin MotoGP Ducati. Untuk pasaran Amerika Syarikat, Ducati menyenaraikan 209 hp pada 12,750 rpm dan 121.3 Nm pada 11,250 rpm. Angka Eropah ialah 216 hp pada 13,500 rpm. Berat basah tanpa bahan api ialah 191 kg, dan ketinggian tempat duduk 850 mm.",
+            "Generasi semasa menambah paparan TFT 6.9 inci dan Ducati Vehicle Observer, algoritma daripada Ducati Corse yang menganggar kelakuan casis untuk kawalan cengkaman dan wheelie. Brek diurus oleh Race eCBS ABS menikung, yang boleh menambah tekanan brek belakang apabila tuil depan digunakan. Peralatan standard juga termasuk Ducati Quick Shift naik dan turun, kawalan pelancaran, kawalan gelincir, dan peredam stereng Sachs.",
+            "Di papan ini Panigale V4 bermula dari $27,995 USD. Buka set foto jika anda mahu melihat fairing, sayap, dan kokpit sebelum membandingkannya dengan V4 S atau V4 R yang lebih tertumpu kepada litar."
+          ],
+          "specs": [["Enjin", "Desmosedici Stradale V4 90° 1,103 cc, desmodromik, engkol lawan arah"], ["Kuasa", "209 hp pada 12,750 rpm (AS); 216 hp pada 13,500 rpm (EU)"], ["Tork", "121.3 Nm pada 11,250 rpm"], ["Berat", "191 kg basah, tanpa bahan api"], ["Tempat duduk", "850 mm"], ["Elektronik", "IMU 6 paksi, DVO, DTC, wheelie, gelincir, pelancaran, Race eCBS, DQS 2.0"], ["Paparan", "TFT 6.9 inci"]]
+        },
+        "zh-CN": {
+          "title": "Ducati Panigale V4",
+          "kicker": "1,103 cc Desmosedici Stradale V4 · 209 hp",
+          "body": [
+            "Panigale V4 是杜卡迪当前的公路超级摩托，核心是 Desmosedici Stradale 发动机。这台 1,103 cc 的 90 度 V4 采用反向曲轴和 desmodromic 气门，架构来自杜卡迪 MotoGP 发动机。美国市场官方数据为 12,750 rpm 时 209 hp，11,250 rpm 时 121.3 Nm。欧洲数据为 13,500 rpm 时 216 hp。不含燃油的湿重 191 kg，座高 850 mm。",
+            "这一代加入 6.9 英寸 TFT，以及来自 Ducati Corse 的 Ducati Vehicle Observer，用来估算车身状态，服务牵引力和抬头控制。刹车由 Race eCBS 弯道 ABS 管理，捏前刹时系统可以补后刹压力。标准配置还包括上下双向快排、弹射起步、滑移控制和 Sachs 转向阻尼。",
+            "本站看板中，Panigale V4 起价 27,995 美元。如果要先看整流罩、翼片和座舱，可以打开照片，再和 V4 S 或更偏赛道的 V4 R 对比。"
+          ],
+          "specs": [["发动机", "1,103 cc Desmosedici Stradale 90° V4，desmodromic，反向曲轴"], ["马力", "美国 12,750 rpm 时 209 hp；欧洲 13,500 rpm 时 216 hp"], ["扭矩", "11,250 rpm 时 121.3 Nm"], ["重量", "不含燃油湿重 191 kg"], ["座高", "850 mm"], ["电子系统", "六轴 IMU、DVO、牵引力、抬头、滑移、弹射、Race eCBS、DQS 2.0"], ["仪表", "6.9 英寸 TFT"]]
+        },
+        "zh-TW": {
+          "title": "Ducati Panigale V4",
+          "kicker": "1,103 cc Desmosedici Stradale V4 · 209 hp",
+          "body": [
+            "Panigale V4 是杜卡迪目前的公路超級摩托，核心是 Desmosedici Stradale 引擎。這具 1,103 cc 的 90 度 V4 採用反向曲軸與 desmodromic 汽門，架構來自杜卡迪 MotoGP 引擎。美國市場官方數據為 12,750 rpm 時 209 hp，11,250 rpm 時 121.3 Nm。歐洲數據為 13,500 rpm 時 216 hp。不含燃油的濕重 191 kg，座高 850 mm。",
+            "這一代加入 6.9 吋 TFT，以及來自 Ducati Corse 的 Ducati Vehicle Observer，用來估算車身狀態，服務循跡與抬頭控制。煞車由 Race eCBS 彎道 ABS 管理，捏前煞時系統可以補後煞壓力。標準配備還包括上下雙向快排、彈射起步、滑移控制與 Sachs 轉向阻尼。",
+            "本站看板中，Panigale V4 起價 27,995 美元。若要先看整流罩、翼片與座艙，可以打開照片，再和 V4 S 或更偏賽道的 V4 R 比較。"
+          ],
+          "specs": [["引擎", "1,103 cc Desmosedici Stradale 90° V4，desmodromic，反向曲軸"], ["馬力", "美國 12,750 rpm 時 209 hp；歐洲 13,500 rpm 時 216 hp"], ["扭力", "11,250 rpm 時 121.3 Nm"], ["重量", "不含燃油濕重 191 kg"], ["座高", "850 mm"], ["電子系統", "六軸 IMU、DVO、循跡、抬頭、滑移、彈射、Race eCBS、DQS 2.0"], ["儀表", "6.9 吋 TFT"]]
+        }
+      }
+    },
+    {
+      "id": "ducati-panigale-v4-s",
+      "bikeId": "ducati-panigale-v4-s",
+      "copy": {
+        "en": {
+          "title": "Ducati Panigale V4 S",
+          "kicker": "Same 209 hp V4 · Öhlins Smart EC 3.0",
+          "body": [
+            "The Panigale V4 S uses the same 1,103 cc Desmosedici Stradale as the standard V4: 209 hp at 12,750 rpm and 121.3 Nm at 11,250 rpm in US specification, or 216 hp in European specification. The difference is the chassis package. Ducati lists wet weight without fuel at 187 kg, 4 kg lighter than the base V4, with the same 850 mm seat height.",
+            "The S model is the one fitted with Öhlins suspension and steering damper, controlled by Ducati Electronic Suspension Smart EC 3.0. Damping changes with the riding situation instead of staying on a fixed clicker setting. The electronics suite matches the V4, including the 6.9-inch TFT, Ducati Vehicle Observer, Race eCBS, and the full rider-aid set.",
+            "The board price starts from $35,995 USD. Choose the S if the launch you want to read is about suspension hardware rather than a different engine."
+          ],
+          "specs": [["Engine", "1,103 cc Desmosedici Stradale 90° V4"], ["Power", "209 hp at 12,750 rpm (US); 216 hp at 13,500 rpm (EU)"], ["Torque", "121.3 Nm at 11,250 rpm"], ["Weight", "187 kg wet, without fuel"], ["Suspension", "Öhlins with Ducati Electronic Suspension Smart EC 3.0"], ["Seat", "850 mm"], ["Electronics", "6.9-inch TFT, IMU, DVO, Race eCBS, DQS 2.0"]]
+        },
+        "ms": {
+          "title": "Ducati Panigale V4 S",
+          "kicker": "V4 209 hp yang sama · Öhlins Smart EC 3.0",
+          "body": [
+            "Panigale V4 S menggunakan Desmosedici Stradale 1,103 cc yang sama seperti V4 standard: 209 hp pada 12,750 rpm dan 121.3 Nm pada 11,250 rpm untuk spesifikasi AS, atau 216 hp untuk spesifikasi Eropah. Bezanya ialah pakej casis. Ducati menyenaraikan berat basah tanpa bahan api 187 kg, 4 kg lebih ringan daripada V4 asas, dengan ketinggian tempat duduk 850 mm yang sama.",
+            "Model S dilengkapi suspensi dan peredam stereng Öhlins, dikawal oleh Ducati Electronic Suspension Smart EC 3.0. Redaman berubah mengikut situasi tunggangan, bukan kekal pada satu tetapan klik. Pakej elektronik sama dengan V4, termasuk TFT 6.9 inci, Ducati Vehicle Observer, Race eCBS, dan set bantuan penunggang penuh.",
+            "Harga papan bermula dari $35,995 USD. Pilih S jika pelancaran yang anda mahu baca adalah tentang perkakasan suspensi, bukan enjin yang berbeza."
+          ],
+          "specs": [["Enjin", "Desmosedici Stradale V4 90° 1,103 cc"], ["Kuasa", "209 hp pada 12,750 rpm (AS); 216 hp pada 13,500 rpm (EU)"], ["Tork", "121.3 Nm pada 11,250 rpm"], ["Berat", "187 kg basah, tanpa bahan api"], ["Suspensi", "Öhlins dengan Ducati Electronic Suspension Smart EC 3.0"], ["Tempat duduk", "850 mm"], ["Elektronik", "TFT 6.9 inci, IMU, DVO, Race eCBS, DQS 2.0"]]
+        },
+        "zh-CN": {
+          "title": "Ducati Panigale V4 S",
+          "kicker": "同一台 209 hp V4 · Öhlins Smart EC 3.0",
+          "body": [
+            "Panigale V4 S 使用和标准版 V4 相同的 1,103 cc Desmosedici Stradale：美国规格 12,750 rpm 时 209 hp、11,250 rpm 时 121.3 Nm，欧洲规格 216 hp。差别在底盘配置。杜卡迪公布不含燃油湿重 187 kg，比基础版 V4 轻 4 kg，座高同为 850 mm。",
+            "S 版配备 Öhlins 悬挂和转向阻尼，由 Ducati Electronic Suspension Smart EC 3.0 控制。阻尼会随骑行状态变化，而不是停在固定档位。电子系统与 V4 相同，包括 6.9 英寸 TFT、Ducati Vehicle Observer、Race eCBS 和完整骑行辅助。",
+            "看板起价 35,995 美元。如果这场发布会你关心的是悬挂硬件，而不是另一台发动机，就看 S。"
+          ],
+          "specs": [["发动机", "1,103 cc Desmosedici Stradale 90° V4"], ["马力", "美国 12,750 rpm 时 209 hp；欧洲 13,500 rpm 时 216 hp"], ["扭矩", "11,250 rpm 时 121.3 Nm"], ["重量", "不含燃油湿重 187 kg"], ["悬挂", "Öhlins，Ducati Electronic Suspension Smart EC 3.0"], ["座高", "850 mm"], ["电子系统", "6.9 英寸 TFT、IMU、DVO、Race eCBS、DQS 2.0"]]
+        },
+        "zh-TW": {
+          "title": "Ducati Panigale V4 S",
+          "kicker": "同一具 209 hp V4 · Öhlins Smart EC 3.0",
+          "body": [
+            "Panigale V4 S 使用和標準版 V4 相同的 1,103 cc Desmosedici Stradale：美國規格 12,750 rpm 時 209 hp、11,250 rpm 時 121.3 Nm，歐洲規格 216 hp。差別在底盤配置。杜卡迪公布不含燃油濕重 187 kg，比基礎版 V4 輕 4 kg，座高同為 850 mm。",
+            "S 版配備 Öhlins 懸吊與轉向阻尼，由 Ducati Electronic Suspension Smart EC 3.0 控制。阻尼會隨騎乘狀態變化，而不是停在固定檔位。電子系統與 V4 相同，包括 6.9 吋 TFT、Ducati Vehicle Observer、Race eCBS 與完整騎乘輔助。",
+            "看板起價 35,995 美元。如果這場發表會你關心的是懸吊硬體，而不是另一具引擎，就看 S。"
+          ],
+          "specs": [["引擎", "1,103 cc Desmosedici Stradale 90° V4"], ["馬力", "美國 12,750 rpm 時 209 hp；歐洲 13,500 rpm 時 216 hp"], ["扭力", "11,250 rpm 時 121.3 Nm"], ["重量", "不含燃油濕重 187 kg"], ["懸吊", "Öhlins，Ducati Electronic Suspension Smart EC 3.0"], ["座高", "850 mm"], ["電子系統", "6.9 吋 TFT、IMU、DVO、Race eCBS、DQS 2.0"]]
+        }
+      }
+    },
+    {
+      "id": "ducati-panigale-v4-r",
+      "bikeId": "ducati-panigale-v4-r",
+      "copy": {
+        "en": {
+          "title": "Ducati Panigale V4 R",
+          "kicker": "998 cc homologation V4 · 218 hp at 15,750 rpm",
+          "body": [
+            "The Panigale V4 R is Ducati’s WorldSBK homologation superbike. The current official page lists a 998 cc Desmosedici Stradale making 218 hp at 15,750 rpm and 114.5 Nm at 12,000 rpm. Bore and stroke are 81 x 48.4 mm, compression is 14.0:1, and wet weight without fuel is 186.5 kg. Seat height is 855 mm, wheelbase 1,477 mm, and the tank holds 17 litres.",
+            "Ducati describes the V4 R as the first road-legal motorcycle with Corner Sidepods and the Ducati Racing Gearbox with Neutral Lock. The engine uses twin injectors per cylinder, ride-by-wire elliptical throttle bodies, and a variable-length intake. This is the model aimed at riders who want the closest street version of the factory superbike, not the broader road manners of the 1,103 cc V4.",
+            "The board price starts from $49,995 USD. Read this launch if peak rpm, gearbox hardware, and homologation equipment matter more than everyday flexibility."
+          ],
+          "specs": [["Engine", "998 cc Desmosedici Stradale 90° V4, 81 x 48.4 mm, 14.0:1"], ["Power", "218 hp at 15,750 rpm"], ["Torque", "114.5 Nm at 12,000 rpm"], ["Weight", "186.5 kg wet, without fuel"], ["Seat / wheelbase", "855 mm / 1,477 mm"], ["Tank", "17 litres"], ["Notes", "Corner Sidepods and Ducati Racing Gearbox with Neutral Lock"]]
+        },
+        "ms": {
+          "title": "Ducati Panigale V4 R",
+          "kicker": "V4 homologasi 998 cc · 218 hp pada 15,750 rpm",
+          "body": [
+            "Panigale V4 R ialah superbike homologasi WorldSBK Ducati. Halaman rasmi semasa menyenaraikan Desmosedici Stradale 998 cc dengan 218 hp pada 15,750 rpm dan 114.5 Nm pada 12,000 rpm. Bore dan strok ialah 81 x 48.4 mm, nisbah mampatan 14.0:1, dan berat basah tanpa bahan api 186.5 kg. Ketinggian tempat duduk 855 mm, jarak roda 1,477 mm, dan tangki 17 liter.",
+            "Ducati menyifatkan V4 R sebagai motosikal sah jalan raya pertama dengan Corner Sidepods dan kotak gear Ducati Racing Gearbox bersama Neutral Lock. Enjin menggunakan dua penyuntik setiap silinder, badan pendikit elips ride-by-wire, dan pengambilan udara panjang berubah. Ini model untuk penunggang yang mahu versi jalan paling hampir dengan superbike kilang, bukan kelakuan jalan yang lebih luas pada V4 1,103 cc.",
+            "Harga papan bermula dari $49,995 USD. Baca pelancaran ini jika rpm puncak, perkakasan kotak gear, dan peralatan homologasi lebih penting daripada fleksibiliti harian."
+          ],
+          "specs": [["Enjin", "Desmosedici Stradale V4 90° 998 cc, 81 x 48.4 mm, 14.0:1"], ["Kuasa", "218 hp pada 15,750 rpm"], ["Tork", "114.5 Nm pada 12,000 rpm"], ["Berat", "186.5 kg basah, tanpa bahan api"], ["Tempat duduk / jarak roda", "855 mm / 1,477 mm"], ["Tangki", "17 liter"], ["Nota", "Corner Sidepods dan Ducati Racing Gearbox dengan Neutral Lock"]]
+        },
+        "zh-CN": {
+          "title": "Ducati Panigale V4 R",
+          "kicker": "998 cc  homologation V4 · 15,750 rpm 时 218 hp",
+          "body": [
+            "Panigale V4 R 是杜卡迪的 WorldSBK 认证超级摩托。当前官网列出 998 cc Desmosedici Stradale，15,750 rpm 时 218 hp，12,000 rpm 时 114.5 Nm。缸径冲程 81 x 48.4 mm，压缩比 14.0:1，不含燃油湿重 186.5 kg。座高 855 mm，轴距 1,477 mm，油箱 17 升。",
+            "杜卡迪称 V4 R 是首台合法上路、并带有 Corner Sidepods 以及带 Neutral Lock 的 Ducati Racing Gearbox 的摩托车。发动机每缸双喷油嘴，椭圆节气门 ride-by-wire，进气长度可变。这台车面向想要最接近厂队超级摩托的公路版本的车手，而不是 1,103 cc V4 那种更宽的公路性格。",
+            "看板起价 49,995 美元。如果峰值转速、变速箱硬件和认证配置比日常灵活性更重要，就读这场发布会。"
+          ],
+          "specs": [["发动机", "998 cc Desmosedici Stradale 90° V4，81 x 48.4 mm，14.0:1"], ["马力", "15,750 rpm 时 218 hp"], ["扭矩", "12,000 rpm 时 114.5 Nm"], ["重量", "不含燃油湿重 186.5 kg"], ["座高 / 轴距", "855 mm / 1,477 mm"], ["油箱", "17 升"], ["说明", "Corner Sidepods，带 Neutral Lock 的 Ducati Racing Gearbox"]]
+        },
+        "zh-TW": {
+          "title": "Ducati Panigale V4 R",
+          "kicker": "998 cc 認證 V4 · 15,750 rpm 時 218 hp",
+          "body": [
+            "Panigale V4 R 是杜卡迪的 WorldSBK 認證超級摩托。目前官網列出 998 cc Desmosedici Stradale，15,750 rpm 時 218 hp，12,000 rpm 時 114.5 Nm。缸徑衝程 81 x 48.4 mm，壓縮比 14.0:1，不含燃油濕重 186.5 kg。座高 855 mm，軸距 1,477 mm，油箱 17 公升。",
+            "杜卡迪稱 V4 R 是首台合法上路、並帶有 Corner Sidepods 以及具 Neutral Lock 的 Ducati Racing Gearbox 的摩托車。引擎每缸雙噴油嘴，橢圓節氣門 ride-by-wire，進氣長度可變。這台車面向想要最接近廠隊超級摩托的公路版本的車手，而不是 1,103 cc V4 那種較寬的公路性格。",
+            "看板起價 49,995 美元。如果峰值轉速、變速箱硬體與認證配置比日常彈性更重要，就讀這場發表會。"
+          ],
+          "specs": [["引擎", "998 cc Desmosedici Stradale 90° V4，81 x 48.4 mm，14.0:1"], ["馬力", "15,750 rpm 時 218 hp"], ["扭力", "12,000 rpm 時 114.5 Nm"], ["重量", "不含燃油濕重 186.5 kg"], ["座高 / 軸距", "855 mm / 1,477 mm"], ["油箱", "17 公升"], ["說明", "Corner Sidepods，具 Neutral Lock 的 Ducati Racing Gearbox"]]
+        }
+      }
+    },
+    {
+      "id": "ducati-panigale-v2",
+      "bikeId": "ducati-panigale-v2",
+      "copy": {
+        "en": {
+          "title": "Ducati Panigale V2",
+          "kicker": "890 cc V2 · 120 hp · 179 kg",
+          "body": [
+            "The new Panigale V2 replaces the older Superquadro twin with Ducati’s 890 cc 90-degree V2. Official US figures are 120 hp at 10,750 rpm and 93.3 Nm at 8,250 rpm. Bore and stroke are 96 x 61.5 mm, compression is 13.1:1, and the engine uses intake variable valve timing. Wet weight without fuel is 179 kg, seat height 837 mm, wheelbase 1,465 mm, and the tank holds 15 litres.",
+            "The chassis is an aluminium monocoque. The standard V2 uses a fully adjustable 43 mm Marzocchi fork and a Kayaba shock, with Pirelli Diablo Rosso IV tyres, 320 mm front discs, and Bosch Cornering ABS. The six-speed gearbox includes Ducati Quick Shift up and down. Ducati says the sport engine can reach 126 hp with the track-only racing exhaust.",
+            "The board price starts from $16,995 USD. This launch is the readable middle of the Panigale range: less peak power than the V4, with a lighter twin and a lower seat."
+          ],
+          "specs": [["Engine", "890 cc 90° V2, intake variable valve timing, 13.1:1"], ["Power", "120 hp at 10,750 rpm; 126 hp with racing exhaust"], ["Torque", "93.3 Nm at 8,250 rpm"], ["Weight", "179 kg wet, without fuel"], ["Seat / wheelbase", "837 mm / 1,465 mm"], ["Suspension", "43 mm Marzocchi fork, Kayaba shock, both fully adjustable"], ["Brakes", "Twin 320 mm front discs, Bosch Cornering ABS"]]
+        },
+        "ms": {
+          "title": "Ducati Panigale V2",
+          "kicker": "V2 890 cc · 120 hp · 179 kg",
+          "body": [
+            "Panigale V2 baharu menggantikan enjin berkembar Superquadro lama dengan V2 90 darjah 890 cc Ducati. Angka rasmi AS ialah 120 hp pada 10,750 rpm dan 93.3 Nm pada 8,250 rpm. Bore dan strok 96 x 61.5 mm, nisbah mampatan 13.1:1, dan enjin menggunakan pemasaan injap masuk berubah. Berat basah tanpa bahan api 179 kg, tempat duduk 837 mm, jarak roda 1,465 mm, dan tangki 15 liter.",
+            "Casis ialah monokok aluminium. V2 standard menggunakan fork Marzocchi 43 mm dan penyerap hentak Kayaba yang boleh dilaras penuh, tayar Pirelli Diablo Rosso IV, cakera depan 320 mm, dan Bosch Cornering ABS. Kotak gear enam kelajuan termasuk Ducati Quick Shift naik dan turun. Ducati menyatakan enjin sukan boleh mencapai 126 hp dengan ekzos perlumbaan untuk litar sahaja.",
+            "Harga papan bermula dari $16,995 USD. Pelancaran ini ialah bahagian tengah rangkaian Panigale yang mudah dibaca: kuasa puncak lebih rendah daripada V4, dengan enjin berkembar lebih ringan dan tempat duduk lebih rendah."
+          ],
+          "specs": [["Enjin", "V2 90° 890 cc, pemasaan injap masuk berubah, 13.1:1"], ["Kuasa", "120 hp pada 10,750 rpm; 126 hp dengan ekzos perlumbaan"], ["Tork", "93.3 Nm pada 8,250 rpm"], ["Berat", "179 kg basah, tanpa bahan api"], ["Tempat duduk / jarak roda", "837 mm / 1,465 mm"], ["Suspensi", "Fork Marzocchi 43 mm, penyerap hentak Kayaba, boleh dilaras penuh"], ["Brek", "Cakera depan berkembar 320 mm, Bosch Cornering ABS"]]
+        },
+        "zh-CN": {
+          "title": "Ducati Panigale V2",
+          "kicker": "890 cc V2 · 120 hp · 179 kg",
+          "body": [
+            "新款 Panigale V2 用杜卡迪 890 cc 90 度 V2 取代旧款 Superquadro 双缸。美国官方数据为 10,750 rpm 时 120 hp，8,250 rpm 时 93.3 Nm。缸径冲程 96 x 61.5 mm，压缩比 13.1:1，进气侧带可变气门正时。不含燃油湿重 179 kg，座高 837 mm，轴距 1,465 mm，油箱 15 升。",
+            "车架是铝合金单体壳。标准版使用可全调的 43 mm Marzocchi 前叉和 Kayaba 后减震，轮胎为 Pirelli Diablo Rosso IV，前刹 320 mm，并配备 Bosch 弯道 ABS。六速变速箱带上下双向快排。杜卡迪表示，装上仅限赛道的竞赛排气后，运动版发动机可达 126 hp。",
+            "看板起价 16,995 美元。这场发布会是 Panigale 系列里更好读的中间档：峰值马力低于 V4，双缸更轻，座高也更低。"
+          ],
+          "specs": [["发动机", "890 cc 90° V2，进气可变气门正时，13.1:1"], ["马力", "10,750 rpm 时 120 hp；竞赛排气 126 hp"], ["扭矩", "8,250 rpm 时 93.3 Nm"], ["重量", "不含燃油湿重 179 kg"], ["座高 / 轴距", "837 mm / 1,465 mm"], ["悬挂", "43 mm Marzocchi 前叉，Kayaba 后减震，均可全调"], ["刹车", "前双 320 mm 碟，Bosch 弯道 ABS"]]
+        },
+        "zh-TW": {
+          "title": "Ducati Panigale V2",
+          "kicker": "890 cc V2 · 120 hp · 179 kg",
+          "body": [
+            "新款 Panigale V2 用杜卡迪 890 cc 90 度 V2 取代舊款 Superquadro 雙缸。美國官方數據為 10,750 rpm 時 120 hp，8,250 rpm 時 93.3 Nm。缸徑衝程 96 x 61.5 mm，壓縮比 13.1:1，進氣側具可變汽門正時。不含燃油濕重 179 kg，座高 837 mm，軸距 1,465 mm，油箱 15 公升。",
+            "車架是鋁合金單體殼。標準版使用可全調的 43 mm Marzocchi 前叉與 Kayaba 後避震，輪胎為 Pirelli Diablo Rosso IV，前煞 320 mm，並配備 Bosch 彎道 ABS。六速變速箱具上下雙向快排。杜卡迪表示，裝上僅限賽道的競賽排氣後，運動版引擎可達 126 hp。",
+            "看板起價 16,995 美元。這場發表會是 Panigale 系列裡較好讀的中間級：峰值馬力低於 V4，雙缸更輕，座高也更低。"
+          ],
+          "specs": [["引擎", "890 cc 90° V2，進氣可變汽門正時，13.1:1"], ["馬力", "10,750 rpm 時 120 hp；競賽排氣 126 hp"], ["扭力", "8,250 rpm 時 93.3 Nm"], ["重量", "不含燃油濕重 179 kg"], ["座高 / 軸距", "837 mm / 1,465 mm"], ["懸吊", "43 mm Marzocchi 前叉，Kayaba 後避震，均可全調"], ["煞車", "前雙 320 mm 碟，Bosch 彎道 ABS"]]
+        }
+      }
+    },
+    {
+      "id": "ducati-panigale-v2-s",
+      "bikeId": "ducati-panigale-v2-s",
+      "copy": {
+        "en": {
+          "title": "Ducati Panigale V2 S",
+          "kicker": "Same 120 hp V2 · Öhlins suspension · 176 kg",
+          "body": [
+            "The Panigale V2 S keeps the same 890 cc V2 as the standard V2: 120 hp at 10,750 rpm and 93.3 Nm at 8,250 rpm. Ducati lists wet weight without fuel at 176 kg, 3 kg lighter than the base V2, with the same 837 mm seat and 1,465 mm wheelbase.",
+            "The S specification changes the suspension. The fork is a 43 mm Öhlins NIX30 with TiN treatment, and the rear shock is also Öhlins, both fully adjustable. Tyres remain Pirelli Diablo Rosso IV, front brakes remain twin 320 mm discs with Bosch Cornering ABS, and the gearbox keeps Ducati Quick Shift 2.0.",
+            "The board price starts from $19,995 USD. Read this launch if you want the new V2 engine with the higher-grade Öhlins chassis parts."
+          ],
+          "specs": [["Engine", "890 cc 90° V2, 120 hp at 10,750 rpm"], ["Torque", "93.3 Nm at 8,250 rpm"], ["Weight", "176 kg wet, without fuel"], ["Suspension", "Öhlins NIX30 43 mm fork and Öhlins shock, fully adjustable"], ["Seat / wheelbase", "837 mm / 1,465 mm"], ["Gearbox", "6-speed with Ducati Quick Shift up/down 2.0"]]
+        },
+        "ms": {
+          "title": "Ducati Panigale V2 S",
+          "kicker": "V2 120 hp yang sama · suspensi Öhlins · 176 kg",
+          "body": [
+            "Panigale V2 S mengekalkan V2 890 cc yang sama seperti V2 standard: 120 hp pada 10,750 rpm dan 93.3 Nm pada 8,250 rpm. Ducati menyenaraikan berat basah tanpa bahan api 176 kg, 3 kg lebih ringan daripada V2 asas, dengan tempat duduk 837 mm dan jarak roda 1,465 mm yang sama.",
+            "Spesifikasi S menukar suspensi. Fork ialah Öhlins NIX30 43 mm dengan rawatan TiN, dan penyerap hentak belakang juga Öhlins, kedua-duanya boleh dilaras penuh. Tayar kekal Pirelli Diablo Rosso IV, brek depan kekal cakera berkembar 320 mm dengan Bosch Cornering ABS, dan kotak gear mengekalkan Ducati Quick Shift 2.0.",
+            "Harga papan bermula dari $19,995 USD. Baca pelancaran ini jika anda mahu enjin V2 baharu dengan bahagian casis Öhlins gred lebih tinggi."
+          ],
+          "specs": [["Enjin", "V2 90° 890 cc, 120 hp pada 10,750 rpm"], ["Tork", "93.3 Nm pada 8,250 rpm"], ["Berat", "176 kg basah, tanpa bahan api"], ["Suspensi", "Fork Öhlins NIX30 43 mm dan penyerap hentak Öhlins, boleh dilaras penuh"], ["Tempat duduk / jarak roda", "837 mm / 1,465 mm"], ["Kotak gear", "6 kelajuan dengan Ducati Quick Shift naik/turun 2.0"]]
+        },
+        "zh-CN": {
+          "title": "Ducati Panigale V2 S",
+          "kicker": "同一台 120 hp V2 · Öhlins 悬挂 · 176 kg",
+          "body": [
+            "Panigale V2 S 使用和标准版 V2 相同的 890 cc V2：10,750 rpm 时 120 hp，8,250 rpm 时 93.3 Nm。杜卡迪公布不含燃油湿重 176 kg，比基础版轻 3 kg，座高同为 837 mm，轴距同为 1,465 mm。",
+            "S 版改的是悬挂。前叉为带 TiN 处理的 43 mm Öhlins NIX30，后减震也是 Öhlins，均可全调。轮胎仍是 Pirelli Diablo Rosso IV，前刹仍是双 320 mm 碟并带 Bosch 弯道 ABS，变速箱保留 Ducati Quick Shift 2.0。",
+            "看板起价 19,995 美元。如果要新款 V2 发动机，同时要更高一级的 Öhlins 底盘件，就读这场发布会。"
+          ],
+          "specs": [["发动机", "890 cc 90° V2，10,750 rpm 时 120 hp"], ["扭矩", "8,250 rpm 时 93.3 Nm"], ["重量", "不含燃油湿重 176 kg"], ["悬挂", "Öhlins NIX30 43 mm 前叉与 Öhlins 后减震，均可全调"], ["座高 / 轴距", "837 mm / 1,465 mm"], ["变速箱", "六速，Ducati Quick Shift 上下双向 2.0"]]
+        },
+        "zh-TW": {
+          "title": "Ducati Panigale V2 S",
+          "kicker": "同一具 120 hp V2 · Öhlins 懸吊 · 176 kg",
+          "body": [
+            "Panigale V2 S 使用和標準版 V2 相同的 890 cc V2：10,750 rpm 時 120 hp，8,250 rpm 時 93.3 Nm。杜卡迪公布不含燃油濕重 176 kg，比基礎版輕 3 kg，座高同為 837 mm，軸距同為 1,465 mm。",
+            "S 版改的是懸吊。前叉為具 TiN 處理的 43 mm Öhlins NIX30，後避震也是 Öhlins，均可全調。輪胎仍是 Pirelli Diablo Rosso IV，前煞仍是雙 320 mm 碟並具 Bosch 彎道 ABS，變速箱保留 Ducati Quick Shift 2.0。",
+            "看板起價 19,995 美元。如果要新款 V2 引擎，同時要更高一級的 Öhlins 底盤件，就讀這場發表會。"
+          ],
+          "specs": [["引擎", "890 cc 90° V2，10,750 rpm 時 120 hp"], ["扭力", "8,250 rpm 時 93.3 Nm"], ["重量", "不含燃油濕重 176 kg"], ["懸吊", "Öhlins NIX30 43 mm 前叉與 Öhlins 後避震，均可全調"], ["座高 / 軸距", "837 mm / 1,465 mm"], ["變速箱", "六速，Ducati Quick Shift 上下雙向 2.0"]]
+        }
+      }
+    },
+    {
+      "id": "ducati-streetfighter-v4",
+      "bikeId": "ducati-streetfighter-v4",
+      "copy": {
+        "en": {
+          "title": "Ducati Streetfighter V4",
+          "kicker": "Naked Desmosedici · 205 hp · 191 kg",
+          "body": [
+            "The Streetfighter V4 takes the 1,103 cc Desmosedici Stradale out of the full Panigale fairing and puts it under a wide handlebar. Ducati’s US page lists 205 hp at 12,650 rpm and 119.7 Nm at 11,500 rpm. Other markets list 214 hp at 13,500 rpm and 120 Nm at 11,250 rpm. Wet weight without fuel is 191 kg, seat height 845 mm, wheelbase 1,496 mm, and the tank holds 16 litres.",
+            "The engine keeps the counter-rotating crank, Twin Pulse firing order, desmodromic valves, and variable intake. The gearbox is six-speed with Ducati Quick Shift 2.0. The current bike also uses biplane wings and the latest electronics package from the Panigale family, aimed at riders who want superbike power without a full race crouch.",
+            "The board price starts from $24,995 USD. This launch is the naked superbike in the Ducati group, sitting between the faired Panigale and the higher-spec Streetfighter V4 S."
+          ],
+          "specs": [["Engine", "1,103 cc Desmosedici Stradale 90° V4"], ["Power", "205 hp at 12,650 rpm (US); 214 hp at 13,500 rpm (other markets)"], ["Torque", "119.7 Nm (US); 120 Nm (other markets)"], ["Weight", "191 kg wet, without fuel"], ["Seat / wheelbase", "845 mm / 1,496 mm"], ["Tank", "16 litres"], ["Gearbox", "6-speed with Ducati Quick Shift 2.0"]]
+        },
+        "ms": {
+          "title": "Ducati Streetfighter V4",
+          "kicker": "Desmosedici tanpa fairing penuh · 205 hp · 191 kg",
+          "body": [
+            "Streetfighter V4 mengeluarkan Desmosedici Stradale 1,103 cc daripada fairing penuh Panigale dan meletakkannya di bawah hendal lebar. Halaman AS Ducati menyenaraikan 205 hp pada 12,650 rpm dan 119.7 Nm pada 11,500 rpm. Pasaran lain menyenaraikan 214 hp pada 13,500 rpm dan 120 Nm pada 11,250 rpm. Berat basah tanpa bahan api 191 kg, tempat duduk 845 mm, jarak roda 1,496 mm, dan tangki 16 liter.",
+            "Enjin mengekalkan engkol lawan arah, susunan nyalaan Twin Pulse, injap desmodromik, dan pengambilan berubah. Kotak gear enam kelajuan dengan Ducati Quick Shift 2.0. Motosikal semasa juga menggunakan sayap biplane dan pakej elektronik terkini keluarga Panigale, untuk penunggang yang mahu kuasa superbike tanpa posisi lumba penuh.",
+            "Harga papan bermula dari $24,995 USD. Pelancaran ini ialah superbike tanpa fairing penuh dalam kumpulan Ducati, di antara Panigale berfairing dan Streetfighter V4 S yang lebih tinggi spesifikasi."
+          ],
+          "specs": [["Enjin", "Desmosedici Stradale V4 90° 1,103 cc"], ["Kuasa", "205 hp pada 12,650 rpm (AS); 214 hp pada 13,500 rpm (pasaran lain)"], ["Tork", "119.7 Nm (AS); 120 Nm (pasaran lain)"], ["Berat", "191 kg basah, tanpa bahan api"], ["Tempat duduk / jarak roda", "845 mm / 1,496 mm"], ["Tangki", "16 liter"], ["Kotak gear", "6 kelajuan dengan Ducati Quick Shift 2.0"]]
+        },
+        "zh-CN": {
+          "title": "Ducati Streetfighter V4",
+          "kicker": "无全整流罩 Desmosedici · 205 hp · 191 kg",
+          "body": [
+            "Streetfighter V4 把 1,103 cc Desmosedici Stradale 从 Panigale 的全整流罩里拿出来，放到宽车把下面。杜卡迪美国页面列出 12,650 rpm 时 205 hp，11,500 rpm 时 119.7 Nm。其他市场列出 13,500 rpm 时 214 hp，11,250 rpm 时 120 Nm。不含燃油湿重 191 kg，座高 845 mm，轴距 1,496 mm，油箱 16 升。",
+            "发动机保留反向曲轴、Twin Pulse 点火顺序、desmodromic 气门和可变进气。六速变速箱带 Ducati Quick Shift 2.0。当前车型还使用双层翼片，以及 Panigale 家族的最新电子系统，面向想要超级摩托动力、但不想完全进入赛道趴姿的车手。",
+            "看板起价 24,995 美元。这场发布会是杜卡迪组里的裸把超级摩托，位置在全整流罩 Panigale 和更高配置的 Streetfighter V4 S 之间。"
+          ],
+          "specs": [["发动机", "1,103 cc Desmosedici Stradale 90° V4"], ["马力", "美国 12,650 rpm 时 205 hp；其他市场 13,500 rpm 时 214 hp"], ["扭矩", "美国 119.7 Nm；其他市场 120 Nm"], ["重量", "不含燃油湿重 191 kg"], ["座高 / 轴距", "845 mm / 1,496 mm"], ["油箱", "16 升"], ["变速箱", "六速，Ducati Quick Shift 2.0"]]
+        },
+        "zh-TW": {
+          "title": "Ducati Streetfighter V4",
+          "kicker": "無全整流罩 Desmosedici · 205 hp · 191 kg",
+          "body": [
+            "Streetfighter V4 把 1,103 cc Desmosedici Stradale 從 Panigale 的全整流罩裡拿出來，放到寬車把下面。杜卡迪美國頁面列出 12,650 rpm 時 205 hp，11,500 rpm 時 119.7 Nm。其他市場列出 13,500 rpm 時 214 hp，11,250 rpm 時 120 Nm。不含燃油濕重 191 kg，座高 845 mm，軸距 1,496 mm，油箱 16 公升。",
+            "引擎保留反向曲軸、Twin Pulse 點火順序、desmodromic 汽門與可變進氣。六速變速箱具 Ducati Quick Shift 2.0。目前車型還使用雙層翼片，以及 Panigale 家族的最新電子系統，面向想要超級摩托動力、但不想完全進入賽道趴姿的車手。",
+            "看板起價 24,995 美元。這場發表會是杜卡迪組裡的裸把超級摩托，位置在全整流罩 Panigale 與更高配置的 Streetfighter V4 S 之間。"
+          ],
+          "specs": [["引擎", "1,103 cc Desmosedici Stradale 90° V4"], ["馬力", "美國 12,650 rpm 時 205 hp；其他市場 13,500 rpm 時 214 hp"], ["扭力", "美國 119.7 Nm；其他市場 120 Nm"], ["重量", "不含燃油濕重 191 kg"], ["座高 / 軸距", "845 mm / 1,496 mm"], ["油箱", "16 公升"], ["變速箱", "六速，Ducati Quick Shift 2.0"]]
+        }
+      }
+    },
+    {
+      "id": "ducati-streetfighter-v4-s",
+      "bikeId": "ducati-streetfighter-v4-s",
+      "copy": {
+        "en": {
+          "title": "Ducati Streetfighter V4 S",
+          "kicker": "205 hp naked V4 · 189 kg",
+          "body": [
+            "The Streetfighter V4 S uses the same 1,103 cc Desmosedici Stradale as the standard Streetfighter V4. US figures remain 205 hp at 12,650 rpm and 119.7 Nm at 11,500 rpm. Ducati lists wet weight without fuel at 189 kg for the S, 2 kg lighter than the base model, with the same 845 mm seat, 1,496 mm wheelbase, and 16-litre tank.",
+            "The S is the version Ducati positions with the higher chassis specification in the Streetfighter line. The engine still uses the counter-rotating crank, Twin Pulse firing, desmodromic valves, and variable intake, and the gearbox keeps Ducati Quick Shift 2.0. The riding position stays upright compared with a Panigale, while the power figure stays in superbike territory.",
+            "The board price starts from $30,995 USD. Open this launch if you want the naked V4 with the lighter S specification rather than the standard Streetfighter."
+          ],
+          "specs": [["Engine", "1,103 cc Desmosedici Stradale 90° V4"], ["Power", "205 hp at 12,650 rpm (US); 214 hp at 13,500 rpm (other markets)"], ["Torque", "119.7 Nm at 11,500 rpm (US)"], ["Weight", "189 kg wet, without fuel"], ["Seat / wheelbase", "845 mm / 1,496 mm"], ["Tank", "16 litres"], ["Gearbox", "6-speed with Ducati Quick Shift 2.0"]]
+        },
+        "ms": {
+          "title": "Ducati Streetfighter V4 S",
+          "kicker": "V4 tanpa fairing penuh 205 hp · 189 kg",
+          "body": [
+            "Streetfighter V4 S menggunakan Desmosedici Stradale 1,103 cc yang sama seperti Streetfighter V4 standard. Angka AS kekal 205 hp pada 12,650 rpm dan 119.7 Nm pada 11,500 rpm. Ducati menyenaraikan berat basah tanpa bahan api 189 kg untuk S, 2 kg lebih ringan daripada model asas, dengan tempat duduk 845 mm, jarak roda 1,496 mm, dan tangki 16 liter yang sama.",
+            "S ialah versi yang Ducati letakkan dengan spesifikasi casis lebih tinggi dalam barisan Streetfighter. Enjin masih menggunakan engkol lawan arah, nyalaan Twin Pulse, injap desmodromik, dan pengambilan berubah, dan kotak gear mengekalkan Ducati Quick Shift 2.0. Posisi tunggangan kekal lebih tegak berbanding Panigale, sementara angka kuasa kekal dalam wilayah superbike.",
+            "Harga papan bermula dari $30,995 USD. Buka pelancaran ini jika anda mahu V4 tanpa fairing penuh dengan spesifikasi S yang lebih ringan, bukan Streetfighter standard."
+          ],
+          "specs": [["Enjin", "Desmosedici Stradale V4 90° 1,103 cc"], ["Kuasa", "205 hp pada 12,650 rpm (AS); 214 hp pada 13,500 rpm (pasaran lain)"], ["Tork", "119.7 Nm pada 11,500 rpm (AS)"], ["Berat", "189 kg basah, tanpa bahan api"], ["Tempat duduk / jarak roda", "845 mm / 1,496 mm"], ["Tangki", "16 liter"], ["Kotak gear", "6 kelajuan dengan Ducati Quick Shift 2.0"]]
+        },
+        "zh-CN": {
+          "title": "Ducati Streetfighter V4 S",
+          "kicker": "205 hp 裸把 V4 · 189 kg",
+          "body": [
+            "Streetfighter V4 S 使用和标准版 Streetfighter V4 相同的 1,103 cc Desmosedici Stradale。美国数据仍是 12,650 rpm 时 205 hp，11,500 rpm 时 119.7 Nm。杜卡迪公布 S 版不含燃油湿重 189 kg，比基础版轻 2 kg，座高同为 845 mm，轴距 1,496 mm，油箱 16 升。",
+            "S 是杜卡迪在 Streetfighter 系列里放在更高底盘规格的版本。发动机仍使用反向曲轴、Twin Pulse 点火、desmodromic 气门和可变进气，变速箱保留 Ducati Quick Shift 2.0。骑姿比 Panigale 更直立，马力仍在超级摩托范围。",
+            "看板起价 30,995 美元。如果要更轻的 S 规格裸把 V4，而不是标准版 Streetfighter，就打开这场发布会。"
+          ],
+          "specs": [["发动机", "1,103 cc Desmosedici Stradale 90° V4"], ["马力", "美国 12,650 rpm 时 205 hp；其他市场 13,500 rpm 时 214 hp"], ["扭矩", "美国 11,500 rpm 时 119.7 Nm"], ["重量", "不含燃油湿重 189 kg"], ["座高 / 轴距", "845 mm / 1,496 mm"], ["油箱", "16 升"], ["变速箱", "六速，Ducati Quick Shift 2.0"]]
+        },
+        "zh-TW": {
+          "title": "Ducati Streetfighter V4 S",
+          "kicker": "205 hp 裸把 V4 · 189 kg",
+          "body": [
+            "Streetfighter V4 S 使用和標準版 Streetfighter V4 相同的 1,103 cc Desmosedici Stradale。美國數據仍是 12,650 rpm 時 205 hp，11,500 rpm 時 119.7 Nm。杜卡迪公布 S 版不含燃油濕重 189 kg，比基礎版輕 2 kg，座高同為 845 mm，軸距 1,496 mm，油箱 16 公升。",
+            "S 是杜卡迪在 Streetfighter 系列裡放在更高底盤規格的版本。引擎仍使用反向曲軸、Twin Pulse 點火、desmodromic 汽門與可變進氣，變速箱保留 Ducati Quick Shift 2.0。騎姿比 Panigale 更直立，馬力仍在超級摩托範圍。",
+            "看板起價 30,995 美元。如果要更輕的 S 規格裸把 V4，而不是標準版 Streetfighter，就打開這場發表會。"
+          ],
+          "specs": [["引擎", "1,103 cc Desmosedici Stradale 90° V4"], ["馬力", "美國 12,650 rpm 時 205 hp；其他市場 13,500 rpm 時 214 hp"], ["扭力", "美國 11,500 rpm 時 119.7 Nm"], ["重量", "不含燃油濕重 189 kg"], ["座高 / 軸距", "845 mm / 1,496 mm"], ["油箱", "16 公升"], ["變速箱", "六速，Ducati Quick Shift 2.0"]]
+        }
+      }
+    },
+    {
+      "id": "kawasaki-ninja-zx-10r",
+      "bikeId": "kawasaki-ninja-zx-10r",
+      "copy": {
+        "en": {
+          "title": "Kawasaki Ninja ZX-10R",
+          "kicker": "998 cc inline-four · 203 PS · 207 kg",
+          "body": [
+            "The Ninja ZX-10R is Kawasaki’s litre-class supersport. The 2025 specification lists a 998 cc liquid-cooled inline-four, 76.0 x 55.0 mm, 13.0:1 compression, and dual injection through 47 mm throttle bodies. Maximum power is 149.3 kW (203 PS) at 13,200 rpm, rising to 156.8 kW (213 PS) with ram air. Maximum torque is 114.9 Nm at 11,400 rpm. Curb weight is 207 kg, seat height 835 mm, wheelbase 1,450 mm, and the tank holds 17 litres.",
+            "The chassis uses a twin-spar aluminium frame, a 43 mm Balance Free front fork, and a Horizontal Back-link rear shock. Front brakes are dual 330 mm Brembo discs with M50 monobloc calipers. Electronics include a Bosch IMU, KCMF cornering management, S-KTRC traction control, launch control, engine brake control, quick shifter, power modes, and cruise control. The US sheet quotes 196 hp under its own measurement note, so the published figure depends on the market sheet.",
+            "The board price starts from $17,399 USD. Read this launch for the full Kawasaki litre-bike configuration before opening the gallery."
+          ],
+          "specs": [["Engine", "998 cc liquid-cooled inline-four, 76.0 x 55.0 mm, 13.0:1"], ["Power", "203 PS at 13,200 rpm; 213 PS with ram air"], ["Torque", "114.9 Nm at 11,400 rpm"], ["Weight", "207 kg curb"], ["Seat / wheelbase", "835 mm / 1,450 mm"], ["Suspension", "43 mm Balance Free fork, Horizontal Back-link rear shock"], ["Brakes", "Dual 330 mm Brembo discs, M50 calipers, KIBS"]]
+        },
+        "ms": {
+          "title": "Kawasaki Ninja ZX-10R",
+          "kicker": "Empat silinder sebaris 998 cc · 203 PS · 207 kg",
+          "body": [
+            "Ninja ZX-10R ialah supersport kelas liter Kawasaki. Spesifikasi 2025 menyenaraikan enjin empat silinder sebaris 998 cc penyejukan cecair, 76.0 x 55.0 mm, mampatan 13.0:1, dan suntikan dwi melalui badan pendikit 47 mm. Kuasa maksimum 149.3 kW (203 PS) pada 13,200 rpm, meningkat kepada 156.8 kW (213 PS) dengan ram air. Tork maksimum 114.9 Nm pada 11,400 rpm. Berat kerb 207 kg, tempat duduk 835 mm, jarak roda 1,450 mm, dan tangki 17 liter.",
+            "Casis menggunakan rangka aluminium twin-spar, fork Balance Free 43 mm, dan penyerap hentak belakang Horizontal Back-link. Brek depan ialah cakera Brembo berkembar 330 mm dengan kaliper monobloc M50. Elektronik termasuk IMU Bosch, pengurusan menikung KCMF, kawalan cengkaman S-KTRC, kawalan pelancaran, kawalan brek enjin, quick shifter, mod kuasa, dan kawalan pelayaran. Helaian AS menyebut 196 hp mengikut nota ukuran sendiri, jadi angka yang diterbitkan bergantung pada helaian pasaran.",
+            "Harga papan bermula dari $17,399 USD. Baca pelancaran ini untuk konfigurasi penuh motosikal liter Kawasaki sebelum membuka galeri."
+          ],
+          "specs": [["Enjin", "Empat silinder sebaris 998 cc, 76.0 x 55.0 mm, 13.0:1"], ["Kuasa", "203 PS pada 13,200 rpm; 213 PS dengan ram air"], ["Tork", "114.9 Nm pada 11,400 rpm"], ["Berat", "207 kg kerb"], ["Tempat duduk / jarak roda", "835 mm / 1,450 mm"], ["Suspensi", "Fork Balance Free 43 mm, penyerap hentak Horizontal Back-link"], ["Brek", "Cakera Brembo berkembar 330 mm, kaliper M50, KIBS"]]
+        },
+        "zh-CN": {
+          "title": "Kawasaki Ninja ZX-10R",
+          "kicker": "998 cc 直列四缸 · 203 PS · 207 kg",
+          "body": [
+            "Ninja ZX-10R 是川崎的公升级超级运动车。2025 规格列出 998 cc 水冷直列四缸，76.0 x 55.0 mm，压缩比 13.0:1，47 mm 节气门双喷射。最大功率 13,200 rpm 时 149.3 kW（203 PS），冲压进气时升至 156.8 kW（213 PS）。最大扭矩 11,400 rpm 时 114.9 Nm。整备质量 207 kg，座高 835 mm，轴距 1,450 mm，油箱 17 升。",
+            "底盘为铝合金双梁车架，43 mm Balance Free 前叉，Horizontal Back-link 后减震。前刹为双 330 mm Brembo 碟和 M50 单体卡钳。电子系统包括 Bosch IMU、KCMF 弯道管理、S-KTRC 牵引力控制、弹射起步、发动机制动控制、快排、动力模式和巡航。美国规格表按自己的测量说明写 196 hp，所以公开数字会因市场表格而不同。",
+            "看板起价 17,399 美元。打开相册前，可以先在这场发布会里读完整的川崎公升级配置。"
+          ],
+          "specs": [["发动机", "998 cc 水冷直列四缸，76.0 x 55.0 mm，13.0:1"], ["马力", "13,200 rpm 时 203 PS；冲压进气 213 PS"], ["扭矩", "11,400 rpm 时 114.9 Nm"], ["重量", "整备质量 207 kg"], ["座高 / 轴距", "835 mm / 1,450 mm"], ["悬挂", "43 mm Balance Free 前叉，Horizontal Back-link 后减震"], ["刹车", "双 330 mm Brembo 碟，M50 卡钳，KIBS"]]
+        },
+        "zh-TW": {
+          "title": "Kawasaki Ninja ZX-10R",
+          "kicker": "998 cc 直列四缸 · 203 PS · 207 kg",
+          "body": [
+            "Ninja ZX-10R 是川崎的公升級超級運動車。2025 規格列出 998 cc 水冷直列四缸，76.0 x 55.0 mm，壓縮比 13.0:1，47 mm 節氣門雙噴射。最大功率 13,200 rpm 時 149.3 kW（203 PS），衝壓進氣時升至 156.8 kW（213 PS）。最大扭力 11,400 rpm 時 114.9 Nm。整備質量 207 kg，座高 835 mm，軸距 1,450 mm，油箱 17 公升。",
+            "底盤為鋁合金雙梁車架，43 mm Balance Free 前叉，Horizontal Back-link 後避震。前煞為雙 330 mm Brembo 碟與 M50 單體卡鉗。電子系統包括 Bosch IMU、KCMF 彎道管理、S-KTRC 循跡控制、彈射起步、引擎煞車控制、快排、動力模式與巡航。美國規格表按自己的測量說明寫 196 hp，所以公開數字會因市場表格而不同。",
+            "看板起價 17,399 美元。打開相簿前，可以先在這場發表會裡讀完整的川崎公升級配置。"
+          ],
+          "specs": [["引擎", "998 cc 水冷直列四缸，76.0 x 55.0 mm，13.0:1"], ["馬力", "13,200 rpm 時 203 PS；衝壓進氣 213 PS"], ["扭力", "11,400 rpm 時 114.9 Nm"], ["重量", "整備質量 207 kg"], ["座高 / 軸距", "835 mm / 1,450 mm"], ["懸吊", "43 mm Balance Free 前叉，Horizontal Back-link 後避震"], ["煞車", "雙 330 mm Brembo 碟，M50 卡鉗，KIBS"]]
+        }
+      }
+    },
+    {
+      "id": "kawasaki-ninja-zx-6r",
+      "bikeId": "kawasaki-ninja-zx-6r",
+      "copy": {
+        "en": {
+          "title": "Kawasaki Ninja ZX-6R",
+          "kicker": "636 cc inline-four · 124 PS in Europe · 127 hp in the US sheet",
+          "body": [
+            "The Ninja ZX-6R is Kawasaki’s middleweight supersport, and the extra displacement over a 600 is the point of the model. The engine is a 636 cc liquid-cooled inline-four, 67.0 x 45.1 mm, with 12.9:1 compression and four 38 mm throttle bodies. The UK 2025 page lists 91.0 kW (124 PS) at 13,000 rpm, 95.2 kW (129 PS) with ram air, and 69.0 Nm at 10,800 rpm. The US spec sheet lists 127.0 hp at 13,000 rpm and 52.1 lb-ft at 10,800 rpm.",
+            "Rider aids on the US sheet are Kawasaki Traction Control, Full and Low power modes, KIBS on ABS versions, and an upshift-only quick shifter. The aluminium perimeter frame uses a 23.5 degree rake. Seat height is listed at 32.7 inches on the US sheet. This is the launch to read if you want a faired four-cylinder that is less extreme than the ZX-10R.",
+            "The board price starts from $11,999 USD. The article keeps both market power figures because Kawasaki publishes them separately."
+          ],
+          "specs": [["Engine", "636 cc liquid-cooled inline-four, 67.0 x 45.1 mm, 12.9:1"], ["Power", "124 PS at 13,000 rpm (UK); 127.0 hp at 13,000 rpm (US sheet)"], ["Ram air", "129 PS at 13,000 rpm (UK)"], ["Torque", "69.0 Nm / 52.1 lb-ft at 10,800 rpm"], ["Fueling", "Four 38 mm throttle bodies with oval sub-throttles"], ["Aids", "KTRC, power modes, KIBS on ABS models, upshift quick shifter"]]
+        },
+        "ms": {
+          "title": "Kawasaki Ninja ZX-6R",
+          "kicker": "Empat silinder sebaris 636 cc · 124 PS di Eropah · 127 hp pada helaian AS",
+          "body": [
+            "Ninja ZX-6R ialah supersport kelas pertengahan Kawasaki, dan sesaran tambahan berbanding 600 ialah inti model ini. Enjin ialah empat silinder sebaris 636 cc penyejukan cecair, 67.0 x 45.1 mm, mampatan 12.9:1, dan empat badan pendikit 38 mm. Halaman UK 2025 menyenaraikan 91.0 kW (124 PS) pada 13,000 rpm, 95.2 kW (129 PS) dengan ram air, dan 69.0 Nm pada 10,800 rpm. Helaian spesifikasi AS menyenaraikan 127.0 hp pada 13,000 rpm dan 52.1 lb-ft pada 10,800 rpm.",
+            "Bantuan penunggang pada helaian AS ialah Kawasaki Traction Control, mod kuasa Full dan Low, KIBS pada versi ABS, dan quick shifter untuk naik gear sahaja. Rangka perimeter aluminium menggunakan rake 23.5 darjah. Ketinggian tempat duduk disenaraikan 32.7 inci pada helaian AS. Ini pelancaran untuk dibaca jika anda mahu empat silinder berfairing yang kurang ekstrem daripada ZX-10R.",
+            "Harga papan bermula dari $11,999 USD. Artikel ini mengekalkan kedua-dua angka kuasa pasaran kerana Kawasaki menerbitkannya secara berasingan."
+          ],
+          "specs": [["Enjin", "Empat silinder sebaris 636 cc, 67.0 x 45.1 mm, 12.9:1"], ["Kuasa", "124 PS pada 13,000 rpm (UK); 127.0 hp pada 13,000 rpm (helaian AS)"], ["Ram air", "129 PS pada 13,000 rpm (UK)"], ["Tork", "69.0 Nm / 52.1 lb-ft pada 10,800 rpm"], ["Bahan api", "Empat badan pendikit 38 mm dengan sub-pendikit bujur"], ["Bantuan", "KTRC, mod kuasa, KIBS pada model ABS, quick shifter naik gear"]]
+        },
+        "zh-CN": {
+          "title": "Kawasaki Ninja ZX-6R",
+          "kicker": "636 cc 直列四缸 · 欧洲 124 PS · 美国规格表 127 hp",
+          "body": [
+            "Ninja ZX-6R 是川崎的中量级超级运动车，比 600 多出来的排量就是这台车的重点。发动机为 636 cc 水冷直列四缸，67.0 x 45.1 mm，压缩比 12.9:1，四个 38 mm 节气门。英国 2025 页面列出 13,000 rpm 时 91.0 kW（124 PS），冲压进气 95.2 kW（129 PS），10,800 rpm 时 69.0 Nm。美国规格表列出 13,000 rpm 时 127.0 hp，10,800 rpm 时 52.1 lb-ft。",
+            "美国规格表上的骑行辅助包括川崎牵引力控制、Full 与 Low 动力模式、ABS 版本的 KIBS，以及仅升档快排。铝合金周边车架前倾角 23.5 度。美国规格表座高 32.7 英寸。如果要一台没有 ZX-10R 那么极端的全整流罩四缸，就读这场发布会。",
+            "看板起价 11,999 美元。文章同时保留两个市场的马力数字，因为川崎是分开公布的。"
+          ],
+          "specs": [["发动机", "636 cc 水冷直列四缸，67.0 x 45.1 mm，12.9:1"], ["马力", "英国 13,000 rpm 时 124 PS；美国规格表 13,000 rpm 时 127.0 hp"], ["冲压进气", "英国 13,000 rpm 时 129 PS"], ["扭矩", "10,800 rpm 时 69.0 Nm / 52.1 lb-ft"], ["供油", "四个 38 mm 节气门，带椭圆副节气门"], ["辅助", "KTRC、动力模式、ABS 车型的 KIBS、升档快排"]]
+        },
+        "zh-TW": {
+          "title": "Kawasaki Ninja ZX-6R",
+          "kicker": "636 cc 直列四缸 · 歐洲 124 PS · 美國規格表 127 hp",
+          "body": [
+            "Ninja ZX-6R 是川崎的中量級超級運動車，比 600 多出來的排氣量就是這台車的重點。引擎為 636 cc 水冷直列四缸，67.0 x 45.1 mm，壓縮比 12.9:1，四個 38 mm 節氣門。英國 2025 頁面列出 13,000 rpm 時 91.0 kW（124 PS），衝壓進氣 95.2 kW（129 PS），10,800 rpm 時 69.0 Nm。美國規格表列出 13,000 rpm 時 127.0 hp，10,800 rpm 時 52.1 lb-ft。",
+            "美國規格表上的騎乘輔助包括川崎循跡控制、Full 與 Low 動力模式、ABS 版本的 KIBS，以及僅升檔快排。鋁合金周邊車架前傾角 23.5 度。美國規格表座高 32.7 吋。如果要一台沒有 ZX-10R 那麼極端的全整流罩四缸，就讀這場發表會。",
+            "看板起價 11,999 美元。文章同時保留兩個市場的馬力數字，因為川崎是分開公布的。"
+          ],
+          "specs": [["引擎", "636 cc 水冷直列四缸，67.0 x 45.1 mm，12.9:1"], ["馬力", "英國 13,000 rpm 時 124 PS；美國規格表 13,000 rpm 時 127.0 hp"], ["衝壓進氣", "英國 13,000 rpm 時 129 PS"], ["扭力", "10,800 rpm 時 69.0 Nm / 52.1 lb-ft"], ["供油", "四個 38 mm 節氣門，具橢圓副節氣門"], ["輔助", "KTRC、動力模式、ABS 車型的 KIBS、升檔快排"]]
+        }
+      }
+    },
+    {
+      "id": "kawasaki-ninja-h2",
+      "bikeId": "kawasaki-ninja-h2",
+      "copy": {
+        "en": {
+          "title": "Kawasaki Ninja H2",
+          "kicker": "998 cc supercharged · 228 hp class · 238 kg",
+          "body": [
+            "The Ninja H2 is Kawasaki’s closed-course hyperbike built around a supercharged 998 cc inline-four. The engine is liquid-cooled, 76.0 x 55.0 mm, with a low 8.5:1 compression ratio because of the supercharger, four 50 mm throttle bodies, and dual injection. Kawasaki figures used across current market pages put maximum power at 228 hp, with about 141.7 Nm at 11,000 rpm. Some regional pages quote 231 PS, and ram-air figures rise further. Curb weight is 238 kg, seat height 825 mm, wheelbase 1,455 mm, and the tank holds 17 litres.",
+            "The frame is a high-tensile steel trellis. The rear shock is an Öhlins TTX36, the front brake uses dual 330 mm Brembo discs with Stylema calipers, and the rear tyre is 200/55ZR17. The six-speed gearbox is a dog-ring type, and the electronics package includes IMU-based cornering management, traction control, launch control, and KIBS.",
+            "The board price starts from $31,500 USD. Read this launch for the supercharged configuration, which is a different machine from the naturally aspirated ZX-10R."
+          ],
+          "specs": [["Engine", "998 cc supercharged inline-four, 76.0 x 55.0 mm, 8.5:1"], ["Power", "228 hp class; regional pages also list 231 PS"], ["Torque", "141.7 Nm at 11,000 rpm"], ["Weight", "238 kg curb"], ["Seat / wheelbase", "825 mm / 1,455 mm"], ["Chassis", "Steel trellis frame, Öhlins TTX36 rear shock"], ["Brakes", "Dual 330 mm Brembo discs, Stylema calipers"]]
+        },
+        "ms": {
+          "title": "Kawasaki Ninja H2",
+          "kicker": "Supercharged 998 cc · kelas 228 hp · 238 kg",
+          "body": [
+            "Ninja H2 ialah hyperbike litar tertutup Kawasaki yang dibina di sekitar enjin empat silinder sebaris 998 cc bercas lampau. Enjin disejukkan cecair, 76.0 x 55.0 mm, dengan nisbah mampatan rendah 8.5:1 kerana pengecas lampau, empat badan pendikit 50 mm, dan suntikan dwi. Angka Kawasaki yang digunakan merentas halaman pasaran semasa meletakkan kuasa maksimum pada 228 hp, dengan kira-kira 141.7 Nm pada 11,000 rpm. Sesetengah halaman serantau menyebut 231 PS, dan angka ram air meningkat lagi. Berat kerb 238 kg, tempat duduk 825 mm, jarak roda 1,455 mm, dan tangki 17 liter.",
+            "Rangka ialah trellis keluli tegangan tinggi. Penyerap hentak belakang ialah Öhlins TTX36, brek depan menggunakan cakera Brembo berkembar 330 mm dengan kaliper Stylema, dan tayar belakang 200/55ZR17. Kotak gear enam kelajuan jenis dog-ring, dan pakej elektronik termasuk pengurusan menikung berasaskan IMU, kawalan cengkaman, kawalan pelancaran, dan KIBS.",
+            "Harga papan bermula dari $31,500 USD. Baca pelancaran ini untuk konfigurasi bercas lampau, yang merupakan mesin berbeza daripada ZX-10R tanpa cas lampau."
+          ],
+          "specs": [["Enjin", "Empat silinder sebaris bercas lampau 998 cc, 76.0 x 55.0 mm, 8.5:1"], ["Kuasa", "Kelas 228 hp; halaman serantau juga menyenaraikan 231 PS"], ["Tork", "141.7 Nm pada 11,000 rpm"], ["Berat", "238 kg kerb"], ["Tempat duduk / jarak roda", "825 mm / 1,455 mm"], ["Casis", "Rangka trellis keluli, penyerap hentak belakang Öhlins TTX36"], ["Brek", "Cakera Brembo berkembar 330 mm, kaliper Stylema"]]
+        },
+        "zh-CN": {
+          "title": "Kawasaki Ninja H2",
+          "kicker": "998 cc 机械增压 · 228 hp 级别 · 238 kg",
+          "body": [
+            "Ninja H2 是川崎的封闭道路 hyperbike，核心是机械增压 998 cc 直列四缸。发动机水冷，76.0 x 55.0 mm，因为增压所以压缩比只有 8.5:1，四个 50 mm 节气门，双喷射。当前各市场页面常用的川崎数据把最大功率放在 228 hp，11,000 rpm 时约 141.7 Nm。部分地区页面写 231 PS，冲压进气数字还会再高。整备质量 238 kg，座高 825 mm，轴距 1,455 mm，油箱 17 升。",
+            "车架是高强度钢编织式。后减震为 Öhlins TTX36，前刹为双 330 mm Brembo 碟和 Stylema 卡钳，后胎 200/55ZR17。六速变速箱为 dog-ring 形式，电子系统包括基于 IMU 的弯道管理、牵引力控制、弹射起步和 KIBS。",
+            "看板起价 31,500 美元。这场发布会读的是增压配置，和自然吸气的 ZX-10R 不是同一台机器。"
+          ],
+          "specs": [["发动机", "998 cc 机械增压直列四缸，76.0 x 55.0 mm，8.5:1"], ["马力", "228 hp 级别；部分地区页面也列出 231 PS"], ["扭矩", "11,000 rpm 时 141.7 Nm"], ["重量", "整备质量 238 kg"], ["座高 / 轴距", "825 mm / 1,455 mm"], ["底盘", "钢编织车架，Öhlins TTX36 后减震"], ["刹车", "双 330 mm Brembo 碟，Stylema 卡钳"]]
+        },
+        "zh-TW": {
+          "title": "Kawasaki Ninja H2",
+          "kicker": "998 cc 機械增壓 · 228 hp 級別 · 238 kg",
+          "body": [
+            "Ninja H2 是川崎的封閉道路 hyperbike，核心是機械增壓 998 cc 直列四缸。引擎水冷，76.0 x 55.0 mm，因為增壓所以壓縮比只有 8.5:1，四個 50 mm 節氣門，雙噴射。目前各市場頁面常用的川崎數據把最大功率放在 228 hp，11,000 rpm 時約 141.7 Nm。部分地區頁面寫 231 PS，衝壓進氣數字還會再高。整備質量 238 kg，座高 825 mm，軸距 1,455 mm，油箱 17 公升。",
+            "車架是高強度鋼編織式。後避震為 Öhlins TTX36，前煞為雙 330 mm Brembo 碟與 Stylema 卡鉗，後胎 200/55ZR17。六速變速箱為 dog-ring 形式，電子系統包括基於 IMU 的彎道管理、循跡控制、彈射起步與 KIBS。",
+            "看板起價 31,500 美元。這場發表會讀的是增壓配置，和自然進氣的 ZX-10R 不是同一台機器。"
+          ],
+          "specs": [["引擎", "998 cc 機械增壓直列四缸，76.0 x 55.0 mm，8.5:1"], ["馬力", "228 hp 級別；部分地區頁面也列出 231 PS"], ["扭力", "11,000 rpm 時 141.7 Nm"], ["重量", "整備質量 238 kg"], ["座高 / 軸距", "825 mm / 1,455 mm"], ["底盤", "鋼編織車架，Öhlins TTX36 後避震"], ["煞車", "雙 330 mm Brembo 碟，Stylema 卡鉗"]]
+        }
+      }
+    },
+    {
+      "id": "yamaha-yzf-r1",
+      "bikeId": "yamaha-yzf-r1",
+      "copy": {
+        "en": {
+          "title": "Yamaha YZF-R1",
+          "kicker": "998 cc CP4 crossplane · 200 PS · 201 kg",
+          "body": [
+            "The YZF-R1 is Yamaha’s litre superbike with the crossplane CP4 crank derived from the YZR-M1. The engine is a 998 cc liquid-cooled inline-four, 79.0 x 50.9 mm, 13.0:1 compression. Yamaha lists maximum power at 147.1 kW (200.0 PS) at 13,500 rpm and 113.3 Nm at 11,500 rpm. The European fact sheet gives wet weight, including full oil and fuel, as 201 kg. Seat height is 855 mm, wheelbase 1,405 mm, and the tank holds 17 litres. The US page lists wet weight at 448 lb.",
+            "Fueling uses ride-by-wire YCC-T and variable intake length YCC-I. The electronics set includes a 6-axis IMU, lean-sensitive traction control, slide control, lift control, launch control, engine brake management, brake control with ABS, and a quick shifter. The standard R1 uses a fully adjustable 43 mm KYB fork and KYB shock, with dual 320 mm front discs.",
+            "The board price starts from $19,199 USD. Read this launch for the standard R1; the R1M launch covers the Öhlins electronic suspension and carbon bodywork."
+          ],
+          "specs": [["Engine", "998 cc CP4 crossplane inline-four, 79.0 x 50.9 mm, 13.0:1"], ["Power", "200.0 PS at 13,500 rpm"], ["Torque", "113.3 Nm at 11,500 rpm"], ["Weight", "201 kg wet, full oil and fuel (EU sheet)"], ["Seat / wheelbase", "855 mm / 1,405 mm"], ["Suspension", "43 mm KYB fork and KYB shock, fully adjustable"], ["Electronics", "IMU, traction, slide, lift, launch, EBM, brake control, QSS"]]
+        },
+        "ms": {
+          "title": "Yamaha YZF-R1",
+          "kicker": "CP4 crossplane 998 cc · 200 PS · 201 kg",
+          "body": [
+            "YZF-R1 ialah superbike liter Yamaha dengan engkol crossplane CP4 yang diambil daripada YZR-M1. Enjin ialah empat silinder sebaris 998 cc penyejukan cecair, 79.0 x 50.9 mm, mampatan 13.0:1. Yamaha menyenaraikan kuasa maksimum 147.1 kW (200.0 PS) pada 13,500 rpm dan 113.3 Nm pada 11,500 rpm. Helaian fakta Eropah memberi berat basah, termasuk minyak dan bahan api penuh, sebagai 201 kg. Tempat duduk 855 mm, jarak roda 1,405 mm, dan tangki 17 liter. Halaman AS menyenaraikan berat basah 448 lb.",
+            "Bekalan bahan api menggunakan YCC-T ride-by-wire dan YCC-I panjang pengambilan berubah. Set elektronik termasuk IMU 6 paksi, kawalan cengkaman peka kecondongan, kawalan gelincir, kawalan angkat, kawalan pelancaran, pengurusan brek enjin, kawalan brek dengan ABS, dan quick shifter. R1 standard menggunakan fork KYB 43 mm dan penyerap hentak KYB yang boleh dilaras penuh, dengan cakera depan berkembar 320 mm.",
+            "Harga papan bermula dari $19,199 USD. Baca pelancaran ini untuk R1 standard; pelancaran R1M meliputi suspensi elektronik Öhlins dan badan karbon."
+          ],
+          "specs": [["Enjin", "Empat silinder sebaris CP4 crossplane 998 cc, 79.0 x 50.9 mm, 13.0:1"], ["Kuasa", "200.0 PS pada 13,500 rpm"], ["Tork", "113.3 Nm pada 11,500 rpm"], ["Berat", "201 kg basah, minyak dan bahan api penuh (helaian EU)"], ["Tempat duduk / jarak roda", "855 mm / 1,405 mm"], ["Suspensi", "Fork KYB 43 mm dan penyerap hentak KYB, boleh dilaras penuh"], ["Elektronik", "IMU, cengkaman, gelincir, angkat, pelancaran, EBM, kawalan brek, QSS"]]
+        },
+        "zh-CN": {
+          "title": "Yamaha YZF-R1",
+          "kicker": "998 cc CP4 十字曲轴 · 200 PS · 201 kg",
+          "body": [
+            "YZF-R1 是雅马哈的公升超级摩托，使用源自 YZR-M1 的 CP4 十字曲轴。发动机为 998 cc 水冷直列四缸，79.0 x 50.9 mm，压缩比 13.0:1。雅马哈列出最大功率 13,500 rpm 时 147.1 kW（200.0 PS），11,500 rpm 时 113.3 Nm。欧洲资料把含满油满液的湿重写为 201 kg。座高 855 mm，轴距 1,405 mm，油箱 17 升。美国页面湿重为 448 lb。",
+            "供油采用 ride-by-wire 的 YCC-T，以及可变进气长度的 YCC-I。电子系统包括六轴 IMU、随倾角变化的牵引力控制、滑移控制、抬头控制、弹射起步、发动机制动管理、带 ABS 的刹车控制，以及快排。标准版 R1 使用可全调的 43 mm KYB 前叉和 KYB 后减震，前刹为双 320 mm 碟。",
+            "看板起价 19,199 美元。这场发布会读的是标准版 R1；R1M 的发布会写的是 Öhlins 电子悬挂和碳纤维车身。"
+          ],
+          "specs": [["发动机", "998 cc CP4 十字曲轴直列四缸，79.0 x 50.9 mm，13.0:1"], ["马力", "13,500 rpm 时 200.0 PS"], ["扭矩", "11,500 rpm 时 113.3 Nm"], ["重量", "欧洲资料：满油满液湿重 201 kg"], ["座高 / 轴距", "855 mm / 1,405 mm"], ["悬挂", "43 mm KYB 前叉与 KYB 后减震，均可全调"], ["电子系统", "IMU、牵引力、滑移、抬头、弹射、EBM、刹车控制、QSS"]]
+        },
+        "zh-TW": {
+          "title": "Yamaha YZF-R1",
+          "kicker": "998 cc CP4 十字曲軸 · 200 PS · 201 kg",
+          "body": [
+            "YZF-R1 是山葉的公升超級摩托，使用源自 YZR-M1 的 CP4 十字曲軸。引擎為 998 cc 水冷直列四缸，79.0 x 50.9 mm，壓縮比 13.0:1。山葉列出最大功率 13,500 rpm 時 147.1 kW（200.0 PS），11,500 rpm 時 113.3 Nm。歐洲資料把含滿油滿液的濕重寫為 201 kg。座高 855 mm，軸距 1,405 mm，油箱 17 公升。美國頁面濕重為 448 lb。",
+            "供油採用 ride-by-wire 的 YCC-T，以及可變進氣長度的 YCC-I。電子系統包括六軸 IMU、隨傾角變化的循跡控制、滑移控制、抬頭控制、彈射起步、引擎煞車管理、具 ABS 的煞車控制，以及快排。標準版 R1 使用可全調的 43 mm KYB 前叉與 KYB 後避震，前煞為雙 320 mm 碟。",
+            "看板起價 19,199 美元。這場發表會讀的是標準版 R1；R1M 的發表會寫的是 Öhlins 電子懸吊與碳纖維車身。"
+          ],
+          "specs": [["引擎", "998 cc CP4 十字曲軸直列四缸，79.0 x 50.9 mm，13.0:1"], ["馬力", "13,500 rpm 時 200.0 PS"], ["扭力", "11,500 rpm 時 113.3 Nm"], ["重量", "歐洲資料：滿油滿液濕重 201 kg"], ["座高 / 軸距", "855 mm / 1,405 mm"], ["懸吊", "43 mm KYB 前叉與 KYB 後避震，均可全調"], ["電子系統", "IMU、循跡、滑移、抬頭、彈射、EBM、煞車控制、QSS"]]
+        }
+      }
+    },
+    {
+      "id": "yamaha-yzf-r1m",
+      "bikeId": "yamaha-yzf-r1m",
+      "copy": {
+        "en": {
+          "title": "Yamaha YZF-R1M",
+          "kicker": "200 PS CP4 · Öhlins ERS · carbon bodywork",
+          "body": [
+            "The YZF-R1M is the higher R1 specification. It keeps the 998 cc crossplane engine, 200.0 PS at 13,500 rpm, and 113.3 Nm at 11,500 rpm. Yamaha’s US page lists wet weight at 452 lb and seat height at 33.9 inches, slightly higher than the standard R1. The rear tyre on the R1M is 200/55ZR17, wider than the 190-section tyre on the standard bike.",
+            "The defining hardware is Öhlins Electronic Racing Suspension. The front is a 43 mm Öhlins NPX gas-charged fork, and the rear is an Öhlins electronic shock. A suspension control unit adjusts damping in real time. The R1M also carries the Communication Control Unit for GPS lap data, plus the same IMU rider aids as the R1, including traction, slide, lift, launch, brake control, and engine brake management. Carbon bodywork is part of the R1M specification.",
+            "The board price starts from $27,899 USD. Read this launch if the R1 engine is already decided and the question is the electronic Öhlins package."
+          ],
+          "specs": [["Engine", "998 cc CP4 crossplane inline-four"], ["Power", "200.0 PS at 13,500 rpm"], ["Torque", "113.3 Nm at 11,500 rpm"], ["Weight", "452 lb wet (US sheet)"], ["Suspension", "Öhlins Electronic Racing Suspension, 43 mm NPX fork"], ["Rear tyre", "200/55ZR17"], ["Data", "Communication Control Unit with GPS lap logging"]]
+        },
+        "ms": {
+          "title": "Yamaha YZF-R1M",
+          "kicker": "CP4 200 PS · Öhlins ERS · badan karbon",
+          "body": [
+            "YZF-R1M ialah spesifikasi R1 yang lebih tinggi. Ia mengekalkan enjin crossplane 998 cc, 200.0 PS pada 13,500 rpm, dan 113.3 Nm pada 11,500 rpm. Halaman AS Yamaha menyenaraikan berat basah 452 lb dan ketinggian tempat duduk 33.9 inci, sedikit lebih tinggi daripada R1 standard. Tayar belakang R1M ialah 200/55ZR17, lebih lebar daripada tayar seksyen 190 pada motosikal standard.",
+            "Perkakasan yang membezakannya ialah Öhlins Electronic Racing Suspension. Depan ialah fork gas Öhlins NPX 43 mm, dan belakang ialah penyerap hentak elektronik Öhlins. Unit kawalan suspensi melaras redaman secara masa nyata. R1M juga membawa Communication Control Unit untuk data pusingan GPS, serta bantuan penunggang IMU yang sama seperti R1, termasuk cengkaman, gelincir, angkat, pelancaran, kawalan brek, dan pengurusan brek enjin. Badan karbon ialah sebahagian spesifikasi R1M.",
+            "Harga papan bermula dari $27,899 USD. Baca pelancaran ini jika enjin R1 sudah diputuskan dan soalannya ialah pakej Öhlins elektronik."
+          ],
+          "specs": [["Enjin", "Empat silinder sebaris CP4 crossplane 998 cc"], ["Kuasa", "200.0 PS pada 13,500 rpm"], ["Tork", "113.3 Nm pada 11,500 rpm"], ["Berat", "452 lb basah (helaian AS)"], ["Suspensi", "Öhlins Electronic Racing Suspension, fork NPX 43 mm"], ["Tayar belakang", "200/55ZR17"], ["Data", "Communication Control Unit dengan log pusingan GPS"]]
+        },
+        "zh-CN": {
+          "title": "Yamaha YZF-R1M",
+          "kicker": "200 PS CP4 · Öhlins ERS · 碳纤维车身",
+          "body": [
+            "YZF-R1M 是 R1 的更高规格。它保留 998 cc 十字曲轴发动机，13,500 rpm 时 200.0 PS，11,500 rpm 时 113.3 Nm。雅马哈美国页面列出湿重 452 lb，座高 33.9 英寸，略高于标准版 R1。R1M 后胎为 200/55ZR17，比标准版的 190 断面更宽。",
+            "区分它的硬件是 Öhlins Electronic Racing Suspension。前叉是 43 mm Öhlins NPX 气压前叉，后减震是 Öhlins 电子减震。悬挂控制单元会实时调整阻尼。R1M 还带有用于 GPS 圈速数据的 Communication Control Unit，以及和 R1 相同的 IMU 骑行辅助，包括牵引力、滑移、抬头、弹射、刹车控制和发动机制动管理。碳纤维车身属于 R1M 规格。",
+            "看板起价 27,899 美元。如果 R1 发动机已经确定，问题只在电子 Öhlins 套件，就读这场发布会。"
+          ],
+          "specs": [["发动机", "998 cc CP4 十字曲轴直列四缸"], ["马力", "13,500 rpm 时 200.0 PS"], ["扭矩", "11,500 rpm 时 113.3 Nm"], ["重量", "美国资料湿重 452 lb"], ["悬挂", "Öhlins Electronic Racing Suspension，43 mm NPX 前叉"], ["后胎", "200/55ZR17"], ["数据", "带 GPS 圈速记录的 Communication Control Unit"]]
+        },
+        "zh-TW": {
+          "title": "Yamaha YZF-R1M",
+          "kicker": "200 PS CP4 · Öhlins ERS · 碳纖維車身",
+          "body": [
+            "YZF-R1M 是 R1 的更高規格。它保留 998 cc 十字曲軸引擎，13,500 rpm 時 200.0 PS，11,500 rpm 時 113.3 Nm。山葉美國頁面列出濕重 452 lb，座高 33.9 吋，略高於標準版 R1。R1M 後胎為 200/55ZR17，比標準版的 190 斷面更寬。",
+            "區分它的硬體是 Öhlins Electronic Racing Suspension。前叉是 43 mm Öhlins NPX 氣壓前叉，後避震是 Öhlins 電子避震。懸吊控制單元會即時調整阻尼。R1M 還帶有用於 GPS 圈速資料的 Communication Control Unit，以及和 R1 相同的 IMU 騎乘輔助，包括循跡、滑移、抬頭、彈射、煞車控制與引擎煞車管理。碳纖維車身屬於 R1M 規格。",
+            "看板起價 27,899 美元。如果 R1 引擎已經確定，問題只在電子 Öhlins 套件，就讀這場發表會。"
+          ],
+          "specs": [["引擎", "998 cc CP4 十字曲軸直列四缸"], ["馬力", "13,500 rpm 時 200.0 PS"], ["扭力", "11,500 rpm 時 113.3 Nm"], ["重量", "美國資料濕重 452 lb"], ["懸吊", "Öhlins Electronic Racing Suspension，43 mm NPX 前叉"], ["後胎", "200/55ZR17"], ["資料", "具 GPS 圈速記錄的 Communication Control Unit"]]
+        }
+      }
+    },
+    {
+      "id": "suzuki-gsx-r1000r",
+      "bikeId": "suzuki-gsx-r1000r",
+      "copy": {
+        "en": {
+          "title": "Suzuki GSX-R1000R",
+          "kicker": "999.8 cc SR-VVT · Showa BFF · current EU figure 195 PS",
+          "body": [
+            "The GSX-R1000R is Suzuki’s litre supersport. The engine is a 999.8 cc liquid-cooled inline-four with Suzuki Racing Variable Valve Timing, 76.0 x 55.1 mm, and 13.8:1 compression. Current European press information lists 143.5 kW (195 PS) at 13,200 rpm and 110 Nm at 11,000 rpm. Earlier market pages, including the figure already used on this board, quote about 199 hp. The article keeps both because the published number depends on the homologation sheet.",
+            "The R specification uses Showa Balance Free Front forks and a Showa BFRC-lite rear shock, Brembo front calipers, and a six-axis IMU. Electronics include ride-by-wire, a 10-mode Motion Track traction control, lean-sensitive Motion Track ABS, three drive modes, launch control, and a bi-directional quick shifter. The clutch is Suzuki’s assist and slipper unit.",
+            "The board price starts from $17,939 USD. Read this launch for the GSX-R chassis and electronics, and check the power note before comparing it with the ZX-10R or R1."
+          ],
+          "specs": [["Engine", "999.8 cc inline-four with SR-VVT, 76.0 x 55.1 mm, 13.8:1"], ["Power", "195 PS at 13,200 rpm on the current EU sheet; earlier sheets quote about 199 hp"], ["Torque", "110 Nm at 11,000 rpm on the current EU sheet"], ["Suspension", "Showa Balance Free Front fork and BFRC-lite rear shock"], ["Brakes", "Brembo front calipers, Motion Track ABS"], ["Electronics", "6-axis IMU, 10-mode traction control, launch control, bi-directional quick shifter"]]
+        },
+        "ms": {
+          "title": "Suzuki GSX-R1000R",
+          "kicker": "SR-VVT 999.8 cc · Showa BFF · angka EU semasa 195 PS",
+          "body": [
+            "GSX-R1000R ialah supersport liter Suzuki. Enjin ialah empat silinder sebaris 999.8 cc penyejukan cecair dengan Suzuki Racing Variable Valve Timing, 76.0 x 55.1 mm, dan mampatan 13.8:1. Maklumat akhbar Eropah semasa menyenaraikan 143.5 kW (195 PS) pada 13,200 rpm dan 110 Nm pada 11,000 rpm. Halaman pasaran terdahulu, termasuk angka yang sudah digunakan pada papan ini, menyebut kira-kira 199 hp. Artikel ini mengekalkan kedua-duanya kerana angka yang diterbitkan bergantung pada helaian homologasi.",
+            "Spesifikasi R menggunakan fork Showa Balance Free Front dan penyerap hentak belakang Showa BFRC-lite, kaliper depan Brembo, dan IMU enam paksi. Elektronik termasuk ride-by-wire, kawalan cengkaman Motion Track 10 mod, Motion Track ABS peka kecondongan, tiga mod pemanduan, kawalan pelancaran, dan quick shifter dua hala. Klac ialah unit assist dan slipper Suzuki.",
+            "Harga papan bermula dari $17,939 USD. Baca pelancaran ini untuk casis dan elektronik GSX-R, dan semak nota kuasa sebelum membandingkannya dengan ZX-10R atau R1."
+          ],
+          "specs": [["Enjin", "Empat silinder sebaris 999.8 cc dengan SR-VVT, 76.0 x 55.1 mm, 13.8:1"], ["Kuasa", "195 PS pada 13,200 rpm pada helaian EU semasa; helaian terdahulu menyebut kira-kira 199 hp"], ["Tork", "110 Nm pada 11,000 rpm pada helaian EU semasa"], ["Suspensi", "Fork Showa Balance Free Front dan penyerap hentak BFRC-lite"], ["Brek", "Kaliper depan Brembo, Motion Track ABS"], ["Elektronik", "IMU 6 paksi, kawalan cengkaman 10 mod, kawalan pelancaran, quick shifter dua hala"]]
+        },
+        "zh-CN": {
+          "title": "Suzuki GSX-R1000R",
+          "kicker": "999.8 cc SR-VVT · Showa BFF · 当前欧洲数据 195 PS",
+          "body": [
+            "GSX-R1000R 是铃木的公升超级运动车。发动机为 999.8 cc 水冷直列四缸，带 Suzuki Racing Variable Valve Timing，76.0 x 55.1 mm，压缩比 13.8:1。当前欧洲新闻资料列出 13,200 rpm 时 143.5 kW（195 PS），11,000 rpm 时 110 Nm。较早的市场页面，包括本站看板已经使用的数字，写的是约 199 hp。文章同时保留，因为公开数字取决于认证表格。",
+            "R 规格使用 Showa Balance Free Front 前叉和 Showa BFRC-lite 后减震、Brembo 前卡钳，以及六轴 IMU。电子系统包括 ride-by-wire、10 级 Motion Track 牵引力控制、随倾角变化的 Motion Track ABS、三种驾驶模式、弹射起步和双向快排。离合器是铃木的辅助滑动离合。",
+            "看板起价 17,939 美元。这场发布会读 GSX-R 的底盘和电子系统，和 ZX-10R 或 R1 对比前先看马力说明。"
+          ],
+          "specs": [["发动机", "999.8 cc 直列四缸，SR-VVT，76.0 x 55.1 mm，13.8:1"], ["马力", "当前欧洲表格 13,200 rpm 时 195 PS；较早表格约 199 hp"], ["扭矩", "当前欧洲表格 11,000 rpm 时 110 Nm"], ["悬挂", "Showa Balance Free Front 前叉与 BFRC-lite 后减震"], ["刹车", "Brembo 前卡钳，Motion Track ABS"], ["电子系统", "六轴 IMU、10 级牵引力控制、弹射起步、双向快排"]]
+        },
+        "zh-TW": {
+          "title": "Suzuki GSX-R1000R",
+          "kicker": "999.8 cc SR-VVT · Showa BFF · 目前歐洲數據 195 PS",
+          "body": [
+            "GSX-R1000R 是鈴木的公升超級運動車。引擎為 999.8 cc 水冷直列四缸，具 Suzuki Racing Variable Valve Timing，76.0 x 55.1 mm，壓縮比 13.8:1。目前歐洲新聞資料列出 13,200 rpm 時 143.5 kW（195 PS），11,000 rpm 時 110 Nm。較早的市場頁面，包括本站看板已經使用的數字，寫的是約 199 hp。文章同時保留，因為公開數字取決於認證表格。",
+            "R 規格使用 Showa Balance Free Front 前叉與 Showa BFRC-lite 後避震、Brembo 前卡鉗，以及六軸 IMU。電子系統包括 ride-by-wire、10 段 Motion Track 循跡控制、隨傾角變化的 Motion Track ABS、三種駕駛模式、彈射起步與雙向快排。離合器是鈴木的輔助滑動離合。",
+            "看板起價 17,939 美元。這場發表會讀 GSX-R 的底盤與電子系統，和 ZX-10R 或 R1 比較前先看馬力說明。"
+          ],
+          "specs": [["引擎", "999.8 cc 直列四缸，SR-VVT，76.0 x 55.1 mm，13.8:1"], ["馬力", "目前歐洲表格 13,200 rpm 時 195 PS；較早表格約 199 hp"], ["扭力", "目前歐洲表格 11,000 rpm 時 110 Nm"], ["懸吊", "Showa Balance Free Front 前叉與 BFRC-lite 後避震"], ["煞車", "Brembo 前卡鉗，Motion Track ABS"], ["電子系統", "六軸 IMU、10 段循跡控制、彈射起步、雙向快排"]]
+        }
+      }
+    },
+    {
+      "id": "suzuki-hayabusa",
+      "bikeId": "suzuki-hayabusa",
+      "copy": {
+        "en": {
+          "title": "Suzuki Hayabusa",
+          "kicker": "1,340 cc · 190 PS · 150 Nm · 264 kg",
+          "body": [
+            "The Hayabusa is Suzuki’s high-speed flagship rather than a compact supersport. The engine is a 1,340 cc liquid-cooled inline-four, 81.0 x 65.0 mm, 12.5:1 compression, with ride-by-wire throttle bodies, dual injectors per cylinder, and Suzuki Ram Air Direct intakes. Suzuki lists 140 kW (190 PS) at 9,700 rpm and 150 Nm at 7,000 rpm. That is about 187 hp, which matches the figure already used on this board. US curb weight is 264 kg, seat height 800 mm, wheelbase 1,480 mm, and the tank holds 20 litres.",
+            "The current bike keeps the long, aerodynamic Hayabusa shape. Equipment includes ride modes, traction control, ABS, cruise control on current market pages, and a bi-directional quick shifter. The clutch uses Suzuki Clutch Assist. The torque peak arrives much earlier than on a litre supersport, which is the main difference a reader should take from the specification.",
+            "The board price starts from $19,699 USD. Read this launch if you want the Hayabusa configuration in full sentences, not only the horsepower line on the model card."
+          ],
+          "specs": [["Engine", "1,340 cc liquid-cooled inline-four, 81.0 x 65.0 mm, 12.5:1"], ["Power", "190 PS / 140 kW at 9,700 rpm, about 187 hp"], ["Torque", "150 Nm at 7,000 rpm"], ["Weight", "264 kg curb (US sheet)"], ["Seat / wheelbase", "800 mm / 1,480 mm"], ["Tank", "20 litres"], ["Intake", "Ride-by-wire, dual injectors, Suzuki Ram Air Direct"]]
+        },
+        "ms": {
+          "title": "Suzuki Hayabusa",
+          "kicker": "1,340 cc · 190 PS · 150 Nm · 264 kg",
+          "body": [
+            "Hayabusa ialah flagship kelajuan tinggi Suzuki, bukan supersport padat. Enjin ialah empat silinder sebaris 1,340 cc penyejukan cecair, 81.0 x 65.0 mm, mampatan 12.5:1, dengan badan pendikit ride-by-wire, dua penyuntik setiap silinder, dan pengambilan Suzuki Ram Air Direct. Suzuki menyenaraikan 140 kW (190 PS) pada 9,700 rpm dan 150 Nm pada 7,000 rpm. Itu kira-kira 187 hp, sepadan dengan angka yang sudah digunakan pada papan ini. Berat kerb AS 264 kg, tempat duduk 800 mm, jarak roda 1,480 mm, dan tangki 20 liter.",
+            "Motosikal semasa mengekalkan bentuk Hayabusa yang panjang dan aerodinamik. Peralatan termasuk mod tunggangan, kawalan cengkaman, ABS, kawalan pelayaran pada halaman pasaran semasa, dan quick shifter dua hala. Klac menggunakan Suzuki Clutch Assist. Puncak tork tiba jauh lebih awal daripada supersport liter, dan itu perbezaan utama yang perlu dibaca daripada spesifikasi.",
+            "Harga papan bermula dari $19,699 USD. Baca pelancaran ini jika anda mahu konfigurasi Hayabusa dalam ayat penuh, bukan hanya baris kuasa kuda pada kad model."
+          ],
+          "specs": [["Enjin", "Empat silinder sebaris 1,340 cc, 81.0 x 65.0 mm, 12.5:1"], ["Kuasa", "190 PS / 140 kW pada 9,700 rpm, kira-kira 187 hp"], ["Tork", "150 Nm pada 7,000 rpm"], ["Berat", "264 kg kerb (helaian AS)"], ["Tempat duduk / jarak roda", "800 mm / 1,480 mm"], ["Tangki", "20 liter"], ["Pengambilan", "Ride-by-wire, penyuntik dwi, Suzuki Ram Air Direct"]]
+        },
+        "zh-CN": {
+          "title": "Suzuki Hayabusa",
+          "kicker": "1,340 cc · 190 PS · 150 Nm · 264 kg",
+          "body": [
+            "Hayabusa 是铃木的高速旗舰，不是紧凑型超级运动车。发动机为 1,340 cc 水冷直列四缸，81.0 x 65.0 mm，压缩比 12.5:1，ride-by-wire 节气门，每缸双喷油嘴，以及 Suzuki Ram Air Direct 进气。铃木列出 9,700 rpm 时 140 kW（190 PS），7,000 rpm 时 150 Nm。这大约是 187 hp，和本站看板已使用的数字一致。美国整备质量 264 kg，座高 800 mm，轴距 1,480 mm，油箱 20 升。",
+            "当前车型保留修长的空气动力外形。配置包括骑行模式、牵引力控制、ABS、当前市场页面上的巡航，以及双向快排。离合器使用 Suzuki Clutch Assist。扭矩峰值比公升超级运动车来得早得多，这是读规格时最需要抓住的差别。",
+            "看板起价 19,699 美元。如果要把 Hayabusa 的配置读成完整说明，而不只是车卡上的马力一行，就打开这场发布会。"
+          ],
+          "specs": [["发动机", "1,340 cc 水冷直列四缸，81.0 x 65.0 mm，12.5:1"], ["马力", "9,700 rpm 时 190 PS / 140 kW，约 187 hp"], ["扭矩", "7,000 rpm 时 150 Nm"], ["重量", "美国资料整备质量 264 kg"], ["座高 / 轴距", "800 mm / 1,480 mm"], ["油箱", "20 升"], ["进气", "Ride-by-wire、双喷油嘴、Suzuki Ram Air Direct"]]
+        },
+        "zh-TW": {
+          "title": "Suzuki Hayabusa",
+          "kicker": "1,340 cc · 190 PS · 150 Nm · 264 kg",
+          "body": [
+            "Hayabusa 是鈴木的高速旗艦，不是緊湊型超級運動車。引擎為 1,340 cc 水冷直列四缸，81.0 x 65.0 mm，壓縮比 12.5:1，ride-by-wire 節氣門，每缸雙噴油嘴，以及 Suzuki Ram Air Direct 進氣。鈴木列出 9,700 rpm 時 140 kW（190 PS），7,000 rpm 時 150 Nm。這大約是 187 hp，和本站看板已使用的數字一致。美國整備質量 264 kg，座高 800 mm，軸距 1,480 mm，油箱 20 公升。",
+            "目前車型保留修長的空氣動力外形。配置包括騎乘模式、循跡控制、ABS、目前市場頁面上的巡航，以及雙向快排。離合器使用 Suzuki Clutch Assist。扭力峰值比公升超級運動車來得早得多，這是讀規格時最需要抓住的差別。",
+            "看板起價 19,699 美元。如果要把 Hayabusa 的配置讀成完整說明，而不只是車卡上的馬力一行，就打開這場發表會。"
+          ],
+          "specs": [["引擎", "1,340 cc 水冷直列四缸，81.0 x 65.0 mm，12.5:1"], ["馬力", "9,700 rpm 時 190 PS / 140 kW，約 187 hp"], ["扭力", "7,000 rpm 時 150 Nm"], ["重量", "美國資料整備質量 264 kg"], ["座高 / 軸距", "800 mm / 1,480 mm"], ["油箱", "20 公升"], ["進氣", "Ride-by-wire、雙噴油嘴、Suzuki Ram Air Direct"]]
+        }
+      }
+    },
+    {
+      "id": "ktm-990-rc-r",
+      "bikeId": "ktm-990-rc-r",
+      "copy": {
+        "en": {
+          "title": "KTM 990 RC R",
+          "kicker": "947 cc LC8c twin · 128 hp · 103 Nm",
+          "body": [
+            "The 990 RC R is KTM’s current supersport, launched for the 2026 model year and built in Austria. The engine is the 947 cc LC8c parallel twin, Euro 5+, with a model-specific map. KTM lists 127.84 PS, commonly stated as 128 hp, at 9,500 rpm, and 103 Nm at 6,750 rpm. Bore and stroke are 92.5 x 70.4 mm and compression is 13.5:1. International specification lists weight without fuel at 184 kg, seat height 845 mm, and tank capacity about 15.7 litres. US reviews quote a $13,949 MSRP, which matches the board price.",
+            "The chassis is a chromium-molybdenum steel frame that uses the engine as a stressed member, with an aluminium subframe. Suspension is WP APEX: a 48 mm open-cartridge fork and a linkage shock, both adjustable. Front brakes are dual 320 mm discs with radially mounted Brembo calipers. The dash is an 8.8-inch TFT, with Rain, Street, Sport, and Custom modes, plus optional Track mode. The gearbox is six-speed with a slipper clutch and quickshifter.",
+            "The board price starts from $13,949 USD. Read this launch for the new KTM supersport configuration, including power, torque, suspension, and brakes, before opening the six photos."
+          ],
+          "specs": [["Engine", "947 cc LC8c parallel twin, DOHC, Euro 5+, 92.5 x 70.4 mm, 13.5:1"], ["Power", "128 hp / 127.84 PS at 9,500 rpm"], ["Torque", "103 Nm at 6,750 rpm"], ["Weight", "184 kg without fuel"], ["Seat / tank", "845 mm / about 15.7 litres"], ["Suspension", "WP APEX 48 mm fork and WP APEX linkage shock"], ["Brakes", "Dual 320 mm front discs, Brembo radial calipers"], ["Display", "8.8-inch TFT, Rain / Street / Sport / Custom"]]
+        },
+        "ms": {
+          "title": "KTM 990 RC R",
+          "kicker": "Enjin berkembar LC8c 947 cc · 128 hp · 103 Nm",
+          "body": [
+            "990 RC R ialah supersport semasa KTM, dilancarkan untuk tahun model 2026 dan dibina di Austria. Enjin ialah LC8c berkembar selari 947 cc, Euro 5+, dengan peta khusus model. KTM menyenaraikan 127.84 PS, biasanya disebut 128 hp, pada 9,500 rpm, dan 103 Nm pada 6,750 rpm. Bore dan strok 92.5 x 70.4 mm dan mampatan 13.5:1. Spesifikasi antarabangsa menyenaraikan berat tanpa bahan api 184 kg, tempat duduk 845 mm, dan kapasiti tangki kira-kira 15.7 liter. Ulasan AS menyebut MSRP $13,949, sepadan dengan harga papan.",
+            "Casis ialah rangka keluli kromium-molibdenum yang menggunakan enjin sebagai anggota tegasan, dengan subframe aluminium. Suspensi ialah WP APEX: fork kartrij terbuka 48 mm dan penyerap hentak linkage, kedua-duanya boleh dilaras. Brek depan ialah cakera berkembar 320 mm dengan kaliper Brembo jejarian. Papan pemuka ialah TFT 8.8 inci, dengan mod Rain, Street, Sport, dan Custom, serta mod Track pilihan. Kotak gear enam kelajuan dengan klac slipper dan quickshifter.",
+            "Harga papan bermula dari $13,949 USD. Baca pelancaran ini untuk konfigurasi supersport KTM baharu, termasuk kuasa, tork, suspensi, dan brek, sebelum membuka enam foto."
+          ],
+          "specs": [["Enjin", "LC8c berkembar selari 947 cc, DOHC, Euro 5+, 92.5 x 70.4 mm, 13.5:1"], ["Kuasa", "128 hp / 127.84 PS pada 9,500 rpm"], ["Tork", "103 Nm pada 6,750 rpm"], ["Berat", "184 kg tanpa bahan api"], ["Tempat duduk / tangki", "845 mm / kira-kira 15.7 liter"], ["Suspensi", "Fork WP APEX 48 mm dan penyerap hentak linkage WP APEX"], ["Brek", "Cakera depan berkembar 320 mm, kaliper jejarian Brembo"], ["Paparan", "TFT 8.8 inci, Rain / Street / Sport / Custom"]]
+        },
+        "zh-CN": {
+          "title": "KTM 990 RC R",
+          "kicker": "947 cc LC8c 双缸 · 128 hp · 103 Nm",
+          "body": [
+            "990 RC R 是 KTM 当前的超级运动车，面向 2026 年款发布，在奥地利生产。发动机是 947 cc LC8c 平行双缸，Euro 5+，带车型专用标定。KTM 列出 9,500 rpm 时 127.84 PS，通常写作 128 hp，6,750 rpm 时 103 Nm。缸径冲程 92.5 x 70.4 mm，压缩比 13.5:1。国际规格列出不含燃油重量 184 kg，座高 845 mm，油箱约 15.7 升。美国评测写的建议零售价是 13,949 美元，和看板价格一致。",
+            "底盘是铬钼钢车架，发动机作为受力件，副车架为铝合金。悬挂为 WP APEX：48 mm 开式阻尼前叉和连杆后减震，均可调节。前刹为双 320 mm 碟和径向 Brembo 卡钳。仪表是 8.8 英寸 TFT，模式包括 Rain、Street、Sport、Custom，另可选 Track。六速变速箱带滑动离合和快排。",
+            "看板起价 13,949 美元。打开六张照片前，可以先在这场发布会里读新款 KTM 超级运动车的马力、扭矩、悬挂和刹车。"
+          ],
+          "specs": [["发动机", "947 cc LC8c 平行双缸，DOHC，Euro 5+，92.5 x 70.4 mm，13.5:1"], ["马力", "9,500 rpm 时 128 hp / 127.84 PS"], ["扭矩", "6,750 rpm 时 103 Nm"], ["重量", "不含燃油 184 kg"], ["座高 / 油箱", "845 mm / 约 15.7 升"], ["悬挂", "WP APEX 48 mm 前叉与 WP APEX 连杆后减震"], ["刹车", "前双 320 mm 碟，Brembo 径向卡钳"], ["仪表", "8.8 英寸 TFT，Rain / Street / Sport / Custom"]]
+        },
+        "zh-TW": {
+          "title": "KTM 990 RC R",
+          "kicker": "947 cc LC8c 雙缸 · 128 hp · 103 Nm",
+          "body": [
+            "990 RC R 是 KTM 目前的超級運動車，面向 2026 年式發表，在奧地利生產。引擎是 947 cc LC8c 平行雙缸，Euro 5+，具車型專用設定。KTM 列出 9,500 rpm 時 127.84 PS，通常寫作 128 hp，6,750 rpm 時 103 Nm。缸徑衝程 92.5 x 70.4 mm，壓縮比 13.5:1。國際規格列出不含燃油重量 184 kg，座高 845 mm，油箱約 15.7 公升。美國評測寫的建議售價是 13,949 美元，和看板價格一致。",
+            "底盤是鉻鉬鋼車架，引擎作為受力件，副車架為鋁合金。懸吊為 WP APEX：48 mm 開式阻尼前叉與連桿後避震，均可調節。前煞為雙 320 mm 碟與徑向 Brembo 卡鉗。儀表是 8.8 吋 TFT，模式包括 Rain、Street、Sport、Custom，另可選 Track。六速變速箱具滑動離合與快排。",
+            "看板起價 13,949 美元。打開六張照片前，可以先在這場發表會裡讀新款 KTM 超級運動車的馬力、扭力、懸吊與煞車。"
+          ],
+          "specs": [["引擎", "947 cc LC8c 平行雙缸，DOHC，Euro 5+，92.5 x 70.4 mm，13.5:1"], ["馬力", "9,500 rpm 時 128 hp / 127.84 PS"], ["扭力", "6,750 rpm 時 103 Nm"], ["重量", "不含燃油 184 kg"], ["座高 / 油箱", "845 mm / 約 15.7 公升"], ["懸吊", "WP APEX 48 mm 前叉與 WP APEX 連桿後避震"], ["煞車", "前雙 320 mm 碟，Brembo 徑向卡鉗"], ["儀表", "8.8 吋 TFT，Rain / Street / Sport / Custom"]]
+        }
+      }
+    }
+  ]
+}

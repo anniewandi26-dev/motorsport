@@ -86,6 +86,21 @@ a{color:inherit;text-decoration:none}
 .price{margin:0 0 8px;color:var(--steel);font-size:12px}
 .ghost{border:1px solid var(--line);background:transparent;color:var(--ice);border-radius:8px;padding:7px 9px;cursor:pointer;font-weight:650;font-size:12px}
 .ghost:hover{border-color:var(--race);color:#fff}
+.launch-list{display:grid;gap:10px;margin-top:12px}
+.launch-btn{display:grid;grid-template-columns:108px 1fr;gap:12px;align-items:center;width:100%;text-align:left;border:1px solid var(--line);background:var(--carbon);color:var(--ice);border-radius:14px;padding:8px;cursor:pointer}
+.launch-btn:hover{border-color:rgba(92,225,255,.55)}
+.launch-btn img{width:108px;height:72px;object-fit:contain;background:#0c0e12;border-radius:10px}
+.launch-btn strong{display:block;font-size:15px}
+.launch-btn em{display:block;margin-top:4px;color:var(--steel);font-style:normal;font-size:12px;line-height:1.4}
+.launch-article img.launch-hero{width:100%;max-height:280px;object-fit:contain;background:#0c0e12;border-radius:12px}
+.launch-article h3{margin:12px 0 4px;font-size:1.35rem}
+.launch-article .kicker{color:var(--race);font-size:12px;font-weight:800;letter-spacing:.04em}
+.launch-article p{color:var(--ice);line-height:1.65;font-size:15px;margin:10px 0}
+.launch-specs{width:100%;border-collapse:collapse;margin:12px 0}
+.launch-specs th,.launch-specs td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top;font-size:13px}
+.launch-specs th{width:34%;color:var(--race);font-weight:800}
+.launch-specs td{color:var(--ice)}
+.launch-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .panel{display:none;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:10px}
 .panel.show{display:block}
 .panel h2{margin:0 0 8px}
@@ -232,8 +247,8 @@ a{color:inherit;text-decoration:none}
 
     <section class="panel" id="view-launches">
       <h2 data-i18n="launches">Launches</h2>
-      <p data-i18n="launchHint">Launch board — featured superbikes from the full catalog.</p>
-      <div class="grid" id="launchGrid" style="margin-top:12px"></div>
+      <p data-i18n="launchHint">Fifteen superbike launches, each with a full introduction, horsepower, and configuration.</p>
+      <div id="launchGrid"></div>
     </section>
 
     <section class="panel" id="view-finance">
@@ -369,22 +384,23 @@ a{color:inherit;text-decoration:none}
 
 <script>
 (async function () {
-  const [LOCALES, UI_BASE, MARKETS, SAFARI_UI, BIKES_RAW] = await Promise.all([
+  const [LOCALES, UI_BASE, MARKETS, SAFARI_UI, BIKES_RAW, LAUNCHES] = await Promise.all([
     fetch("data/locales.json").then((r) => r.json()),
     fetch("data/ui.json").then((r) => r.json()),
     fetch("data/markets.json").then((r) => r.json()),
     fetch("data/safari_ui.json").then((r) => r.json()),
     fetch("data/bikes.json").then((r) => r.json()),
+    fetch("data/launches.json").then((r) => r.json()),
   ]);
 
   const FX = { USD:1, GBP:0.782334, EUR:0.934272, AUD:1.534458, CNY:6.6887, SGD:1.299118, THB:33.898845, IDR:18428.689482, MYR:4.158757 };
   const MOTOR = {
-    en: { heroSub:"Global superbike intelligence · USD pricing · dealer WhatsApp.", search:"Search brand or model…", browse:"Browse superbikes →", filterSuper:"Superbike", launchHint:"Launch board — featured superbikes from the full catalog.", entryNamePh:"e.g. Alex", entryTitle:"A few quick questions", entryHint:"Basic riding preferences so the board fits you." },
-    "zh-CN": { heroSub:"全球超级摩托情报 · 美金报价 · 经销商 WhatsApp。", search:"搜索品牌或车型…", browse:"进入摩托库 →", filterSuper:"超级摩托", launchHint:"发布看板 — 从完整车型库精选超级摩托。", entryNamePh:"例如：小明", entryTitle:"几个简单问题", entryHint:"先了解你的骑行习惯，方便筛选车型。" },
-    "zh-TW": { heroSub:"全球超級摩托情報 · 美金報價 · 經銷商 WhatsApp。", search:"搜尋品牌或車型…", browse:"進入摩托庫 →", filterSuper:"超級摩托", launchHint:"發表看板 — 從完整車型庫精選超級摩托。", entryNamePh:"例如：小明", entryTitle:"幾個簡單問題", entryHint:"先了解你的騎乘習慣，方便篩選車型。" },
-    ms: { heroSub:"Intel superbike global · harga USD · WhatsApp dealer.", search:"Cari jenama atau model…", browse:"Lihat superbike →", filterSuper:"Superbike", launchHint:"Papan pelancaran — superbike terpilih.", entryNamePh:"cth. Amir", entryTitle:"Beberapa soalan ringkas", entryHint:"Keutamaan menunggang supaya papan lebih sesuai." },
-    ja: { heroSub:"グローバル・スーパーバイク情報 · USD価格 · ディーラーWhatsApp。", search:"ブランドまたは車種を検索…", browse:"モデルを見る →", filterSuper:"スーパーバイク", launchHint:"発売ボード — 注目スーパーバイク。", entryNamePh:"例：たろう", entryTitle:"かんたんな質問", entryHint:"ライディングの好みを教えてください。" },
-    ko: { heroSub:"글로벌 슈퍼바이크 정보 · USD 가격 · 딜러 WhatsApp.", search:"브랜드 또는 모델 검색…", browse:"모델 보기 →", filterSuper:"슈퍼바이크", launchHint:"출시 보드 — 주요 슈퍼바이크.", entryNamePh:"예: 민수", entryTitle:"간단한 질문", entryHint:"라이딩 취향을 알려 주세요." }
+    en: { heroSub:"Global superbike intelligence · USD pricing · dealer WhatsApp.", search:"Search brand or model…", browse:"Browse superbikes →", filterSuper:"Superbike", launchHint:"Fifteen superbike launches, each with a full introduction, horsepower, and configuration.", entryNamePh:"e.g. Alex", entryTitle:"A few quick questions", entryHint:"Basic riding preferences so the board fits you." },
+    "zh-CN": { heroSub:"全球超级摩托情报 · 美金报价 · 经销商 WhatsApp。", search:"搜索品牌或车型…", browse:"进入摩托库 →", filterSuper:"超级摩托", launchHint:"十五场超级摩托发布会，每场都有完整介绍、马力和配置。", entryNamePh:"例如：小明", entryTitle:"几个简单问题", entryHint:"先了解你的骑行习惯，方便筛选车型。" },
+    "zh-TW": { heroSub:"全球超級摩托情報 · 美金報價 · 經銷商 WhatsApp。", search:"搜尋品牌或車型…", browse:"進入摩托庫 →", filterSuper:"超級摩托", launchHint:"十五場超級摩托發表會，每場都有完整介紹、馬力與配置。", entryNamePh:"例如：小明", entryTitle:"幾個簡單問題", entryHint:"先了解你的騎乘習慣，方便篩選車型。" },
+    ms: { heroSub:"Intel superbike global · harga USD · WhatsApp dealer.", search:"Cari jenama atau model…", browse:"Lihat superbike →", filterSuper:"Superbike", launchHint:"Lima belas pelancaran superbike, setiap satu dengan pengenalan penuh, kuasa kuda, dan konfigurasi.", entryNamePh:"cth. Amir", entryTitle:"Beberapa soalan ringkas", entryHint:"Keutamaan menunggang supaya papan lebih sesuai." },
+    ja: { heroSub:"グローバル・スーパーバイク情報 · USD価格 · ディーラーWhatsApp。", search:"ブランドまたは車種を検索…", browse:"モデルを見る →", filterSuper:"スーパーバイク", launchHint:"15のスーパーバイク発表。紹介、馬力、構成を掲載。", entryNamePh:"例：たろう", entryTitle:"かんたんな質問", entryHint:"ライディングの好みを教えてください。" },
+    ko: { heroSub:"글로벌 슈퍼바이크 정보 · USD 가격 · 딜러 WhatsApp.", search:"브랜드 또는 모델 검색…", browse:"모델 보기 →", filterSuper:"슈퍼바이크", launchHint:"슈퍼바이크 발표 15건. 소개, 마력, 구성을 담았습니다.", entryNamePh:"예: 민수", entryTitle:"간단한 질문", entryHint:"라이딩 취향을 알려 주세요." }
   };
 
   const UI = {};
@@ -736,9 +752,53 @@ a{color:inherit;text-decoration:none}
       '<article class="ad-side" data-open="' + b.id + '"><img src="' + b.img + '" alt="' + b.name + '" /><div class="ad-copy"><div class="kicker">Featured drop</div><h3>' + b.name + '</h3><p>' + priceOf(b) + "</p></div></article>";
   }
 
+  let openLaunch = "";
+  function launchUi() { return (LAUNCHES.ui && (LAUNCHES.ui[locale] || LAUNCHES.ui.en)) || {}; }
+  function launchCopy(item) { return (item.copy && (item.copy[locale] || item.copy.en)) || {}; }
   function renderLaunches() {
-    const launches = BIKES.filter((c) => c.tier === "superbike").slice(0, 4).concat(BIKES.filter((c) => c.tier !== "superbike").slice(0, 4));
-    document.getElementById("launchGrid").innerHTML = launches.map(cardHtml).join("");
+    const root = document.getElementById("launchGrid");
+    if (!root || !LAUNCHES || !Array.isArray(LAUNCHES.items)) return;
+    const labels = launchUi();
+    if (openLaunch) {
+      const item = LAUNCHES.items.find((entry) => entry.id === openLaunch);
+      const bike = item && BIKES.find((entry) => entry.id === item.bikeId);
+      const copy = item ? launchCopy(item) : {};
+      if (!item || !bike) {
+        openLaunch = "";
+      } else {
+        const specs = (copy.specs || []).map((row) => "<tr><th>" + row[0] + "</th><td>" + row[1] + "</td></tr>").join("");
+        const paragraphs = (copy.body || []).map((text) => "<p>" + text + "</p>").join("");
+        root.innerHTML =
+          '<article class="launch-article">' +
+          '<button type="button" class="ghost" id="launchBack">' + (labels.back || "All launches") + "</button>" +
+          '<img class="launch-hero" src="' + bike.img + '" alt="' + bike.name + '" />' +
+          "<h3>" + copy.title + "</h3>" +
+          '<p class="kicker">' + copy.kicker + "</p>" +
+          paragraphs +
+          "<h3>" + (labels.specs || "Configuration") + "</h3>" +
+          '<table class="launch-specs">' + specs + "</table>" +
+          '<p class="price">' + (labels.price || "Board price") + " · " + priceOf(bike) + "</p>" +
+          '<div class="launch-actions"><button type="button" class="btn-main" id="launchPhotos">' + (labels.photos || "View photos") + "</button></div>" +
+          "</article>";
+        document.getElementById("launchBack").onclick = () => { openLaunch = ""; renderLaunches(); };
+        document.getElementById("launchPhotos").onclick = () => openDetail(bike.id);
+        return;
+      }
+    }
+    root.innerHTML = '<div class="launch-list">' + LAUNCHES.items.map((item) => {
+      const bike = BIKES.find((entry) => entry.id === item.bikeId);
+      const copy = launchCopy(item);
+      return '<button type="button" class="launch-btn" data-launch="' + item.id + '">' +
+        '<img src="' + (bike ? bike.img : "") + '" alt="" />' +
+        "<span><strong>" + copy.title + "</strong><em>" + copy.kicker + "</em></span></button>";
+    }).join("") + "</div>";
+    root.querySelectorAll("[data-launch]").forEach((btn) => {
+      btn.onclick = () => {
+        openLaunch = btn.getAttribute("data-launch");
+        renderLaunches();
+        root.scrollIntoView({ behavior: "smooth", block: "start" });
+      };
+    });
   }
 
   function filteredCars() {
@@ -891,7 +951,13 @@ a{color:inherit;text-decoration:none}
   }
 
   document.querySelectorAll("[data-view]").forEach((btn) => {
-    btn.addEventListener("click", () => showView(btn.getAttribute("data-view")));
+    btn.addEventListener("click", () => {
+      if (btn.getAttribute("data-view") === "launches") {
+        openLaunch = "";
+        renderLaunches();
+      }
+      showView(btn.getAttribute("data-view"));
+    });
   });
   const bootView = params.get("view");
   if (bootView) showView(bootView);
