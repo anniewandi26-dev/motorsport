@@ -42,7 +42,7 @@ body.ad-open .lang-corner{display:none}
 body.ad-open > :not(#adGate):not(script){visibility:hidden}
 body.safari-hold{overflow:hidden}
 body.safari-hold #adGate{display:none!important}
-body.safari-hold #safariGate{display:flex}
+body.safari-hold #safariGate{display:flex;visibility:visible!important}
 .lang-btn{
   display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid rgba(92,225,255,.35);
   background:rgba(8,14,20,.86);color:var(--ice);padding:6px 10px;border-radius:999px;cursor:pointer;font-size:12px;font-weight:750;
@@ -754,6 +754,7 @@ body.safari-hold #safariGate{display:flex}
       document.documentElement.style.overflow = "";
       return false;
     }
+    document.body.classList.remove("ad-open");
     document.body.classList.add("safari-hold");
     showSafariGate();
     if (/iPhone|iPad|iPod/i.test(navigator.userAgent || "")) {
