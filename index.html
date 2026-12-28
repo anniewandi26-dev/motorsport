@@ -396,7 +396,7 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     <div class="hero-copy">
       <div class="brand-sub">MOTORSPORT · 71 HEAVY MOTORCYCLES</div>
       <h1>Motor<span style="color:#fff">sport</span></h1>
-      <p data-i18n="heroSub">Global superbike intelligence · USD pricing · dealer WhatsApp.</p>
+      <p data-i18n="heroSub">Global superbike intelligence · USD pricing · email enquiries.</p>
       <div class="search">
         <input id="q" data-i18n-ph="search" placeholder="Search brand or model…" />
         <button type="button" id="browseBtn" data-i18n="browse">Browse models →</button>
@@ -441,21 +441,22 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     <section class="panel" id="view-dealers">
       <div id="dealerAd"></div>
       <h2 data-i18n="askTitle">Ask about a motorcycle</h2>
-      <p id="dealerHint" data-i18n="askHint">Send your question on WhatsApp. We reply within 1–8 hours.</p>
+      <p id="dealerHint" data-i18n="askHint">Leave your email and question. We reply by email within 1–8 hours.</p>
       <div id="dealerForm">
         <div class="field"><label for="dName" data-i18n="fName">Name</label><input id="dName" autocomplete="name" data-i18n-ph="entryNamePh" placeholder="e.g. Alex" /></div>
-        <div class="field"><label for="dPhone">WhatsApp</label><input id="dPhone" type="tel" autocomplete="tel" placeholder="+1…" /></div>
+        <div class="field"><label for="dEmail" data-i18n="fEmail">Email</label><input id="dEmail" type="email" autocomplete="email" inputmode="email" autocapitalize="off" placeholder="name@example.com" /></div>
         <div class="field"><label for="dQ" data-i18n="fQuestion">Question</label><textarea id="dQ" rows="3" data-i18n-ph="fQuestionPh" placeholder="Which motorcycle, and what would you like to know?"></textarea></div>
-        <button class="btn-main" type="button" id="dSend" data-i18n="fSend">Send on WhatsApp</button>
+        <button class="btn-main" type="button" id="dSend" data-i18n="fSend">Send</button>
+        <input id="dHoney" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none" />
       </div>
     </section>
 
     <section class="panel" id="view-subscribe">
       <h2 data-i18n="subscribe">Subscribe updates</h2>
-      <p id="subHint" data-i18n="subHint">Get new models and launches on WhatsApp.</p>
+      <p id="subHint" data-i18n="subHint">Get new models and launches by email.</p>
       <div id="subForm">
         <div class="field"><label for="subEmail">Email</label><input id="subEmail" type="email" autocomplete="email" placeholder="name@company.com" /></div>
-        <button class="btn-main" type="button" id="subBtn" data-i18n="fSend">Send on WhatsApp</button>
+        <button class="btn-main" type="button" id="subBtn" data-i18n="fSend">Send</button>
       </div>
     </section>
   </div>
@@ -574,23 +575,23 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
   ]);
 
   const MOTOR = {
-    en: { heroSub:"Global superbike intelligence · USD pricing · dealer WhatsApp.", search:"Search brand or model…", browse:"Browse superbikes →", filterSuper:"Superbike", launchHint:"Fifteen superbike launches, each with a full introduction, horsepower, and configuration.", entryNamePh:"e.g. Alex", entryTitle:"A few quick questions", entryHint:"Basic riding preferences so the board fits you.", entryName:"Name (optional)", entryExp:"Experience", entryExpPh:"How long have you been riding?", entryExpNew:"New rider", entryExpMid:"1–3 years", entryExpPlus:"More than 3 years", entryExpTrack:"Track experience", entryUse:"Main use", entryUsePh:"What will you mainly use it for?", entryUseCity:"City commuting", entryUseWeekend:"Weekend rides", entryUseTour:"Touring", entryUseTrack:"Track days", entryStyle:"Style", entryStylePh:"Which style do you prefer?", entryStyleSuper:"Supersport", entryStyleNaked:"Naked / streetfighter", entryStyleAdv:"Adventure", entryStyleAny:"Open to all", entryFocus:"Priority", entryFocusPh:"What matters most?", entryFocusPower:"Performance", entryFocusComfort:"Comfort", entryFocusPrice:"Value", entryFocusLooks:"Design", entryClose:"Close", entryNeed:"Choose the remaining answers, then continue.", entryOnce:"Required once — then you can keep using the site." },
-    "zh-CN": { heroSub:"全球超级摩托情报 · 美金报价 · 经销商 WhatsApp。", search:"搜索品牌或车型…", browse:"进入摩托库 →", filterSuper:"超级摩托", launchHint:"十五场超级摩托发布会，每场都有完整介绍、马力和配置。", entryNamePh:"例如：小明", entryTitle:"几个简单问题", entryHint:"先了解你的骑行习惯，方便筛选车型。", entryName:"称呼（可选）", entryExp:"骑行经验", entryExpPh:"你骑了多久？", entryExpNew:"新手", entryExpMid:"1–3 年", entryExpPlus:"3 年以上", entryExpTrack:"有赛道经验", entryUse:"主要用途", entryUsePh:"你主要用来做什么？", entryUseCity:"城市通勤", entryUseWeekend:"周末骑行", entryUseTour:"长途旅行", entryUseTrack:"赛道日", entryStyle:"偏好风格", entryStylePh:"你更喜欢哪种风格？", entryStyleSuper:"仿赛", entryStyleNaked:"街车", entryStyleAdv:"探险", entryStyleAny:"都可以", entryFocus:"最看重", entryFocusPh:"你最在意什么？", entryFocusPower:"性能", entryFocusComfort:"舒适", entryFocusPrice:"性价比", entryFocusLooks:"外观", ask:"咨询经销商", entryClose:"关闭", entryNeed:"请先选完剩下的问题，再继续。", entryOnce:"只需填写一次，之后可继续浏览。", save:"保存并继续 →" },
-    "zh-TW": { heroSub:"全球超級摩托情報 · 美金報價 · 經銷商 WhatsApp。", search:"搜尋品牌或車型…", browse:"進入摩托庫 →", filterSuper:"超級摩托", launchHint:"十五場超級摩托發表會，每場都有完整介紹、馬力與配置。", entryNamePh:"例如：小明", entryTitle:"幾個簡單問題", entryHint:"先了解你的騎乘習慣，方便篩選車型。", entryName:"稱呼（可選）", entryExp:"騎乘經驗", entryExpPh:"你騎了多久？", entryExpNew:"新手", entryExpMid:"1–3 年", entryExpPlus:"3 年以上", entryExpTrack:"有賽道經驗", entryUse:"主要用途", entryUsePh:"你主要用來做什麼？", entryUseCity:"城市通勤", entryUseWeekend:"週末騎乘", entryUseTour:"長途旅行", entryUseTrack:"賽道日", entryStyle:"偏好風格", entryStylePh:"你更喜歡哪種風格？", entryStyleSuper:"仿賽", entryStyleNaked:"街車", entryStyleAdv:"探險", entryStyleAny:"都可以", entryFocus:"最看重", entryFocusPh:"你最在意什麼？", entryFocusPower:"性能", entryFocusComfort:"舒適", entryFocusPrice:"性價比", entryFocusLooks:"外觀", ask:"諮詢經銷商", entryClose:"關閉", entryNeed:"請先選完剩下的問題，再繼續。", entryOnce:"只需填寫一次，之後可繼續瀏覽。", save:"儲存並繼續 →" },
-    ms: { heroSub:"Intel superbike global · harga USD · WhatsApp dealer.", search:"Cari jenama atau model…", browse:"Lihat superbike →", filterSuper:"Superbike", launchHint:"Lima belas pelancaran superbike, setiap satu dengan pengenalan penuh, kuasa kuda, dan konfigurasi.", entryNamePh:"cth. Amir", entryTitle:"Beberapa soalan ringkas", entryHint:"Keutamaan menunggang supaya papan lebih sesuai.", entryName:"Nama (pilihan)", entryExp:"Pengalaman", entryExpPh:"Sudah berapa lama anda menunggang?", entryExpNew:"Penunggang baharu", entryExpMid:"1–3 tahun", entryExpPlus:"Lebih 3 tahun", entryExpTrack:"Pengalaman litar", entryUse:"Kegunaan utama", entryUsePh:"Untuk apa anda guna terutamanya?", entryUseCity:"Ulang-alik bandar", entryUseWeekend:"Tunggangan hujung minggu", entryUseTour:"Jelajah", entryUseTrack:"Hari litar", entryStyle:"Gaya", entryStylePh:"Gaya mana yang anda suka?", entryStyleSuper:"Supersport", entryStyleNaked:"Naked / streetfighter", entryStyleAdv:"Adventure", entryStyleAny:"Terbuka kepada semua", entryFocus:"Keutamaan", entryFocusPh:"Apa yang paling penting?", entryFocusPower:"Prestasi", entryFocusComfort:"Keselesaan", entryFocusPrice:"Nilai", entryFocusLooks:"Reka bentuk", ask:"Tanya pengedar", entryClose:"Tutup", entryNeed:"Pilih jawapan yang tinggal, kemudian teruskan.", entryOnce:"Isi sekali sahaja.", save:"Simpan & teruskan →" },
-    ja: { heroSub:"グローバル・スーパーバイク情報 · USD価格 · ディーラーWhatsApp。", search:"ブランドまたは車種を検索…", browse:"モデルを見る →", filterSuper:"スーパーバイク", launchHint:"15のスーパーバイク発表。紹介、馬力、構成を掲載。", entryNamePh:"例：たろう", entryTitle:"かんたんな質問", entryHint:"ライディングの好みを教えてください。", entryName:"名前（任意）", entryExp:"経験", entryExpPh:"どのくらい乗っていますか？", entryExpNew:"初心者", entryExpMid:"1〜3年", entryExpPlus:"3年以上", entryExpTrack:"サーキット経験", entryUse:"主な用途", entryUsePh:"主に何に使いますか？", entryUseCity:"街乗り", entryUseWeekend:"週末のライド", entryUseTour:"ツーリング", entryUseTrack:"サーキット", entryStyle:"スタイル", entryStylePh:"どのスタイルが好みですか？", entryStyleSuper:"スーパースポーツ", entryStyleNaked:"ネイキッド", entryStyleAdv:"アドベンチャー", entryStyleAny:"どれでも", entryFocus:"重視する点", entryFocusPh:"いちばん大事なことは？", entryFocusPower:"性能", entryFocusComfort:"快適さ", entryFocusPrice:"価格", entryFocusLooks:"デザイン", ask:"販売店に問い合わせ", entryClose:"閉じる", entryNeed:"残りの質問を選んでから続けてください。", entryOnce:"一度だけで、その後はそのまま使えます。", save:"保存して続ける →" },
-    ko: { heroSub:"글로벌 슈퍼바이크 정보 · USD 가격 · 딜러 WhatsApp.", search:"브랜드 또는 모델 검색…", browse:"모델 보기 →", filterSuper:"슈퍼바이크", launchHint:"슈퍼바이크 발표 15건. 소개, 마력, 구성을 담았습니다.", entryNamePh:"예: 민수", entryTitle:"간단한 질문", entryHint:"라이딩 취향을 알려 주세요.", entryName:"이름 (선택)", entryExp:"경험", entryExpPh:"얼마나 오래 타셨나요?", entryExpNew:"초보", entryExpMid:"1–3년", entryExpPlus:"3년 이상", entryExpTrack:"트랙 경험", entryUse:"주요 용도", entryUsePh:"주로 어디에 쓰나요?", entryUseCity:"도심 출퇴근", entryUseWeekend:"주말 라이딩", entryUseTour:"투어링", entryUseTrack:"트랙 데이", entryStyle:"스타일", entryStylePh:"어떤 스타일을 선호하나요?", entryStyleSuper:"슈퍼스포츠", entryStyleNaked:"네이키드", entryStyleAdv:"어드벤처", entryStyleAny:"모두 괜찮음", entryFocus:"우선순위", entryFocusPh:"무엇이 가장 중요한가요?", entryFocusPower:"성능", entryFocusComfort:"편안함", entryFocusPrice:"가격", entryFocusLooks:"디자인", ask:"딜러에게 문의", entryClose:"닫기", entryNeed:"남은 항목을 고른 뒤 계속하세요.", entryOnce:"한 번만 입력하면 이후에는 바로 이용할 수 있습니다.", save:"저장하고 계속 →" }
+    en: { heroSub:"Global superbike intelligence · USD pricing · email enquiries.", search:"Search brand or model…", browse:"Browse superbikes →", filterSuper:"Superbike", launchHint:"Fifteen superbike launches, each with a full introduction, horsepower, and configuration.", entryNamePh:"e.g. Alex", entryTitle:"A few quick questions", entryHint:"Basic riding preferences so the board fits you.", entryName:"Name (optional)", entryExp:"Experience", entryExpPh:"How long have you been riding?", entryExpNew:"New rider", entryExpMid:"1–3 years", entryExpPlus:"More than 3 years", entryExpTrack:"Track experience", entryUse:"Main use", entryUsePh:"What will you mainly use it for?", entryUseCity:"City commuting", entryUseWeekend:"Weekend rides", entryUseTour:"Touring", entryUseTrack:"Track days", entryStyle:"Style", entryStylePh:"Which style do you prefer?", entryStyleSuper:"Supersport", entryStyleNaked:"Naked / streetfighter", entryStyleAdv:"Adventure", entryStyleAny:"Open to all", entryFocus:"Priority", entryFocusPh:"What matters most?", entryFocusPower:"Performance", entryFocusComfort:"Comfort", entryFocusPrice:"Value", entryFocusLooks:"Design", entryClose:"Close", entryNeed:"Choose the remaining answers, then continue.", entryOnce:"Required once — then you can keep using the site." },
+    "zh-CN": { heroSub:"全球超级摩托情报 · 美金报价 · 电邮询问。", search:"搜索品牌或车型…", browse:"进入摩托库 →", filterSuper:"超级摩托", launchHint:"十五场超级摩托发布会，每场都有完整介绍、马力和配置。", entryNamePh:"例如：小明", entryTitle:"几个简单问题", entryHint:"先了解你的骑行习惯，方便筛选车型。", entryName:"称呼（可选）", entryExp:"骑行经验", entryExpPh:"你骑了多久？", entryExpNew:"新手", entryExpMid:"1–3 年", entryExpPlus:"3 年以上", entryExpTrack:"有赛道经验", entryUse:"主要用途", entryUsePh:"你主要用来做什么？", entryUseCity:"城市通勤", entryUseWeekend:"周末骑行", entryUseTour:"长途旅行", entryUseTrack:"赛道日", entryStyle:"偏好风格", entryStylePh:"你更喜欢哪种风格？", entryStyleSuper:"仿赛", entryStyleNaked:"街车", entryStyleAdv:"探险", entryStyleAny:"都可以", entryFocus:"最看重", entryFocusPh:"你最在意什么？", entryFocusPower:"性能", entryFocusComfort:"舒适", entryFocusPrice:"性价比", entryFocusLooks:"外观", ask:"咨询经销商", entryClose:"关闭", entryNeed:"请先选完剩下的问题，再继续。", entryOnce:"只需填写一次，之后可继续浏览。", save:"保存并继续 →" },
+    "zh-TW": { heroSub:"全球超級摩托情報 · 美金報價 · 電郵詢問。", search:"搜尋品牌或車型…", browse:"進入摩托庫 →", filterSuper:"超級摩托", launchHint:"十五場超級摩托發表會，每場都有完整介紹、馬力與配置。", entryNamePh:"例如：小明", entryTitle:"幾個簡單問題", entryHint:"先了解你的騎乘習慣，方便篩選車型。", entryName:"稱呼（可選）", entryExp:"騎乘經驗", entryExpPh:"你騎了多久？", entryExpNew:"新手", entryExpMid:"1–3 年", entryExpPlus:"3 年以上", entryExpTrack:"有賽道經驗", entryUse:"主要用途", entryUsePh:"你主要用來做什麼？", entryUseCity:"城市通勤", entryUseWeekend:"週末騎乘", entryUseTour:"長途旅行", entryUseTrack:"賽道日", entryStyle:"偏好風格", entryStylePh:"你更喜歡哪種風格？", entryStyleSuper:"仿賽", entryStyleNaked:"街車", entryStyleAdv:"探險", entryStyleAny:"都可以", entryFocus:"最看重", entryFocusPh:"你最在意什麼？", entryFocusPower:"性能", entryFocusComfort:"舒適", entryFocusPrice:"性價比", entryFocusLooks:"外觀", ask:"諮詢經銷商", entryClose:"關閉", entryNeed:"請先選完剩下的問題，再繼續。", entryOnce:"只需填寫一次，之後可繼續瀏覽。", save:"儲存並繼續 →" },
+    ms: { heroSub:"Intel superbike global · harga USD · pertanyaan melalui e-mel.", search:"Cari jenama atau model…", browse:"Lihat superbike →", filterSuper:"Superbike", launchHint:"Lima belas pelancaran superbike, setiap satu dengan pengenalan penuh, kuasa kuda, dan konfigurasi.", entryNamePh:"cth. Amir", entryTitle:"Beberapa soalan ringkas", entryHint:"Keutamaan menunggang supaya papan lebih sesuai.", entryName:"Nama (pilihan)", entryExp:"Pengalaman", entryExpPh:"Sudah berapa lama anda menunggang?", entryExpNew:"Penunggang baharu", entryExpMid:"1–3 tahun", entryExpPlus:"Lebih 3 tahun", entryExpTrack:"Pengalaman litar", entryUse:"Kegunaan utama", entryUsePh:"Untuk apa anda guna terutamanya?", entryUseCity:"Ulang-alik bandar", entryUseWeekend:"Tunggangan hujung minggu", entryUseTour:"Jelajah", entryUseTrack:"Hari litar", entryStyle:"Gaya", entryStylePh:"Gaya mana yang anda suka?", entryStyleSuper:"Supersport", entryStyleNaked:"Naked / streetfighter", entryStyleAdv:"Adventure", entryStyleAny:"Terbuka kepada semua", entryFocus:"Keutamaan", entryFocusPh:"Apa yang paling penting?", entryFocusPower:"Prestasi", entryFocusComfort:"Keselesaan", entryFocusPrice:"Nilai", entryFocusLooks:"Reka bentuk", ask:"Tanya pengedar", entryClose:"Tutup", entryNeed:"Pilih jawapan yang tinggal, kemudian teruskan.", entryOnce:"Isi sekali sahaja.", save:"Simpan & teruskan →" },
+    ja: { heroSub:"グローバル・スーパーバイク情報 · USD価格 · メールでお問い合わせ。", search:"ブランドまたは車種を検索…", browse:"モデルを見る →", filterSuper:"スーパーバイク", launchHint:"15のスーパーバイク発表。紹介、馬力、構成を掲載。", entryNamePh:"例：たろう", entryTitle:"かんたんな質問", entryHint:"ライディングの好みを教えてください。", entryName:"名前（任意）", entryExp:"経験", entryExpPh:"どのくらい乗っていますか？", entryExpNew:"初心者", entryExpMid:"1〜3年", entryExpPlus:"3年以上", entryExpTrack:"サーキット経験", entryUse:"主な用途", entryUsePh:"主に何に使いますか？", entryUseCity:"街乗り", entryUseWeekend:"週末のライド", entryUseTour:"ツーリング", entryUseTrack:"サーキット", entryStyle:"スタイル", entryStylePh:"どのスタイルが好みですか？", entryStyleSuper:"スーパースポーツ", entryStyleNaked:"ネイキッド", entryStyleAdv:"アドベンチャー", entryStyleAny:"どれでも", entryFocus:"重視する点", entryFocusPh:"いちばん大事なことは？", entryFocusPower:"性能", entryFocusComfort:"快適さ", entryFocusPrice:"価格", entryFocusLooks:"デザイン", ask:"販売店に問い合わせ", entryClose:"閉じる", entryNeed:"残りの質問を選んでから続けてください。", entryOnce:"一度だけで、その後はそのまま使えます。", save:"保存して続ける →" },
+    ko: { heroSub:"글로벌 슈퍼바이크 정보 · USD 가격 · 이메일 문의.", search:"브랜드 또는 모델 검색…", browse:"모델 보기 →", filterSuper:"슈퍼바이크", launchHint:"슈퍼바이크 발표 15건. 소개, 마력, 구성을 담았습니다.", entryNamePh:"예: 민수", entryTitle:"간단한 질문", entryHint:"라이딩 취향을 알려 주세요.", entryName:"이름 (선택)", entryExp:"경험", entryExpPh:"얼마나 오래 타셨나요?", entryExpNew:"초보", entryExpMid:"1–3년", entryExpPlus:"3년 이상", entryExpTrack:"트랙 경험", entryUse:"주요 용도", entryUsePh:"주로 어디에 쓰나요?", entryUseCity:"도심 출퇴근", entryUseWeekend:"주말 라이딩", entryUseTour:"투어링", entryUseTrack:"트랙 데이", entryStyle:"스타일", entryStylePh:"어떤 스타일을 선호하나요?", entryStyleSuper:"슈퍼스포츠", entryStyleNaked:"네이키드", entryStyleAdv:"어드벤처", entryStyleAny:"모두 괜찮음", entryFocus:"우선순위", entryFocusPh:"무엇이 가장 중요한가요?", entryFocusPower:"성능", entryFocusComfort:"편안함", entryFocusPrice:"가격", entryFocusLooks:"디자인", ask:"딜러에게 문의", entryClose:"닫기", entryNeed:"남은 항목을 고른 뒤 계속하세요.", entryOnce:"한 번만 입력하면 이후에는 바로 이용할 수 있습니다.", save:"저장하고 계속 →" }
   };
 
-  // Enquiries open in WhatsApp to this number: digits only, with country code. Empty = form hidden.
-  const WHATSAPP = "";
+  // FormSubmit alias (or email) that receives enquiries. Empty = forms hidden.
+  const ENQUIRY_TO = "";
   const ENQUIRY = {
-    en: { worldKicker:"Motorsport worldwide", worldTitle:"Superbikes for riders everywhere", worldText:"71 models from 5 brands, in 36 languages, all priced in USD.", worldOpen:"Enquiries welcome from every country.", worldAsk:"Ask now", worldBrowse:"Browse superbikes", askTitle:"Ask about a motorcycle", askHint:"Send your question on WhatsApp. We reply within 1–8 hours.", askSoon:"Enquiries open soon.", subHint:"Get new models and launches on WhatsApp.", fName:"Name", fQuestion:"Question", fQuestionPh:"Which motorcycle, and what would you like to know?", fSend:"Send on WhatsApp", fNeed:"Please fill in this field", fInterested:"Interested in", finHint:"Estimated monthly payment, before interest and fees.", finBike:"Motorcycle", finDown:"Down payment %", finTerm:"Term (months)", finCalc:"Estimate" },
-    "zh-CN": { worldKicker:"Motorsport 全球", worldTitle:"面向全球车友的超级摩托", worldText:"5 大品牌、71 款车型、36 种语言，全部以美金标价。", worldOpen:"欢迎各国车友询问。", worldAsk:"立即询问", worldBrowse:"浏览超级摩托", askTitle:"咨询车款", askHint:"通过 WhatsApp 发送你的问题，我们会在 1–8 小时内回复。", askSoon:"询问即将开放。", subHint:"通过 WhatsApp 接收新车和发布会消息。", fName:"姓名", fQuestion:"问题", fQuestionPh:"想了解哪款车？想问什么？", fSend:"用 WhatsApp 发送", fNeed:"请填写这一栏", fInterested:"我想了解", finHint:"预计每月供款，未计利息和费用。", finBike:"车款", finDown:"首付 %", finTerm:"期数（月）", finCalc:"计算" },
-    "zh-TW": { worldKicker:"Motorsport 全球", worldTitle:"面向全球車友的超級摩托", worldText:"5 大品牌、71 款車型、36 種語言，全部以美金標價。", worldOpen:"歡迎各國車友詢問。", worldAsk:"立即詢問", worldBrowse:"瀏覽超級摩托", askTitle:"諮詢車款", askHint:"透過 WhatsApp 傳送你的問題，我們會在 1–8 小時內回覆。", askSoon:"詢問即將開放。", subHint:"透過 WhatsApp 接收新車與發表會消息。", fName:"姓名", fQuestion:"問題", fQuestionPh:"想了解哪款車？想問什麼？", fSend:"用 WhatsApp 傳送", fNeed:"請填寫這一欄", fInterested:"我想了解", finHint:"預計每月付款，未計利息與費用。", finBike:"車款", finDown:"頭期款 %", finTerm:"期數（月）", finCalc:"計算" },
-    ms: { worldKicker:"Motorsport seluruh dunia", worldTitle:"Superbike untuk penunggang di seluruh dunia", worldText:"71 model daripada 5 jenama, dalam 36 bahasa, semua harga dalam USD.", worldOpen:"Pertanyaan dari semua negara dialu-alukan.", worldAsk:"Tanya sekarang", worldBrowse:"Lihat superbike", askTitle:"Tanya tentang motosikal", askHint:"Hantar soalan anda di WhatsApp. Kami akan balas dalam masa 1–8 jam.", askSoon:"Pertanyaan akan dibuka tidak lama lagi.", subHint:"Terima berita model baharu dan pelancaran di WhatsApp.", fName:"Nama", fQuestion:"Soalan", fQuestionPh:"Motosikal mana, dan apa yang anda ingin tahu?", fSend:"Hantar di WhatsApp", fNeed:"Sila isi ruangan ini", fInterested:"Saya berminat dengan", finHint:"Anggaran bayaran bulanan, sebelum faedah dan caj.", finBike:"Motosikal", finDown:"Bayaran pendahuluan %", finTerm:"Tempoh (bulan)", finCalc:"Kira" },
-    ja: { worldKicker:"Motorsport ワールドワイド", worldTitle:"世界中のライダーにスーパーバイクを", worldText:"5ブランド71車種、36言語対応、価格はすべて米ドル表示。", worldOpen:"どの国からのお問い合わせも歓迎します。", worldAsk:"問い合わせる", worldBrowse:"スーパーバイクを見る", askTitle:"車種について問い合わせる", askHint:"WhatsAppでご質問をお送りください。1～8時間以内に返信します。", askSoon:"お問い合わせは近日受付開始です。", subHint:"新型車と発表のお知らせをWhatsAppで受け取れます。", fName:"お名前", fQuestion:"ご質問", fQuestionPh:"どの車種について、何を知りたいですか？", fSend:"WhatsAppで送信", fNeed:"この項目を入力してください", fInterested:"興味のある車種：", finHint:"毎月のお支払い目安（利息・手数料を除く）。", finBike:"車種", finDown:"頭金 %", finTerm:"期間（月）", finCalc:"計算する" },
-    ko: { worldKicker:"Motorsport 월드와이드", worldTitle:"전 세계 라이더를 위한 슈퍼바이크", worldText:"5개 브랜드 71개 모델, 36개 언어, 모든 가격은 USD로 표시됩니다.", worldOpen:"모든 국가의 문의를 환영합니다.", worldAsk:"지금 문의", worldBrowse:"슈퍼바이크 보기", askTitle:"모델 문의", askHint:"WhatsApp으로 질문을 보내 주세요. 1~8시간 이내에 답변드립니다.", askSoon:"문의 접수가 곧 시작됩니다.", subHint:"신모델과 발표 소식을 WhatsApp으로 받아 보세요.", fName:"이름", fQuestion:"질문", fQuestionPh:"어떤 모델이 궁금하신가요?", fSend:"WhatsApp으로 보내기", fNeed:"이 항목을 입력해 주세요", fInterested:"관심 모델:", finHint:"예상 월 납입금(이자 및 수수료 제외).", finBike:"모델", finDown:"선수금 %", finTerm:"기간(개월)", finCalc:"계산" }
+    en: { worldKicker:"Motorsport worldwide", worldTitle:"Superbikes for riders everywhere", worldText:"71 models from 5 brands, in 36 languages, all priced in USD.", worldOpen:"Enquiries welcome from every country.", worldAsk:"Ask now", worldBrowse:"Browse superbikes", askTitle:"Ask about a motorcycle", fEmail:"Email", fEmailBad:"Please enter a valid email", fSending:"Sending…", fFail:"Not sent. Please try again.", askDone:"Sent. We will reply to your email within 1–8 hours.", subDone:"You are subscribed.", askHint:"Leave your email and question. We reply by email within 1–8 hours.", askSoon:"Enquiries open soon.", subHint:"Get new models and launches by email.", fName:"Name", fQuestion:"Question", fQuestionPh:"Which motorcycle, and what would you like to know?", fSend:"Send", fNeed:"Please fill in this field", fInterested:"Interested in", finHint:"Estimated monthly payment, before interest and fees.", finBike:"Motorcycle", finDown:"Down payment %", finTerm:"Term (months)", finCalc:"Estimate" },
+    "zh-CN": { worldKicker:"Motorsport 全球", worldTitle:"面向全球车友的超级摩托", worldText:"5 大品牌、71 款车型、36 种语言，全部以美金标价。", worldOpen:"欢迎各国车友询问。", worldAsk:"立即询问", worldBrowse:"浏览超级摩托", askTitle:"咨询车款", fEmail:"邮箱", fEmailBad:"请填写正确的邮箱", fSending:"发送中…", fFail:"发送失败，请再试一次。", askDone:"已发送。我们会在 1–8 小时内用电邮回复你。", subDone:"订阅成功。", askHint:"留下你的邮箱和问题，我们会在 1–8 小时内用电邮回复。", askSoon:"询问即将开放。", subHint:"通过电邮接收新车和发布会消息。", fName:"姓名", fQuestion:"问题", fQuestionPh:"想了解哪款车？想问什么？", fSend:"发送", fNeed:"请填写这一栏", fInterested:"我想了解", finHint:"预计每月供款，未计利息和费用。", finBike:"车款", finDown:"首付 %", finTerm:"期数（月）", finCalc:"计算" },
+    "zh-TW": { worldKicker:"Motorsport 全球", worldTitle:"面向全球車友的超級摩托", worldText:"5 大品牌、71 款車型、36 種語言，全部以美金標價。", worldOpen:"歡迎各國車友詢問。", worldAsk:"立即詢問", worldBrowse:"瀏覽超級摩托", askTitle:"諮詢車款", fEmail:"電子郵件", fEmailBad:"請填寫正確的電子郵件", fSending:"傳送中…", fFail:"傳送失敗，請再試一次。", askDone:"已傳送。我們會在 1–8 小時內以電郵回覆你。", subDone:"訂閱成功。", askHint:"留下你的電子郵件和問題，我們會在 1–8 小時內以電郵回覆。", askSoon:"詢問即將開放。", subHint:"透過電郵接收新車與發表會消息。", fName:"姓名", fQuestion:"問題", fQuestionPh:"想了解哪款車？想問什麼？", fSend:"傳送", fNeed:"請填寫這一欄", fInterested:"我想了解", finHint:"預計每月付款，未計利息與費用。", finBike:"車款", finDown:"頭期款 %", finTerm:"期數（月）", finCalc:"計算" },
+    ms: { worldKicker:"Motorsport seluruh dunia", worldTitle:"Superbike untuk penunggang di seluruh dunia", worldText:"71 model daripada 5 jenama, dalam 36 bahasa, semua harga dalam USD.", worldOpen:"Pertanyaan dari semua negara dialu-alukan.", worldAsk:"Tanya sekarang", worldBrowse:"Lihat superbike", askTitle:"Tanya tentang motosikal", fEmail:"E-mel", fEmailBad:"Sila isi e-mel yang betul", fSending:"Menghantar…", fFail:"Gagal dihantar. Sila cuba lagi.", askDone:"Sudah dihantar. Kami akan balas melalui e-mel dalam masa 1–8 jam.", subDone:"Langganan berjaya.", askHint:"Tinggalkan e-mel dan soalan anda. Kami akan balas melalui e-mel dalam masa 1–8 jam.", askSoon:"Pertanyaan akan dibuka tidak lama lagi.", subHint:"Terima berita model baharu dan pelancaran melalui e-mel.", fName:"Nama", fQuestion:"Soalan", fQuestionPh:"Motosikal mana, dan apa yang anda ingin tahu?", fSend:"Hantar", fNeed:"Sila isi ruangan ini", fInterested:"Saya berminat dengan", finHint:"Anggaran bayaran bulanan, sebelum faedah dan caj.", finBike:"Motosikal", finDown:"Bayaran pendahuluan %", finTerm:"Tempoh (bulan)", finCalc:"Kira" },
+    ja: { worldKicker:"Motorsport ワールドワイド", worldTitle:"世界中のライダーにスーパーバイクを", worldText:"5ブランド71車種、36言語対応、価格はすべて米ドル表示。", worldOpen:"どの国からのお問い合わせも歓迎します。", worldAsk:"問い合わせる", worldBrowse:"スーパーバイクを見る", askTitle:"車種について問い合わせる", fEmail:"メールアドレス", fEmailBad:"正しいメールアドレスを入力してください", fSending:"送信中…", fFail:"送信できませんでした。もう一度お試しください。", askDone:"送信しました。1～8時間以内にメールで返信します。", subDone:"登録しました。", askHint:"メールアドレスとご質問をお送りください。1～8時間以内にメールで返信します。", askSoon:"お問い合わせは近日受付開始です。", subHint:"新型車と発表のお知らせをメールで受け取れます。", fName:"お名前", fQuestion:"ご質問", fQuestionPh:"どの車種について、何を知りたいですか？", fSend:"送信", fNeed:"この項目を入力してください", fInterested:"興味のある車種：", finHint:"毎月のお支払い目安（利息・手数料を除く）。", finBike:"車種", finDown:"頭金 %", finTerm:"期間（月）", finCalc:"計算する" },
+    ko: { worldKicker:"Motorsport 월드와이드", worldTitle:"전 세계 라이더를 위한 슈퍼바이크", worldText:"5개 브랜드 71개 모델, 36개 언어, 모든 가격은 USD로 표시됩니다.", worldOpen:"모든 국가의 문의를 환영합니다.", worldAsk:"지금 문의", worldBrowse:"슈퍼바이크 보기", askTitle:"모델 문의", fEmail:"이메일", fEmailBad:"올바른 이메일을 입력해 주세요", fSending:"보내는 중…", fFail:"전송하지 못했습니다. 다시 시도해 주세요.", askDone:"전송되었습니다. 1~8시간 이내에 이메일로 답변드립니다.", subDone:"구독이 완료되었습니다.", askHint:"이메일과 질문을 남겨 주세요. 1~8시간 이내에 이메일로 답변드립니다.", askSoon:"문의 접수가 곧 시작됩니다.", subHint:"신모델과 발표 소식을 이메일로 받아 보세요.", fName:"이름", fQuestion:"질문", fQuestionPh:"어떤 모델이 궁금하신가요?", fSend:"보내기", fNeed:"이 항목을 입력해 주세요", fInterested:"관심 모델:", finHint:"예상 월 납입금(이자 및 수수료 제외).", finBike:"모델", finDown:"선수금 %", finTerm:"기간(개월)", finCalc:"계산" }
   };
 
   const UI = {};
@@ -862,9 +863,6 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     const langLabel = document.getElementById("langLabel");
     if (langLabel) langLabel.textContent = meta ? meta.native : locale;
     document.getElementById("langName").textContent = meta ? meta.native : "English";
-    const mm = marketMeta();
-    const phone = document.getElementById("dPhone");
-    if (phone) phone.placeholder = (mm.dial || "+") + " …";
     document.documentElement.lang = locale;
     document.documentElement.dir = meta && meta.dir === "rtl" ? "rtl" : "ltr";
     const fAll = document.getElementById("filters").querySelector('[data-tier=""]');
@@ -961,8 +959,8 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     const u = ui();
     return '<section class="world-ad">' +
       '<svg class="world-globe" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="100" cy="100" r="96"/><ellipse cx="100" cy="100" rx="62" ry="96"/><ellipse cx="100" cy="100" rx="24" ry="96"/><path d="M4 100h192M17 52h166M17 148h166M46 20h108M46 180h108"/></svg>' +
-      '<div class="world-copy"><p class="world-kicker">' + u.worldKicker + "</p><h3>" + u.worldTitle + "</h3><p>" + u.worldText + (WHATSAPP ? " " + u.worldOpen : "") + "</p>" +
-      (withButton ? '<button type="button" data-world="' + (WHATSAPP ? "ask" : "browse") + '">' + (WHATSAPP ? u.worldAsk : u.worldBrowse) + "</button>" : "") +
+      '<div class="world-copy"><p class="world-kicker">' + u.worldKicker + "</p><h3>" + u.worldTitle + "</h3><p>" + u.worldText + (ENQUIRY_TO ? " " + u.worldOpen : "") + "</p>" +
+      (withButton ? '<button type="button" data-world="' + (ENQUIRY_TO ? "ask" : "browse") + '">' + (ENQUIRY_TO ? u.worldAsk : u.worldBrowse) + "</button>" : "") +
       '</div><img src="images/hero/suzuki-hayabusa.webp" alt="Suzuki Hayabusa" loading="lazy" decoding="async" /></section>';
   }
   document.getElementById("adStrip").addEventListener("click", (e) => {
@@ -1225,6 +1223,10 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
       showView("models");
       return;
     }
+    if (name === "dealers" && ENQUIRY_TO) {
+      document.getElementById("dealerForm").hidden = false;
+      setHint("dealerHint", "askHint");
+    }
     panel.classList.add("show");
     panel.scrollIntoView({ behavior: "smooth", block: "start" });
   }
@@ -1251,9 +1253,35 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     document.getElementById("finOut").textContent =
       (c ? c.name + " · " + priceOf(c) : "") + " · " + Math.round(down * 100) + "% down / " + term + " mo · about " + formatUsd(monthly) + " USD / mo";
   });
-  function openWhatsApp(lines) {
-    const url = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(lines.filter(Boolean).join("\n"));
-    if (!window.open(url, "_blank")) location.href = url;
+  function setHint(id, key) {
+    const el = document.getElementById(id);
+    el.setAttribute("data-i18n", key);
+    el.textContent = ui()[key];
+  }
+  async function sendForm(btn, data) {
+    btn.disabled = true;
+    btn.textContent = ui().fSending;
+    let ok = false;
+    try {
+      const res = await fetch("https://formsubmit.co/ajax/" + ENQUIRY_TO, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(Object.assign({ _template: "table" }, data))
+      });
+      const out = await res.json();
+      ok = res.ok && String(out.success) === "true";
+    } catch (_) {}
+    btn.disabled = false;
+    btn.textContent = ui().fSend;
+    if (!ok) toast(ui().fFail);
+    return ok;
+  }
+  function badEmail(el) {
+    if (needField(el)) return true;
+    const bad = !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim());
+    el.classList.toggle("need", bad);
+    if (bad) { el.focus(); toast(ui().fEmailBad); }
+    return bad;
   }
   function needField(el) {
     const empty = !el.value.trim();
@@ -1261,21 +1289,35 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     if (empty) { el.focus(); toast(ui().fNeed); }
     return empty;
   }
-  if (!WHATSAPP) {
+  if (!ENQUIRY_TO) {
     [["dealerForm", "dealerHint"], ["subForm", "subHint"]].forEach((x) => {
       document.getElementById(x[0]).hidden = true;
       document.getElementById(x[1]).setAttribute("data-i18n", "askSoon");
     });
   }
-  document.getElementById("dSend").addEventListener("click", () => {
-    const name = document.getElementById("dName"), phone = document.getElementById("dPhone"), q = document.getElementById("dQ");
-    if (needField(name) || needField(q)) return;
-    openWhatsApp(["Motorsport", ui().fName + ": " + name.value.trim(), phone.value.trim() && "WhatsApp: " + phone.value.trim(), q.value.trim()]);
+  document.getElementById("dSend").addEventListener("click", async (e) => {
+    const name = document.getElementById("dName"), mail = document.getElementById("dEmail"), q = document.getElementById("dQ");
+    if (needField(name) || badEmail(mail) || needField(q)) return;
+    const ok = await sendForm(e.currentTarget, {
+      _subject: "Motorsport enquiry from " + name.value.trim(),
+      _honey: document.getElementById("dHoney").value,
+      name: name.value.trim(),
+      email: mail.value.trim(),
+      message: q.value.trim(),
+      language: locale
+    });
+    if (!ok) return;
+    q.value = "";
+    document.getElementById("dealerForm").hidden = true;
+    setHint("dealerHint", "askDone");
   });
-  document.getElementById("subBtn").addEventListener("click", () => {
+  document.getElementById("subBtn").addEventListener("click", async (e) => {
     const mail = document.getElementById("subEmail");
-    if (needField(mail)) return;
-    openWhatsApp(["Motorsport · " + (ui().subscribe || "Subscribe"), "Email: " + mail.value.trim()]);
+    if (badEmail(mail)) return;
+    const ok = await sendForm(e.currentTarget, { _subject: "Motorsport subscription", email: mail.value.trim(), language: locale });
+    if (!ok) return;
+    document.getElementById("subForm").hidden = true;
+    setHint("subHint", "subDone");
   });
 
   const entry = document.getElementById("entryOverlay");
