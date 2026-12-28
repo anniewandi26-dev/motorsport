@@ -555,7 +555,6 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     fetch("data/specs.json").then((r) => r.json()).catch(() => ({})),
   ]);
 
-  const FX = { USD:1, GBP:0.782334, EUR:0.934272, AUD:1.534458, CNY:6.6887, SGD:1.299118, THB:33.898845, IDR:18428.689482, MYR:4.158757 };
   const MOTOR = {
     en: { heroSub:"Global superbike intelligence · USD pricing · dealer WhatsApp.", search:"Search brand or model…", browse:"Browse superbikes →", filterSuper:"Superbike", launchHint:"Fifteen superbike launches, each with a full introduction, horsepower, and configuration.", entryNamePh:"e.g. Alex", entryTitle:"A few quick questions", entryHint:"Basic riding preferences so the board fits you.", entryName:"Name (optional)", entryExp:"Experience", entryExpPh:"How long have you been riding?", entryExpNew:"New rider", entryExpMid:"1–3 years", entryExpPlus:"More than 3 years", entryExpTrack:"Track experience", entryUse:"Main use", entryUsePh:"What will you mainly use it for?", entryUseCity:"City commuting", entryUseWeekend:"Weekend rides", entryUseTour:"Touring", entryUseTrack:"Track days", entryStyle:"Style", entryStylePh:"Which style do you prefer?", entryStyleSuper:"Supersport", entryStyleNaked:"Naked / streetfighter", entryStyleAdv:"Adventure", entryStyleAny:"Open to all", entryFocus:"Priority", entryFocusPh:"What matters most?", entryFocusPower:"Performance", entryFocusComfort:"Comfort", entryFocusPrice:"Value", entryFocusLooks:"Design", entryClose:"Close", entryNeed:"Choose the remaining answers, then continue.", entryOnce:"Required once — then you can keep using the site." },
     "zh-CN": { heroSub:"全球超级摩托情报 · 美金报价 · 经销商 WhatsApp。", search:"搜索品牌或车型…", browse:"进入摩托库 →", filterSuper:"超级摩托", launchHint:"十五场超级摩托发布会，每场都有完整介绍、马力和配置。", entryNamePh:"例如：小明", entryTitle:"几个简单问题", entryHint:"先了解你的骑行习惯，方便筛选车型。", entryName:"称呼（可选）", entryExp:"骑行经验", entryExpPh:"你骑了多久？", entryExpNew:"新手", entryExpMid:"1–3 年", entryExpPlus:"3 年以上", entryExpTrack:"有赛道经验", entryUse:"主要用途", entryUsePh:"你主要用来做什么？", entryUseCity:"城市通勤", entryUseWeekend:"周末骑行", entryUseTour:"长途旅行", entryUseTrack:"赛道日", entryStyle:"偏好风格", entryStylePh:"你更喜欢哪种风格？", entryStyleSuper:"仿赛", entryStyleNaked:"街车", entryStyleAdv:"探险", entryStyleAny:"都可以", entryFocus:"最看重", entryFocusPh:"你最在意什么？", entryFocusPower:"性能", entryFocusComfort:"舒适", entryFocusPrice:"性价比", entryFocusLooks:"外观", ask:"咨询经销商", entryClose:"关闭", entryNeed:"请先选完剩下的问题，再继续。", entryOnce:"只需填写一次，之后可继续浏览。", save:"保存并继续 →" },
@@ -660,14 +659,7 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
   function safariUi() { return SAFARI_UI[locale] || SAFARI_UI.en; }
   function marketMeta() { return MARKETS.find((m) => m.id === marketId) || MARKETS[0]; }
   function formatUsd(n) { return "$" + Number(n).toLocaleString("en-US"); }
-  function priceOf(bike) {
-    const mm = marketMeta();
-    const usd = formatUsd(bike.usd);
-    if (mm.currency === "USD") return "from " + usd + " USD";
-    const rate = FX[mm.currency] || 1;
-    const local = Math.round(bike.usd * rate);
-    return "from " + usd + " USD · " + mm.symbol + local.toLocaleString("en-US");
-  }
+  function priceOf(bike) { return "from " + formatUsd(bike.usd) + " USD"; }
 
   function isIPhoneSafari() {
     const ua = navigator.userAgent || "";
