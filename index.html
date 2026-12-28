@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="format-detection" content="telephone=no, date=no, address=no" />
+<meta name="theme-color" content="#05070a" />
 <title>Motorsport · Heavy Motorcycle Platform (71 models)</title>
 <style>
 :root{
@@ -276,6 +278,39 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
   #entryOverlay .field{margin:6px 0}
   #entryOverlay .field input,#entryOverlay .field select{padding:9px 11px}
 }
+/* iPhone Safari */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+a,button,select,.card,.ad-main,.ad-side,.thumbs img{touch-action:manipulation;-webkit-tap-highlight-color:rgba(92,225,255,.18)}
+body.detail-open,body.entry-open{overflow:hidden}
+.overlay{-webkit-backdrop-filter:blur(6px);overscroll-behavior:contain}
+.modal-b,.lang-panel{overscroll-behavior:contain}
+.detail-media{touch-action:pan-y pinch-zoom}
+#cars{scroll-margin-top:108px}
+.ad-gate{overflow:auto}
+@supports not (height:1dvh){
+  .modal{max-height:92vh}
+  #entryOverlay .modal{max-height:calc(100vh - 110px)}
+}
+@media (max-width:720px){
+  .nav a,.nav button{padding:11px 9px;font-size:12px}
+  .chip{padding:11px 15px}
+  .card .ghost{padding:11px 14px;font-size:13px}
+  .gal-nav{width:44px;height:44px}
+  .lang-item{padding:12px;font-size:15px}
+}
+@media (max-height:600px){
+  .ad-stage{padding:14px 20px}
+  .ad-bike-wrap{min-height:170px}
+}
+@media (max-height:440px) and (orientation:landscape){
+  .ad-stage{padding:10px 20px}
+  .ad-stage h1{margin-top:4px;font-size:1.7rem}
+  .ad-stage h1 br{display:none}
+  .ad-stage h1 span{margin-left:.25em}
+  .ad-lead{margin-top:4px;max-width:none;font-size:13px}
+  .ad-bike-wrap{min-height:110px}
+  .ad-enter{padding:12px 18px}
+}
 </style>
 </head>
 <body class="ad-open">
@@ -445,8 +480,8 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
       <h2 data-i18n="finance">Finance</h2>
       <p data-i18n="finHint">Estimated monthly payment, before interest and fees.</p>
       <div class="field"><label for="finCar" data-i18n="finBike">Motorcycle</label><select id="finCar"></select></div>
-      <div class="field"><label for="finDown" data-i18n="finDown">Down payment %</label><input id="finDown" type="number" value="20" /></div>
-      <div class="field"><label for="finTerm" data-i18n="finTerm">Term (months)</label><input id="finTerm" type="number" value="48" /></div>
+      <div class="field"><label for="finDown" data-i18n="finDown">Down payment %</label><input id="finDown" type="number" inputmode="numeric" value="20" /></div>
+      <div class="field"><label for="finTerm" data-i18n="finTerm">Term (months)</label><input id="finTerm" type="number" inputmode="numeric" value="48" /></div>
       <button class="btn-main" type="button" id="finCalc" data-i18n="finCalc">Estimate</button>
       <p id="finOut" style="margin-top:12px;font-weight:800"></p>
     </section>
@@ -906,8 +941,14 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     e.stopPropagation();
     langPanel.classList.toggle("open");
   });
-  document.addEventListener("click", (e) => {
-    if (!document.getElementById("langWrap").contains(e.target)) langPanel.classList.remove("open");
+  // pointerdown: iPhone Safari sends no click for taps on plain page areas.
+  document.addEventListener("pointerdown", (e) => {
+    if (!langPanel.classList.contains("open") || document.getElementById("langWrap").contains(e.target)) return;
+    langPanel.classList.remove("open");
+    // The tap that closes the list must not also open the motorcycle under it.
+    const swallow = (ev) => { ev.preventDefault(); ev.stopPropagation(); };
+    document.addEventListener("click", swallow, { capture: true, once: true });
+    window.setTimeout(() => document.removeEventListener("click", swallow, true), 500);
   });
 
   function renderLangList() {
@@ -1171,6 +1212,17 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
   }
   document.getElementById("galPrev").onclick = (e) => { e.stopPropagation(); showDetailPhoto(detailIndex - 1); };
   document.getElementById("galNext").onclick = (e) => { e.stopPropagation(); showDetailPhoto(detailIndex + 1); };
+  let swipe = null;
+  const detailMedia = document.querySelector(".detail-media");
+  detailMedia.addEventListener("touchstart", (e) => {
+    swipe = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null;
+  }, { passive: true });
+  detailMedia.addEventListener("touchend", (e) => {
+    if (!swipe) return;
+    const dx = e.changedTouches[0].clientX - swipe.x, dy = e.changedTouches[0].clientY - swipe.y;
+    swipe = null;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) showDetailPhoto(detailIndex + (dx < 0 ? 1 : -1));
+  }, { passive: true });
   function closeDetail() { document.getElementById("detail").classList.remove("show"); document.body.classList.remove("detail-open"); }
   document.getElementById("detailClose").onclick = closeDetail;
   document.getElementById("detail").addEventListener("click", (e) => {
