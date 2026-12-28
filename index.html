@@ -286,6 +286,17 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
   if (!iphoneSafari) {
     document.body.classList.remove("ad-open");
     document.body.classList.add("safari-hold");
+    return;
+  }
+  // Section tabs (?view=...) open straight away, and so does the home page when going back from one.
+  var section = /[?&]view=/.test(location.search), back = false;
+  try {
+    var nav = performance.getEntriesByType("navigation")[0];
+    back = !!nav && nav.type === "back_forward" && sessionStorage.getItem("motorsport.section") === "1";
+  } catch (_) {}
+  if (section || back) {
+    document.body.classList.remove("ad-open");
+    window.motorsportDirect = true;
   }
 })();
 </script>
@@ -328,9 +339,11 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     name.textContent = shots[index][1];
   }
   window.addEventListener("pageshow", function (event) {
-    if (event.persisted) location.reload();
+    var fromSection = false;
+    try { fromSection = sessionStorage.getItem("motorsport.section") === "1"; } catch (_) {}
+    if (event.persisted && !fromSection) location.reload();
   });
-  if (document.body.classList.contains("safari-hold")) {
+  if (!document.body.classList.contains("ad-open")) {
     gate.classList.remove("show");
     return;
   }
@@ -370,9 +383,9 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
   </div>
   <nav class="nav">
     <button type="button" data-view="models" data-i18n="models">Models</button>
-    <button type="button" data-view="launches" data-i18n="launches">Launches</button>
-    <button type="button" data-view="finance" data-i18n="finance">Finance</button>
-    <a class="btn-lux" href="#subscribe" target="_blank" rel="noopener" id="linkSubscribe" data-i18n="subscribe">Subscribe</a>
+    <a href="?view=launches" target="_blank" rel="noopener" data-tab="launches" data-i18n="launches">Launches</a>
+    <a href="?view=finance" target="_blank" rel="noopener" data-tab="finance" data-i18n="finance">Finance</a>
+    <a class="btn-lux" href="?view=subscribe" target="_blank" rel="noopener" data-tab="subscribe" data-i18n="subscribe">Subscribe</a>
   </nav>
 </header>
 <div class="lang lang-corner" id="langWrap">
@@ -682,6 +695,8 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
   }
 
   let locale = "en";
+  let langKnown = false; // true once the IP check answered or the visitor picked a language
+  let langPicked = false;
   let marketId = "US";
   let tier = "";
   let boardMarket = "";
@@ -863,6 +878,10 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     const langLabel = document.getElementById("langLabel");
     if (langLabel) langLabel.textContent = meta ? meta.native : locale;
     document.getElementById("langName").textContent = meta ? meta.native : "English";
+    document.querySelectorAll("[data-tab]").forEach((link) => {
+      link.href = "?view=" + link.getAttribute("data-tab") + (langKnown ? "&lang=" + encodeURIComponent(locale) : "");
+      if (params.get("view") === link.getAttribute("data-tab")) document.title = link.textContent + " · Motorsport";
+    });
     document.documentElement.lang = locale;
     document.documentElement.dir = meta && meta.dir === "rtl" ? "rtl" : "ltr";
     const fAll = document.getElementById("filters").querySelector('[data-tier=""]');
@@ -919,6 +938,7 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
         b.innerHTML = "<span>" + l.native + (locale === l.code ? " ✓" : "") + "</span>";
         b.addEventListener("click", () => {
           locale = l.code;
+          langKnown = langPicked = true;
           langPanel.classList.remove("open");
           applyI18n();
           renderCars();
@@ -1191,8 +1211,11 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
 
-  const fileUrl = location.href.split("#")[0].split("?")[0];
-  document.getElementById("linkSubscribe").href = fileUrl + "?view=subscribe";
+  document.querySelectorAll("[data-tab]").forEach((link) => {
+    link.addEventListener("click", () => {
+      try { sessionStorage.setItem("motorsport.section", "1"); } catch (_) {}
+    });
+  });
 
   function showView(name) {
     document.querySelectorAll(".panel").forEach((p) => p.classList.remove("show"));
@@ -1361,7 +1384,7 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     /* Safari gate stays in front; the question page waits until iPhone Safari. */
   } else if (document.body.classList.contains("ad-open")) {
     window.addEventListener("motorsport:entered", startEntryClock, { once: true });
-  } else {
+  } else if (!window.motorsportDirect) {
     startEntryClock();
   }
   eSave.addEventListener("click", () => {
@@ -1381,6 +1404,10 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     const saved = localStorage.getItem(KEY_GEO);
     if (saved && UI[saved]) locale = saved;
   } catch (_) {}
+  if (UI[params.get("lang")]) {
+    locale = params.get("lang");
+    langKnown = langPicked = true;
+  }
   applyI18n();
   renderLangList();
   renderCars();
@@ -1402,9 +1429,11 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
   });
 
   detectGeoFromIp().then((geo) => {
-    const changed = locale !== geo.locale;
-    locale = geo.locale;
+    const next = langPicked ? locale : geo.locale;
+    const changed = locale !== next;
+    locale = next;
     marketId = geo.marketId;
+    langKnown = true;
     applyI18n();
     if (changed) {
       renderLangList();
