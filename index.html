@@ -48,6 +48,8 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
   background:rgba(8,14,20,.86);color:var(--ice);padding:6px 10px;border-radius:999px;cursor:pointer;font-size:12px;font-weight:750;
   min-width:44px;min-height:44px;backdrop-filter:blur(12px)
 }
+.lang-btn svg{flex:none}
+.lang-btn span{max-width:8.5rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .header.solid .lang-btn{border-color:var(--line);background:var(--panel);color:var(--ice)}
 .lang-panel{
   display:none;position:absolute;right:0;top:calc(100% + 8px);width:min(20rem,calc(100vw - 1.5rem));
@@ -60,7 +62,6 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
 .lang-region{padding:8px 12px 4px;font-size:10px;font-weight:800;color:var(--race);letter-spacing:.06em;text-transform:uppercase}
 .lang-item{display:flex;justify-content:space-between;gap:8px;width:100%;border:0;background:transparent;color:var(--ice);padding:9px 12px;cursor:pointer;text-align:left;font-size:13px}
 .lang-item:hover{background:var(--race-soft)}
-.lang-item .code{font-size:10px;font-weight:800;color:#041016;background:var(--race);padding:2px 6px;border-radius:6px}
 .hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:
   radial-gradient(circle at 50% 34%, #ffffff 0%, #b9f7ff 24%, #3ad7f2 52%, #0b86ad 100%)}
 .hero::before{content:"";position:absolute;inset:0;background:
@@ -173,7 +174,7 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
 .pack.on{border-color:var(--race);background:var(--race-soft)}
 .detail{display:none;position:fixed;inset:0;z-index:55;background:rgba(7,8,10,.72);align-items:center;justify-content:center;padding:14px}
 .detail.show{display:flex}
-.detail-box{width:min(860px,100%);background:var(--panel);color:var(--ice);border-radius:16px;overflow:hidden;max-height:92vh;max-height:92dvh;display:flex;flex-direction:column;border:1px solid var(--line)}
+.detail-box{width:min(860px,100%);background:var(--panel);color:var(--ice);border-radius:16px;overflow:auto;overscroll-behavior:contain;max-height:92vh;max-height:92dvh;border:1px solid var(--line)}
 .detail-media{aspect-ratio:16/9;background:var(--stage);position:relative}
 .detail-media img{width:100%;height:100%;object-fit:contain;background:transparent}
 .gal-nav{position:absolute;top:50%;transform:translateY(-50%);border:0;background:rgba(4,32,42,.78);color:#fff;width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:18px}
@@ -181,7 +182,18 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
 .thumbs{display:flex;gap:6px;padding:8px;overflow:auto;background:var(--stage)}
 .thumbs img{flex:none;width:84px;height:56px;object-fit:contain;background:transparent;border-radius:6px;opacity:.72;cursor:pointer;border:2px solid transparent}
 .thumbs img.on{opacity:1;border-color:#04202a}
-.detail-body{padding:16px;overflow:auto}
+.detail-body{padding:16px 16px 0}
+.spec-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 6px}
+.spec-tile{background:var(--carbon);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-width:0}
+.spec-tile b{display:block;font-size:17px;line-height:1.25;color:var(--race)}
+.spec-tile span{display:block;margin-top:2px;font-size:11px;color:var(--muted)}
+.spec-group h3{margin:18px 0 4px;font-size:14px}
+.spec-table{width:100%;border-collapse:collapse;table-layout:fixed}
+.spec-table th,.spec-table td{border-bottom:1px solid var(--line);padding:9px 0;text-align:start;vertical-align:top;font-size:13px;line-height:1.45;overflow-wrap:anywhere}
+.spec-table th{width:36%;padding-inline-end:12px;color:var(--muted);font-weight:650}
+.spec-note{margin:14px 0;color:var(--muted);font-size:12px;line-height:1.5}
+.detail-actions{position:sticky;bottom:0;display:flex;gap:8px;margin:0 -16px;padding:12px 16px;background:var(--panel);border-top:1px solid var(--line)}
+.detail-actions .btn-main{flex:2;margin:0}.detail-actions .ghost{flex:1;margin:0}
 .ads{
   display:grid;grid-template-columns:1.4fr .8fr;gap:12px;margin:0 0 16px
 }
@@ -232,7 +244,8 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
   .brand-name{font-size:16px}
   .brand-sub{display:none}
   #marketLabel,#langLabel{display:none}
-  .lang-btn{padding:6px 8px}
+  .lang-corner{top:6px}
+  .spec-tiles{grid-template-columns:1fr 1fr}
   .nav a,.nav button{padding:6px 8px;font-size:11px;white-space:nowrap}
   .search{flex-direction:column}
   .search button{width:100%}
@@ -343,7 +356,8 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
 </header>
 <div class="lang lang-corner" id="langWrap">
   <button type="button" class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-label="Language">
-    <span id="langShort">EN</span>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg>
+    <span id="langName">English</span>
   </button>
   <div class="lang-panel" id="langPanel" role="listbox">
     <div class="lp-h" data-i18n="language">Language · 36</div>
@@ -462,9 +476,11 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
       <p class="pill" id="detailTier"></p>
       <h2 id="detailName" style="margin:0 0 6px"></h2>
       <p id="detailPrice" style="margin:0 0 10px;font-weight:700"></p>
-      <p id="detailMeta" style="color:var(--muted);font-size:13px"></p>
-      <button class="btn-main" type="button" id="detailAsk" style="margin-top:12px" data-i18n="ask">Ask dealer</button>
-      <button class="ghost" type="button" id="detailClose" style="width:100%;margin-top:8px">Close</button>
+      <div id="detailSpecs"></div>
+      <div class="detail-actions">
+        <button class="btn-main" type="button" id="detailAsk" data-i18n="ask">Ask dealer</button>
+        <button class="ghost" type="button" id="detailClose" data-i18n="entryClose">Close</button>
+      </div>
     </div>
   </div>
 </div>
@@ -529,23 +545,24 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
 
 <script>
 (async function () {
-  const [LOCALES, UI_BASE, MARKETS, SAFARI_UI, BIKES_RAW, LAUNCHES] = await Promise.all([
+  const [LOCALES, UI_BASE, MARKETS, SAFARI_UI, BIKES_RAW, LAUNCHES, SPECS] = await Promise.all([
     fetch("data/locales.json").then((r) => r.json()),
     fetch("data/ui.json").then((r) => r.json()),
     fetch("data/markets.json").then((r) => r.json()),
     fetch("data/safari_ui.json").then((r) => r.json()),
     fetch("data/bikes.json").then((r) => r.json()),
     fetch("data/launches.json").then((r) => r.json()),
+    fetch("data/specs.json").then((r) => r.json()).catch(() => ({})),
   ]);
 
   const FX = { USD:1, GBP:0.782334, EUR:0.934272, AUD:1.534458, CNY:6.6887, SGD:1.299118, THB:33.898845, IDR:18428.689482, MYR:4.158757 };
   const MOTOR = {
     en: { heroSub:"Global superbike intelligence · USD pricing · dealer WhatsApp.", search:"Search brand or model…", browse:"Browse superbikes →", filterSuper:"Superbike", launchHint:"Fifteen superbike launches, each with a full introduction, horsepower, and configuration.", entryNamePh:"e.g. Alex", entryTitle:"A few quick questions", entryHint:"Basic riding preferences so the board fits you.", entryName:"Name (optional)", entryExp:"Experience", entryExpPh:"How long have you been riding?", entryExpNew:"New rider", entryExpMid:"1–3 years", entryExpPlus:"More than 3 years", entryExpTrack:"Track experience", entryUse:"Main use", entryUsePh:"What will you mainly use it for?", entryUseCity:"City commuting", entryUseWeekend:"Weekend rides", entryUseTour:"Touring", entryUseTrack:"Track days", entryStyle:"Style", entryStylePh:"Which style do you prefer?", entryStyleSuper:"Supersport", entryStyleNaked:"Naked / streetfighter", entryStyleAdv:"Adventure", entryStyleAny:"Open to all", entryFocus:"Priority", entryFocusPh:"What matters most?", entryFocusPower:"Performance", entryFocusComfort:"Comfort", entryFocusPrice:"Value", entryFocusLooks:"Design", entryClose:"Close", entryNeed:"Choose the remaining answers, then continue.", entryOnce:"Required once — then you can keep using the site." },
-    "zh-CN": { heroSub:"全球超级摩托情报 · 美金报价 · 经销商 WhatsApp。", search:"搜索品牌或车型…", browse:"进入摩托库 →", filterSuper:"超级摩托", launchHint:"十五场超级摩托发布会，每场都有完整介绍、马力和配置。", entryNamePh:"例如：小明", entryTitle:"几个简单问题", entryHint:"先了解你的骑行习惯，方便筛选车型。", entryName:"称呼（可选）", entryExp:"骑行经验", entryExpPh:"你骑了多久？", entryExpNew:"新手", entryExpMid:"1–3 年", entryExpPlus:"3 年以上", entryExpTrack:"有赛道经验", entryUse:"主要用途", entryUsePh:"你主要用来做什么？", entryUseCity:"城市通勤", entryUseWeekend:"周末骑行", entryUseTour:"长途旅行", entryUseTrack:"赛道日", entryStyle:"偏好风格", entryStylePh:"你更喜欢哪种风格？", entryStyleSuper:"仿赛", entryStyleNaked:"街车", entryStyleAdv:"探险", entryStyleAny:"都可以", entryFocus:"最看重", entryFocusPh:"你最在意什么？", entryFocusPower:"性能", entryFocusComfort:"舒适", entryFocusPrice:"性价比", entryFocusLooks:"外观", entryClose:"关闭", entryNeed:"请先选完剩下的问题，再继续。", entryOnce:"只需填写一次，之后可继续浏览。", save:"保存并继续 →" },
-    "zh-TW": { heroSub:"全球超級摩托情報 · 美金報價 · 經銷商 WhatsApp。", search:"搜尋品牌或車型…", browse:"進入摩托庫 →", filterSuper:"超級摩托", launchHint:"十五場超級摩托發表會，每場都有完整介紹、馬力與配置。", entryNamePh:"例如：小明", entryTitle:"幾個簡單問題", entryHint:"先了解你的騎乘習慣，方便篩選車型。", entryName:"稱呼（可選）", entryExp:"騎乘經驗", entryExpPh:"你騎了多久？", entryExpNew:"新手", entryExpMid:"1–3 年", entryExpPlus:"3 年以上", entryExpTrack:"有賽道經驗", entryUse:"主要用途", entryUsePh:"你主要用來做什麼？", entryUseCity:"城市通勤", entryUseWeekend:"週末騎乘", entryUseTour:"長途旅行", entryUseTrack:"賽道日", entryStyle:"偏好風格", entryStylePh:"你更喜歡哪種風格？", entryStyleSuper:"仿賽", entryStyleNaked:"街車", entryStyleAdv:"探險", entryStyleAny:"都可以", entryFocus:"最看重", entryFocusPh:"你最在意什麼？", entryFocusPower:"性能", entryFocusComfort:"舒適", entryFocusPrice:"性價比", entryFocusLooks:"外觀", entryClose:"關閉", entryNeed:"請先選完剩下的問題，再繼續。", entryOnce:"只需填寫一次，之後可繼續瀏覽。", save:"儲存並繼續 →" },
-    ms: { heroSub:"Intel superbike global · harga USD · WhatsApp dealer.", search:"Cari jenama atau model…", browse:"Lihat superbike →", filterSuper:"Superbike", launchHint:"Lima belas pelancaran superbike, setiap satu dengan pengenalan penuh, kuasa kuda, dan konfigurasi.", entryNamePh:"cth. Amir", entryTitle:"Beberapa soalan ringkas", entryHint:"Keutamaan menunggang supaya papan lebih sesuai.", entryName:"Nama (pilihan)", entryExp:"Pengalaman", entryExpPh:"Sudah berapa lama anda menunggang?", entryExpNew:"Penunggang baharu", entryExpMid:"1–3 tahun", entryExpPlus:"Lebih 3 tahun", entryExpTrack:"Pengalaman litar", entryUse:"Kegunaan utama", entryUsePh:"Untuk apa anda guna terutamanya?", entryUseCity:"Ulang-alik bandar", entryUseWeekend:"Tunggangan hujung minggu", entryUseTour:"Jelajah", entryUseTrack:"Hari litar", entryStyle:"Gaya", entryStylePh:"Gaya mana yang anda suka?", entryStyleSuper:"Supersport", entryStyleNaked:"Naked / streetfighter", entryStyleAdv:"Adventure", entryStyleAny:"Terbuka kepada semua", entryFocus:"Keutamaan", entryFocusPh:"Apa yang paling penting?", entryFocusPower:"Prestasi", entryFocusComfort:"Keselesaan", entryFocusPrice:"Nilai", entryFocusLooks:"Reka bentuk", entryClose:"Tutup", entryNeed:"Pilih jawapan yang tinggal, kemudian teruskan.", entryOnce:"Isi sekali sahaja.", save:"Simpan & teruskan →" },
-    ja: { heroSub:"グローバル・スーパーバイク情報 · USD価格 · ディーラーWhatsApp。", search:"ブランドまたは車種を検索…", browse:"モデルを見る →", filterSuper:"スーパーバイク", launchHint:"15のスーパーバイク発表。紹介、馬力、構成を掲載。", entryNamePh:"例：たろう", entryTitle:"かんたんな質問", entryHint:"ライディングの好みを教えてください。", entryName:"名前（任意）", entryExp:"経験", entryExpPh:"どのくらい乗っていますか？", entryExpNew:"初心者", entryExpMid:"1〜3年", entryExpPlus:"3年以上", entryExpTrack:"サーキット経験", entryUse:"主な用途", entryUsePh:"主に何に使いますか？", entryUseCity:"街乗り", entryUseWeekend:"週末のライド", entryUseTour:"ツーリング", entryUseTrack:"サーキット", entryStyle:"スタイル", entryStylePh:"どのスタイルが好みですか？", entryStyleSuper:"スーパースポーツ", entryStyleNaked:"ネイキッド", entryStyleAdv:"アドベンチャー", entryStyleAny:"どれでも", entryFocus:"重視する点", entryFocusPh:"いちばん大事なことは？", entryFocusPower:"性能", entryFocusComfort:"快適さ", entryFocusPrice:"価格", entryFocusLooks:"デザイン", entryClose:"閉じる", entryNeed:"残りの質問を選んでから続けてください。", entryOnce:"一度だけで、その後はそのまま使えます。", save:"保存して続ける →" },
-    ko: { heroSub:"글로벌 슈퍼바이크 정보 · USD 가격 · 딜러 WhatsApp.", search:"브랜드 또는 모델 검색…", browse:"모델 보기 →", filterSuper:"슈퍼바이크", launchHint:"슈퍼바이크 발표 15건. 소개, 마력, 구성을 담았습니다.", entryNamePh:"예: 민수", entryTitle:"간단한 질문", entryHint:"라이딩 취향을 알려 주세요.", entryName:"이름 (선택)", entryExp:"경험", entryExpPh:"얼마나 오래 타셨나요?", entryExpNew:"초보", entryExpMid:"1–3년", entryExpPlus:"3년 이상", entryExpTrack:"트랙 경험", entryUse:"주요 용도", entryUsePh:"주로 어디에 쓰나요?", entryUseCity:"도심 출퇴근", entryUseWeekend:"주말 라이딩", entryUseTour:"투어링", entryUseTrack:"트랙 데이", entryStyle:"스타일", entryStylePh:"어떤 스타일을 선호하나요?", entryStyleSuper:"슈퍼스포츠", entryStyleNaked:"네이키드", entryStyleAdv:"어드벤처", entryStyleAny:"모두 괜찮음", entryFocus:"우선순위", entryFocusPh:"무엇이 가장 중요한가요?", entryFocusPower:"성능", entryFocusComfort:"편안함", entryFocusPrice:"가격", entryFocusLooks:"디자인", entryClose:"닫기", entryNeed:"남은 항목을 고른 뒤 계속하세요.", entryOnce:"한 번만 입력하면 이후에는 바로 이용할 수 있습니다.", save:"저장하고 계속 →" }
+    "zh-CN": { heroSub:"全球超级摩托情报 · 美金报价 · 经销商 WhatsApp。", search:"搜索品牌或车型…", browse:"进入摩托库 →", filterSuper:"超级摩托", launchHint:"十五场超级摩托发布会，每场都有完整介绍、马力和配置。", entryNamePh:"例如：小明", entryTitle:"几个简单问题", entryHint:"先了解你的骑行习惯，方便筛选车型。", entryName:"称呼（可选）", entryExp:"骑行经验", entryExpPh:"你骑了多久？", entryExpNew:"新手", entryExpMid:"1–3 年", entryExpPlus:"3 年以上", entryExpTrack:"有赛道经验", entryUse:"主要用途", entryUsePh:"你主要用来做什么？", entryUseCity:"城市通勤", entryUseWeekend:"周末骑行", entryUseTour:"长途旅行", entryUseTrack:"赛道日", entryStyle:"偏好风格", entryStylePh:"你更喜欢哪种风格？", entryStyleSuper:"仿赛", entryStyleNaked:"街车", entryStyleAdv:"探险", entryStyleAny:"都可以", entryFocus:"最看重", entryFocusPh:"你最在意什么？", entryFocusPower:"性能", entryFocusComfort:"舒适", entryFocusPrice:"性价比", entryFocusLooks:"外观", ask:"咨询经销商", entryClose:"关闭", entryNeed:"请先选完剩下的问题，再继续。", entryOnce:"只需填写一次，之后可继续浏览。", save:"保存并继续 →" },
+    "zh-TW": { heroSub:"全球超級摩托情報 · 美金報價 · 經銷商 WhatsApp。", search:"搜尋品牌或車型…", browse:"進入摩托庫 →", filterSuper:"超級摩托", launchHint:"十五場超級摩托發表會，每場都有完整介紹、馬力與配置。", entryNamePh:"例如：小明", entryTitle:"幾個簡單問題", entryHint:"先了解你的騎乘習慣，方便篩選車型。", entryName:"稱呼（可選）", entryExp:"騎乘經驗", entryExpPh:"你騎了多久？", entryExpNew:"新手", entryExpMid:"1–3 年", entryExpPlus:"3 年以上", entryExpTrack:"有賽道經驗", entryUse:"主要用途", entryUsePh:"你主要用來做什麼？", entryUseCity:"城市通勤", entryUseWeekend:"週末騎乘", entryUseTour:"長途旅行", entryUseTrack:"賽道日", entryStyle:"偏好風格", entryStylePh:"你更喜歡哪種風格？", entryStyleSuper:"仿賽", entryStyleNaked:"街車", entryStyleAdv:"探險", entryStyleAny:"都可以", entryFocus:"最看重", entryFocusPh:"你最在意什麼？", entryFocusPower:"性能", entryFocusComfort:"舒適", entryFocusPrice:"性價比", entryFocusLooks:"外觀", ask:"諮詢經銷商", entryClose:"關閉", entryNeed:"請先選完剩下的問題，再繼續。", entryOnce:"只需填寫一次，之後可繼續瀏覽。", save:"儲存並繼續 →" },
+    ms: { heroSub:"Intel superbike global · harga USD · WhatsApp dealer.", search:"Cari jenama atau model…", browse:"Lihat superbike →", filterSuper:"Superbike", launchHint:"Lima belas pelancaran superbike, setiap satu dengan pengenalan penuh, kuasa kuda, dan konfigurasi.", entryNamePh:"cth. Amir", entryTitle:"Beberapa soalan ringkas", entryHint:"Keutamaan menunggang supaya papan lebih sesuai.", entryName:"Nama (pilihan)", entryExp:"Pengalaman", entryExpPh:"Sudah berapa lama anda menunggang?", entryExpNew:"Penunggang baharu", entryExpMid:"1–3 tahun", entryExpPlus:"Lebih 3 tahun", entryExpTrack:"Pengalaman litar", entryUse:"Kegunaan utama", entryUsePh:"Untuk apa anda guna terutamanya?", entryUseCity:"Ulang-alik bandar", entryUseWeekend:"Tunggangan hujung minggu", entryUseTour:"Jelajah", entryUseTrack:"Hari litar", entryStyle:"Gaya", entryStylePh:"Gaya mana yang anda suka?", entryStyleSuper:"Supersport", entryStyleNaked:"Naked / streetfighter", entryStyleAdv:"Adventure", entryStyleAny:"Terbuka kepada semua", entryFocus:"Keutamaan", entryFocusPh:"Apa yang paling penting?", entryFocusPower:"Prestasi", entryFocusComfort:"Keselesaan", entryFocusPrice:"Nilai", entryFocusLooks:"Reka bentuk", ask:"Tanya pengedar", entryClose:"Tutup", entryNeed:"Pilih jawapan yang tinggal, kemudian teruskan.", entryOnce:"Isi sekali sahaja.", save:"Simpan & teruskan →" },
+    ja: { heroSub:"グローバル・スーパーバイク情報 · USD価格 · ディーラーWhatsApp。", search:"ブランドまたは車種を検索…", browse:"モデルを見る →", filterSuper:"スーパーバイク", launchHint:"15のスーパーバイク発表。紹介、馬力、構成を掲載。", entryNamePh:"例：たろう", entryTitle:"かんたんな質問", entryHint:"ライディングの好みを教えてください。", entryName:"名前（任意）", entryExp:"経験", entryExpPh:"どのくらい乗っていますか？", entryExpNew:"初心者", entryExpMid:"1〜3年", entryExpPlus:"3年以上", entryExpTrack:"サーキット経験", entryUse:"主な用途", entryUsePh:"主に何に使いますか？", entryUseCity:"街乗り", entryUseWeekend:"週末のライド", entryUseTour:"ツーリング", entryUseTrack:"サーキット", entryStyle:"スタイル", entryStylePh:"どのスタイルが好みですか？", entryStyleSuper:"スーパースポーツ", entryStyleNaked:"ネイキッド", entryStyleAdv:"アドベンチャー", entryStyleAny:"どれでも", entryFocus:"重視する点", entryFocusPh:"いちばん大事なことは？", entryFocusPower:"性能", entryFocusComfort:"快適さ", entryFocusPrice:"価格", entryFocusLooks:"デザイン", ask:"販売店に問い合わせ", entryClose:"閉じる", entryNeed:"残りの質問を選んでから続けてください。", entryOnce:"一度だけで、その後はそのまま使えます。", save:"保存して続ける →" },
+    ko: { heroSub:"글로벌 슈퍼바이크 정보 · USD 가격 · 딜러 WhatsApp.", search:"브랜드 또는 모델 검색…", browse:"모델 보기 →", filterSuper:"슈퍼바이크", launchHint:"슈퍼바이크 발표 15건. 소개, 마력, 구성을 담았습니다.", entryNamePh:"예: 민수", entryTitle:"간단한 질문", entryHint:"라이딩 취향을 알려 주세요.", entryName:"이름 (선택)", entryExp:"경험", entryExpPh:"얼마나 오래 타셨나요?", entryExpNew:"초보", entryExpMid:"1–3년", entryExpPlus:"3년 이상", entryExpTrack:"트랙 경험", entryUse:"주요 용도", entryUsePh:"주로 어디에 쓰나요?", entryUseCity:"도심 출퇴근", entryUseWeekend:"주말 라이딩", entryUseTour:"투어링", entryUseTrack:"트랙 데이", entryStyle:"스타일", entryStylePh:"어떤 스타일을 선호하나요?", entryStyleSuper:"슈퍼스포츠", entryStyleNaked:"네이키드", entryStyleAdv:"어드벤처", entryStyleAny:"모두 괜찮음", entryFocus:"우선순위", entryFocusPh:"무엇이 가장 중요한가요?", entryFocusPower:"성능", entryFocusComfort:"편안함", entryFocusPrice:"가격", entryFocusLooks:"디자인", ask:"딜러에게 문의", entryClose:"닫기", entryNeed:"남은 항목을 고른 뒤 계속하세요.", entryOnce:"한 번만 입력하면 이후에는 바로 이용할 수 있습니다.", save:"저장하고 계속 →" }
   };
 
   const UI = {};
@@ -821,7 +838,7 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     const meta = LOCALES.find((l) => l.code === locale);
     const langLabel = document.getElementById("langLabel");
     if (langLabel) langLabel.textContent = meta ? meta.native : locale;
-    document.getElementById("langShort").textContent = meta ? meta.short : locale;
+    document.getElementById("langName").textContent = meta ? meta.native : "English";
     const mm = marketMeta();
     const phone = document.getElementById("dPhone");
     if (phone) phone.placeholder = (mm.dial || "+") + " …";
@@ -878,7 +895,7 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
         const b = document.createElement("button");
         b.type = "button";
         b.className = "lang-item";
-        b.innerHTML = "<span>" + l.native + (locale === l.code ? " ✓" : "") + "</span><span class='code'>" + l.short + "</span>";
+        b.innerHTML = "<span>" + l.native + (locale === l.code ? " ✓" : "") + "</span>";
         b.addEventListener("click", () => {
           locale = l.code;
           langPanel.classList.remove("open");
@@ -1019,6 +1036,37 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     });
   }
 
+  const SPEC_GROUPS = [
+    ["gEngine", ["engine", "displacement", "bore", "compression", "power", "torque", "fuel", "cooling", "exhaust", "gearbox", "clutch", "final"]],
+    ["gChassis", ["frame", "fsus", "rsus", "fbrake", "rbrake", "wheels", "ftire", "rtire"]],
+    ["gSize", ["seat", "weightWet", "weightNoFuel", "weightDry", "tank", "wheelbase", "clearance", "rake", "trail", "size", "economy"]],
+    ["gTech", ["aids", "display", "equipment", "colors", "warranty"]]
+  ];
+  const SPEC_LABELS = {
+    en: { gEngine:"Engine & drivetrain", gChassis:"Chassis, brakes & tires", gSize:"Dimensions & weight", gTech:"Electronics & equipment", engine:"Engine", displacement:"Displacement", bore:"Bore x stroke", compression:"Compression ratio", power:"Max power", torque:"Max torque", fuel:"Fuel system", cooling:"Cooling", exhaust:"Exhaust", gearbox:"Gearbox", clutch:"Clutch", final:"Final drive", frame:"Frame", fsus:"Front suspension", rsus:"Rear suspension", fbrake:"Front brake", rbrake:"Rear brake", wheels:"Wheels", ftire:"Front tire", rtire:"Rear tire", seat:"Seat height", weightWet:"Wet weight", weightNoFuel:"Weight without fuel", weightDry:"Dry weight", tank:"Fuel tank", wheelbase:"Wheelbase", clearance:"Ground clearance", rake:"Rake", trail:"Trail", size:"Length x width x height", economy:"Fuel consumption", aids:"Rider aids", display:"Display", equipment:"Equipment", colors:"Colors", warranty:"Warranty", note:"Figures come from the manufacturers\u2019 published specifications. Power, equipment, colors and warranty can differ by market." },
+    "zh-CN": { gEngine:"发动机与传动", gChassis:"车架、刹车与轮胎", gSize:"尺寸与重量", gTech:"电子系统与配置", engine:"发动机", displacement:"排量", bore:"缸径 x 行程", compression:"压缩比", power:"最大马力", torque:"最大扭矩", fuel:"供油系统", cooling:"冷却方式", exhaust:"排气", gearbox:"变速箱", clutch:"离合器", final:"传动方式", frame:"车架", fsus:"前悬挂", rsus:"后悬挂", fbrake:"前刹车", rbrake:"后刹车", wheels:"轮圈", ftire:"前轮胎", rtire:"后轮胎", seat:"座高", weightWet:"整备重量", weightNoFuel:"重量（不含燃油）", weightDry:"干重", tank:"油箱容量", wheelbase:"轴距", clearance:"离地间隙", rake:"前叉倾角", trail:"拖曳距", size:"长 x 宽 x 高", economy:"油耗", aids:"电子辅助", display:"仪表", equipment:"配置", colors:"颜色", warranty:"保修", note:"数据来自各品牌公布的规格。马力、配置、颜色和保修可能因市场而不同。" },
+    "zh-TW": { gEngine:"引擎與傳動", gChassis:"車架、煞車與輪胎", gSize:"尺寸與重量", gTech:"電子系統與配備", engine:"引擎", displacement:"排氣量", bore:"缸徑 x 行程", compression:"壓縮比", power:"最大馬力", torque:"最大扭力", fuel:"供油系統", cooling:"冷卻方式", exhaust:"排氣", gearbox:"變速箱", clutch:"離合器", final:"傳動方式", frame:"車架", fsus:"前懸吊", rsus:"後懸吊", fbrake:"前煞車", rbrake:"後煞車", wheels:"輪圈", ftire:"前輪胎", rtire:"後輪胎", seat:"座高", weightWet:"濕重", weightNoFuel:"重量（不含燃油）", weightDry:"乾重", tank:"油箱容量", wheelbase:"軸距", clearance:"離地間隙", rake:"前叉傾角", trail:"曳距", size:"長 x 寬 x 高", economy:"油耗", aids:"電子輔助", display:"儀表", equipment:"配備", colors:"顏色", warranty:"保固", note:"數據來自各品牌公布的規格。馬力、配備、顏色與保固可能因市場而不同。" },
+    ms: { gEngine:"Enjin & transmisi", gChassis:"Casis, brek & tayar", gSize:"Dimensi & berat", gTech:"Elektronik & kelengkapan", engine:"Enjin", displacement:"Kapasiti enjin", bore:"Gerek x lejang", compression:"Nisbah mampatan", power:"Kuasa maksimum", torque:"Tork maksimum", fuel:"Sistem bahan api", cooling:"Penyejukan", exhaust:"Ekzos", gearbox:"Kotak gear", clutch:"Klac", final:"Pacuan akhir", frame:"Kerangka", fsus:"Suspensi depan", rsus:"Suspensi belakang", fbrake:"Brek depan", rbrake:"Brek belakang", wheels:"Rim", ftire:"Tayar depan", rtire:"Tayar belakang", seat:"Tinggi tempat duduk", weightWet:"Berat basah", weightNoFuel:"Berat tanpa bahan api", weightDry:"Berat kering", tank:"Tangki minyak", wheelbase:"Jarak roda", clearance:"Kelegaan tanah", rake:"Sudut rake", trail:"Trail", size:"Panjang x lebar x tinggi", economy:"Penggunaan minyak", aids:"Bantuan tunggangan", display:"Paparan", equipment:"Kelengkapan", colors:"Warna", warranty:"Waranti", note:"Angka diambil daripada spesifikasi yang diterbitkan pengeluar. Kuasa, kelengkapan, warna dan waranti mungkin berbeza mengikut pasaran." },
+    ja: { gEngine:"エンジン・駆動系", gChassis:"車体・ブレーキ・タイヤ", gSize:"寸法・重量", gTech:"電子制御・装備", engine:"エンジン", displacement:"排気量", bore:"ボア x ストローク", compression:"圧縮比", power:"最高出力", torque:"最大トルク", fuel:"燃料供給", cooling:"冷却方式", exhaust:"排気系", gearbox:"変速機", clutch:"クラッチ", final:"最終駆動", frame:"フレーム", fsus:"フロントサスペンション", rsus:"リアサスペンション", fbrake:"フロントブレーキ", rbrake:"リアブレーキ", wheels:"ホイール", ftire:"フロントタイヤ", rtire:"リアタイヤ", seat:"シート高", weightWet:"装備重量", weightNoFuel:"重量（燃料なし）", weightDry:"乾燥重量", tank:"燃料タンク", wheelbase:"ホイールベース", clearance:"最低地上高", rake:"キャスター角", trail:"トレール", size:"全長 x 全幅 x 全高", economy:"燃費", aids:"ライダー支援", display:"ディスプレイ", equipment:"装備", colors:"カラー", warranty:"保証", note:"数値はメーカー公表の仕様に基づきます。出力、装備、カラー、保証は市場により異なる場合があります。" },
+    ko: { gEngine:"엔진·구동계", gChassis:"차체·브레이크·타이어", gSize:"크기·무게", gTech:"전자 장비·사양", engine:"엔진", displacement:"배기량", bore:"보어 x 스트로크", compression:"압축비", power:"최고 출력", torque:"최대 토크", fuel:"연료 공급", cooling:"냉각 방식", exhaust:"배기", gearbox:"변속기", clutch:"클러치", final:"최종 구동", frame:"프레임", fsus:"앞 서스펜션", rsus:"뒤 서스펜션", fbrake:"앞 브레이크", rbrake:"뒤 브레이크", wheels:"휠", ftire:"앞 타이어", rtire:"뒤 타이어", seat:"시트 높이", weightWet:"장비 중량", weightNoFuel:"무게(연료 제외)", weightDry:"건조 중량", tank:"연료 탱크", wheelbase:"휠베이스", clearance:"최저 지상고", rake:"캐스터 각", trail:"트레일", size:"길이 x 너비 x 높이", economy:"연비", aids:"라이더 보조", display:"디스플레이", equipment:"장비", colors:"색상", warranty:"보증", note:"수치는 제조사가 공개한 사양을 기준으로 합니다. 출력, 장비, 색상, 보증은 시장에 따라 다를 수 있습니다." }
+  };
+  function specsHtml(c) {
+    const s = SPECS[c.id];
+    if (!s) return "";
+    const L = SPEC_LABELS[locale] || SPEC_LABELS.en;
+    const esc = (v) => String(v).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+    const metric = (v) => String(v || "").split(" (")[0];
+    const weight = s.weightWet ? "weightWet" : "weightNoFuel";
+    const tiles = [["power", s.hp], ["torque", metric(s.torque)], [weight, metric(s[weight])], ["seat", metric(s.seat)]]
+      .filter((x) => x[1])
+      .map((x) => '<div class="spec-tile"><b>' + esc(x[1]) + "</b><span>" + L[x[0]] + "</span></div>").join("");
+    const groups = SPEC_GROUPS.map((g) => {
+      const rows = g[1].filter((k) => s[k]).map((k) => '<tr><th scope="row">' + L[k] + '</th><td dir="auto">' + esc(s[k]) + "</td></tr>").join("");
+      return rows ? '<section class="spec-group"><h3>' + L[g[0]] + '</h3><table class="spec-table">' + rows + "</table></section>" : "";
+    }).join("");
+    return '<div class="spec-tiles">' + tiles + "</div>" + groups + '<p class="spec-note">' + L.note + "</p>";
+  }
+
   let detailBike = null;
   let detailIndex = 0;
   function showDetailPhoto(i) {
@@ -1048,12 +1096,9 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     document.getElementById("detailTier").textContent = c.tier + " · " + c.brand;
     document.getElementById("detailName").textContent = c.name;
     document.getElementById("detailPrice").textContent = priceOf(c);
-    document.getElementById("detailMeta").textContent =
-      (c.engine ? c.engine + " · " : "") +
-      (c.power ? c.power + " · " : "") +
-      (c.color ? "Popular color: " + c.color + " · " : "") +
-      (c.highlights && c.highlights.length ? c.highlights.join(" · ") : "");
+    document.getElementById("detailSpecs").innerHTML = specsHtml(c);
     document.getElementById("detail").classList.add("show"); document.body.classList.add("detail-open");
+    document.querySelector(".detail-box").scrollTop = 0;
   }
   document.getElementById("galPrev").onclick = (e) => { e.stopPropagation(); showDetailPhoto(detailIndex - 1); };
   document.getElementById("galNext").onclick = (e) => { e.stopPropagation(); showDetailPhoto(detailIndex + 1); };
