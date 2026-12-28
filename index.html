@@ -18,8 +18,8 @@ button,input,select,textarea{font:inherit}
 a{color:inherit;text-decoration:none}
 .header{
   position:sticky;top:0;z-index:40;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:8px 10px;
-  padding:12px 68px 10px 14px;backdrop-filter:blur(18px);
-  background:rgba(5,7,10,.78);color:var(--ice);border-bottom:1px solid var(--line);
+  padding:12px 68px 10px 14px;
+  background:rgba(5,7,10,.94);color:var(--ice);border-bottom:1px solid var(--line);
 }
 .header.solid{background:rgba(5,7,10,.94);color:var(--ice);border-bottom:1px solid var(--line)}
 .logo{grid-column:1;grid-row:1;width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#12303a,#071015);color:var(--race);display:grid;place-items:center;font-weight:800;letter-spacing:.04em;border:1px solid rgba(92,225,255,.35)}
@@ -46,7 +46,7 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
 .lang-btn{
   display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid rgba(92,225,255,.35);
   background:rgba(8,14,20,.86);color:var(--ice);padding:6px 10px;border-radius:999px;cursor:pointer;font-size:12px;font-weight:750;
-  min-width:44px;min-height:44px;backdrop-filter:blur(12px)
+  min-width:44px;min-height:44px
 }
 .lang-btn svg{flex:none}
 .lang-btn span{max-width:8.5rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -282,7 +282,7 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     <h1 id="adTitle">New<br /><span>superbikes</span></h1>
     <p class="ad-lead">Real sales photos. Heavy motorcycles ready to view.</p>
     <div class="ad-bike-wrap">
-      <img id="adBike" alt="Ducati Panigale V4" src="images/hero/ducati-panigale-v4.png" />
+      <img id="adBike" alt="Ducati Panigale V4" src="images/hero/ducati-panigale-v4.webp" />
       <p class="ad-bike-name" id="adBikeName">Ducati Panigale V4</p>
     </div>
     <button type="button" class="ad-enter" id="adEnter">Enter</button>
@@ -298,14 +298,14 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
   var name = document.getElementById("adBikeName");
   var enter = document.getElementById("adEnter");
   var shots = [
-    ["images/hero/ducati-panigale-v4.png", "Ducati Panigale V4"],
-    ["images/hero/kawasaki-ninja-h2.png", "Kawasaki Ninja H2"],
-    ["images/hero/kawasaki-ninja-zx-10r.png", "Kawasaki Ninja ZX-10R"],
-    ["images/hero/suzuki-gsx-r1000r.png", "Suzuki GSX-R1000R"],
-    ["images/hero/suzuki-hayabusa.png", "Suzuki Hayabusa"],
-    ["images/hero/ducati-panigale-v4-r.png", "Ducati Panigale V4 R"],
-    ["images/hero/ducati-streetfighter-v4.png", "Ducati Streetfighter V4"],
-    ["images/hero/ktm-990-rc-r.png", "KTM 990 RC R"]
+    ["images/hero/ducati-panigale-v4.webp", "Ducati Panigale V4"],
+    ["images/hero/kawasaki-ninja-h2.webp", "Kawasaki Ninja H2"],
+    ["images/hero/kawasaki-ninja-zx-10r.webp", "Kawasaki Ninja ZX-10R"],
+    ["images/hero/suzuki-gsx-r1000r.webp", "Suzuki GSX-R1000R"],
+    ["images/hero/suzuki-hayabusa.webp", "Suzuki Hayabusa"],
+    ["images/hero/ducati-panigale-v4-r.webp", "Ducati Panigale V4 R"],
+    ["images/hero/ducati-streetfighter-v4.webp", "Ducati Streetfighter V4"],
+    ["images/hero/ktm-990-rc-r.webp", "KTM 990 RC R"]
   ];
   var index = 0;
   function showShot(next) {
@@ -317,22 +317,30 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
   window.addEventListener("pageshow", function (event) {
     if (event.persisted) location.reload();
   });
-  shots.forEach(function (shot) {
-    var pre = new Image();
-    pre.src = shot[0];
-  });
-  window.setInterval(function () {
-    showShot((index + 1) % shots.length);
-  }, 2200);
   if (document.body.classList.contains("safari-hold")) {
     gate.classList.remove("show");
     return;
   }
+  var ready = null;
+  function loadNext() {
+    var i = (index + 1) % shots.length;
+    var pre = new Image();
+    pre.onload = function () { ready = i; };
+    pre.src = shots[i][0];
+  }
+  if (img.complete) loadNext(); else img.addEventListener("load", loadNext, { once: true });
+  var slides = window.setInterval(function () {
+    if (ready === null) return;
+    showShot(ready);
+    ready = null;
+    loadNext();
+  }, 2200);
   enter.addEventListener("click", function () {
     if (gate.classList.contains("waiting")) return;
     gate.classList.add("waiting");
     enter.disabled = true;
     window.setTimeout(function () {
+      window.clearInterval(slides);
       gate.classList.remove("show");
       gate.classList.add("done");
       document.body.classList.remove("ad-open");
@@ -368,7 +376,7 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
 
 <main>
   <section class="hero" id="view-models">
-    <img id="heroImg" class="on" alt="Ducati Panigale V4" src="images/hero/ducati-panigale-v4.png" />
+    <img id="heroImg" class="on" alt="Ducati Panigale V4" src="images/hero/ducati-panigale-v4.webp" />
     <img id="heroImgB" alt="" />
     <p class="hero-name" id="heroName">Ducati Panigale V4</p>
     <div class="veil"></div>
@@ -545,14 +553,13 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
 
 <script>
 (async function () {
-  const [LOCALES, UI_BASE, MARKETS, SAFARI_UI, BIKES_RAW, LAUNCHES, SPECS] = await Promise.all([
+  const [LOCALES, UI_BASE, MARKETS, SAFARI_UI, BIKES_RAW, LAUNCHES] = await Promise.all([
     fetch("data/locales.json").then((r) => r.json()),
     fetch("data/ui.json").then((r) => r.json()),
     fetch("data/markets.json").then((r) => r.json()),
     fetch("data/safari_ui.json").then((r) => r.json()),
     fetch("data/bikes.json").then((r) => r.json()),
     fetch("data/launches.json").then((r) => r.json()),
-    fetch("data/specs.json").then((r) => r.json()).catch(() => ({})),
   ]);
 
   const MOTOR = {
@@ -580,10 +587,11 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
         const ctx = canvas.getContext("2d", { willReadFrequently: true });
         ctx.drawImage(img, 0, 0, 16, 16);
         const spots = [[0, 0], [15, 0], [0, 15], [15, 15], [8, 0], [8, 15]];
+        const px = ctx.getImageData(0, 0, 16, 16).data;
         let white = 0;
         spots.forEach((spot) => {
-          const px = ctx.getImageData(spot[0], spot[1], 1, 1).data;
-          if (px[3] > 220 && px[0] > 232 && px[1] > 232 && px[2] > 232) white += 1;
+          const o = (spot[1] * 16 + spot[0]) * 4;
+          if (px[o + 3] > 220 && px[o] > 232 && px[o + 1] > 232 && px[o + 2] > 232) white += 1;
         });
         img.classList.toggle("blend-white", white >= 4);
         img.dataset.stage = "1";
@@ -607,7 +615,8 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
 
   const BIKES = BIKES_RAW.map((b) => {
     const photos = photosOf(b);
-    return Object.assign({}, b, { photos: photos, img: photos[0] });
+    const web = photos.map((src) => src.replace(/^images\//, "images/web/").replace(/\.[a-z]+$/i, ""));
+    return Object.assign({}, b, { photos: web.map((s) => s + ".webp"), thumbs: web.map((s) => s + "-s.webp"), img: web[0] + "-s.webp" });
   });
 
   const KEY_DONE = "motorsport.full.entry.v3";
@@ -915,7 +924,7 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     const p = priceOf(c);
     return (
       '<article class="card" data-id="' + c.id + '" data-tier="' + c.tier + '" data-market="' + c.market + '">' +
-      '<div class="card-media"><img src="' + c.img + '" alt="' + c.name + '" loading="lazy" onerror="this.style.opacity=.25" /><span class="shot-count">' + c.photos.length + ' photos</span></div>' +
+      '<div class="card-media"><img src="' + c.img + '" alt="' + c.name + '" loading="lazy" decoding="async" onerror="this.style.opacity=.25" /><span class="shot-count">' + c.photos.length + ' photos</span></div>' +
       '<div class="card-body">' +
       '<span class="pill">' + c.tier + " · " + c.brand + "</span>" +
       "<h3>" + c.name + "</h3>" +
@@ -931,8 +940,8 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     if (pool.length < 2) return;
     const a = pool[0], b = pool[1];
     document.getElementById("adStrip").innerHTML =
-      '<article class="ad-main" data-open="' + a.id + '"><img src="' + a.img + '" alt="' + a.name + '" /><div class="ad-copy"><div class="kicker">Launch ad · Superbike</div><h3>' + a.name + '</h3><p>' + priceOf(a) + " · " + a.highlights[0] + "</p></div></article>" +
-      '<article class="ad-side" data-open="' + b.id + '"><img src="' + b.img + '" alt="' + b.name + '" /><div class="ad-copy"><div class="kicker">Featured drop</div><h3>' + b.name + '</h3><p>' + priceOf(b) + "</p></div></article>";
+      '<article class="ad-main" data-open="' + a.id + '"><img src="' + a.photos[0] + '" alt="' + a.name + '" loading="lazy" decoding="async" /><div class="ad-copy"><div class="kicker">Launch ad · Superbike</div><h3>' + a.name + '</h3><p>' + priceOf(a) + " · " + a.highlights[0] + "</p></div></article>" +
+      '<article class="ad-side" data-open="' + b.id + '"><img src="' + b.photos[0] + '" alt="' + b.name + '" loading="lazy" decoding="async" /><div class="ad-copy"><div class="kicker">Featured drop</div><h3>' + b.name + '</h3><p>' + priceOf(b) + "</p></div></article>";
   }
 
   let openLaunch = "";
@@ -954,7 +963,7 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
         root.innerHTML =
           '<article class="launch-article">' +
           '<button type="button" class="ghost" id="launchBack">' + (labels.back || "All launches") + "</button>" +
-          '<span class="launch-shot"><img class="launch-hero" src="' + bike.img + '" alt="' + bike.name + '" /></span>' +
+          '<span class="launch-shot"><img class="launch-hero" src="' + bike.photos[0] + '" alt="' + bike.name + '" /></span>' +
           "<h3>" + copy.title + "</h3>" +
           '<p class="kicker">' + copy.kicker + "</p>" +
           paragraphs +
@@ -973,7 +982,7 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
       const bike = BIKES.find((entry) => entry.id === item.bikeId);
       const copy = launchCopy(item);
       return '<button type="button" class="launch-btn" data-launch="' + item.id + '">' +
-        '<span class="launch-shot"><img src="' + (bike ? bike.img : "") + '" alt="" /></span>' +
+        '<span class="launch-shot"><img src="' + (bike ? bike.img : "") + '" alt="" loading="lazy" decoding="async" /></span>' +
         "<span><strong>" + copy.title + "</strong><em>" + copy.kicker + "</em></span></button>";
     }).join("") + "</div>";
     root.querySelectorAll("[data-launch]").forEach((btn) => {
@@ -1042,6 +1051,11 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     ja: { gEngine:"エンジン・駆動系", gChassis:"車体・ブレーキ・タイヤ", gSize:"寸法・重量", gTech:"電子制御・装備", engine:"エンジン", displacement:"排気量", bore:"ボア x ストローク", compression:"圧縮比", power:"最高出力", torque:"最大トルク", fuel:"燃料供給", cooling:"冷却方式", exhaust:"排気系", gearbox:"変速機", clutch:"クラッチ", final:"最終駆動", frame:"フレーム", fsus:"フロントサスペンション", rsus:"リアサスペンション", fbrake:"フロントブレーキ", rbrake:"リアブレーキ", wheels:"ホイール", ftire:"フロントタイヤ", rtire:"リアタイヤ", seat:"シート高", weightWet:"装備重量", weightNoFuel:"重量（燃料なし）", weightDry:"乾燥重量", tank:"燃料タンク", wheelbase:"ホイールベース", clearance:"最低地上高", rake:"キャスター角", trail:"トレール", size:"全長 x 全幅 x 全高", economy:"燃費", aids:"ライダー支援", display:"ディスプレイ", equipment:"装備", colors:"カラー", warranty:"保証", note:"数値はメーカー公表の仕様に基づきます。出力、装備、カラー、保証は市場により異なる場合があります。" },
     ko: { gEngine:"엔진·구동계", gChassis:"차체·브레이크·타이어", gSize:"크기·무게", gTech:"전자 장비·사양", engine:"엔진", displacement:"배기량", bore:"보어 x 스트로크", compression:"압축비", power:"최고 출력", torque:"최대 토크", fuel:"연료 공급", cooling:"냉각 방식", exhaust:"배기", gearbox:"변속기", clutch:"클러치", final:"최종 구동", frame:"프레임", fsus:"앞 서스펜션", rsus:"뒤 서스펜션", fbrake:"앞 브레이크", rbrake:"뒤 브레이크", wheels:"휠", ftire:"앞 타이어", rtire:"뒤 타이어", seat:"시트 높이", weightWet:"장비 중량", weightNoFuel:"무게(연료 제외)", weightDry:"건조 중량", tank:"연료 탱크", wheelbase:"휠베이스", clearance:"최저 지상고", rake:"캐스터 각", trail:"트레일", size:"길이 x 너비 x 높이", economy:"연비", aids:"라이더 보조", display:"디스플레이", equipment:"장비", colors:"색상", warranty:"보증", note:"수치는 제조사가 공개한 사양을 기준으로 합니다. 출력, 장비, 색상, 보증은 시장에 따라 다를 수 있습니다." }
   };
+  let SPECS = {};
+  fetch("data/specs.json").then((r) => r.json()).then((data) => {
+    SPECS = data;
+    if (detailBike) document.getElementById("detailSpecs").innerHTML = specsHtml(detailBike);
+  }).catch(() => {});
   function specsHtml(c) {
     const s = SPECS[c.id];
     if (!s) return "";
@@ -1066,10 +1080,17 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     const photos = detailBike.photos;
     detailIndex = (i + photos.length) % photos.length;
     const detailImg = document.getElementById("detailImg");
+    const paint = (src) => {
+      delete detailImg.dataset.stage;
+      detailImg.src = src;
+      stagePhoto(detailImg);
+    };
+    const large = photos[detailIndex];
     detailImg.classList.remove("blend-white");
-    delete detailImg.dataset.stage;
-    detailImg.src = photos[detailIndex];
-    stagePhoto(detailImg);
+    paint(detailBike.thumbs[detailIndex]);
+    const pre = new Image();
+    pre.onload = () => { if (detailBike && detailBike.photos[detailIndex] === large) paint(large); };
+    pre.src = large;
     document.querySelectorAll("#detailThumbs img").forEach((img, idx) => img.classList.toggle("on", idx === detailIndex));
   }
   function openDetail(id) {
@@ -1077,7 +1098,7 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     if (!c) return;
     detailBike = c;
     detailIndex = 0;
-    document.getElementById("detailThumbs").innerHTML = c.photos.map((src, i) =>
+    document.getElementById("detailThumbs").innerHTML = c.thumbs.map((src, i) =>
       '<img src="' + src + '" alt="' + c.name + " photo " + (i + 1) + '" data-idx="' + i + '" />'
     ).join("");
     document.querySelectorAll("#detailThumbs img").forEach((img) => {
@@ -1249,7 +1270,12 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
   if (eClose) eClose.addEventListener("click", closeEntry);
   if (eCloseX) eCloseX.addEventListener("click", closeEntry);
 
+  try {
+    const saved = localStorage.getItem(KEY_GEO);
+    if (saved && UI[saved]) locale = saved;
+  } catch (_) {}
   applyI18n();
+  renderLangList();
   renderCars();
 
   const safariBlocked = bootSafariGate();
@@ -1269,13 +1295,14 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
   });
 
   detectGeoFromIp().then((geo) => {
+    const changed = locale !== geo.locale;
     locale = geo.locale;
     marketId = geo.marketId;
     applyI18n();
-    applySafariI18n();
-    renderLangList();
-    renderFinanceOptions();
-    renderCars();
+    if (changed) {
+      renderLangList();
+      renderCars();
+    }
     console.info("[Motorsport geo]", geo.country || "unknown", "→ locale", locale, "→ market", marketId, safariBlocked ? "· safari-gate" : "· iphone-safari", geo.fromGeo ? "(ip)" : "(fallback)");
   });
 
@@ -1283,8 +1310,8 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
   const heroPool = heroIds.map((id) => BIKES.find((c) => c.id === id)).filter(Boolean);
   const heroShots = heroPool.map((bike) => ({
     name: bike.name,
-    src: "images/hero/" + bike.id + ".png",
-    fallback: bike.img
+    src: "images/hero/" + bike.id + ".webp",
+    fallback: bike.photos[0]
   }));
   const heroFrontStart = document.getElementById("heroImg");
   const heroBackStart = document.getElementById("heroImgB");
@@ -1328,17 +1355,13 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     }
     heroBusy = false;
   }
-  heroShots.forEach((shot) => {
-    const pre = new Image();
-    pre.src = shot.src;
-  });
   if (heroShots.length) {
     heroFrontStart.alt = heroShots[0].name;
     document.getElementById("heroName").textContent = heroShots[0].name;
   }
   if (heroShots.length > 1) {
     setInterval(() => {
-      if (heroBusy || document.hidden) return;
+      if (heroBusy || document.hidden || /ad-open|safari-hold|detail-open/.test(document.body.className)) return;
       showHero((hi + 1) % heroShots.length);
     }, 3000);
   }
