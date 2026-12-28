@@ -197,6 +197,17 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
 .ads{
   display:grid;grid-template-columns:1.4fr .8fr;gap:12px;margin:0 0 16px
 }
+.world-ad{grid-column:1 / -1;position:relative;overflow:hidden;display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:12px;padding:22px 20px;border-radius:14px;color:#04202a;background:radial-gradient(circle at 78% 40%,#ffffff 0%,#b9f7ff 34%,#3ad7f2 100%)}
+#dealerAd{margin-bottom:18px}
+.panel{scroll-margin-top:108px}
+.world-globe{position:absolute;right:-30px;top:50%;width:330px;height:330px;transform:translateY(-50%);color:rgba(6,72,92,.3)}
+.world-copy{position:relative}
+.world-ad .world-kicker{margin:0;font-size:11px;font-weight:800;letter-spacing:.1em;color:#06485c}
+.world-ad h3{margin:6px 0 8px;font-size:clamp(1.35rem,4.6vw,2rem);line-height:1.12;letter-spacing:-.02em}
+.world-ad p{margin:0;font-size:14px;line-height:1.5;color:#06384a}
+.world-ad button{margin-top:14px;border:0;border-radius:10px;padding:12px 18px;min-height:44px;background:#04202a;color:#fff;font-weight:800;cursor:pointer}
+.world-ad img{position:relative;width:100%;max-height:220px;object-fit:contain}
+.field .need{border-color:#ff8a7a}
 .ad-main,.ad-side{
   position:relative;overflow:hidden;border-radius:14px;min-height:190px;background:var(--stage);color:#fff;cursor:pointer;border:1px solid var(--line)
 }
@@ -245,6 +256,8 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
   .brand-sub{display:none}
   #marketLabel,#langLabel{display:none}
   .lang-corner{top:6px}
+  .world-ad{grid-template-columns:1fr;padding:20px 18px 14px}
+  .world-globe{top:auto;bottom:-70px;right:-50px;transform:none}
   .spec-tiles{grid-template-columns:1fr 1fr}
   .nav a,.nav button{padding:6px 8px;font-size:11px;white-space:nowrap}
   .search{flex-direction:column}
@@ -417,40 +430,38 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
 
     <section class="panel" id="view-finance">
       <h2 data-i18n="finance">Finance</h2>
-      <p>Estimate monthly payment (demo).</p>
-      <div class="field"><label>Motorcycle</label><select id="finCar"></select></div>
-      <div class="field"><label>Down payment %</label><input id="finDown" type="number" value="20" /></div>
-      <div class="field"><label>Term (months)</label><input id="finTerm" type="number" value="48" /></div>
-      <button class="btn-main" type="button" id="finCalc">Estimate</button>
+      <p data-i18n="finHint">Estimated monthly payment, before interest and fees.</p>
+      <div class="field"><label for="finCar" data-i18n="finBike">Motorcycle</label><select id="finCar"></select></div>
+      <div class="field"><label for="finDown" data-i18n="finDown">Down payment %</label><input id="finDown" type="number" value="20" /></div>
+      <div class="field"><label for="finTerm" data-i18n="finTerm">Term (months)</label><input id="finTerm" type="number" value="48" /></div>
+      <button class="btn-main" type="button" id="finCalc" data-i18n="finCalc">Estimate</button>
       <p id="finOut" style="margin-top:12px;font-weight:800"></p>
     </section>
 
-    <section class="panel" id="view-tradein">
-      <h2 data-i18n="tradein">Trade-in</h2>
-      <div class="field"><label>Brand</label><input id="tBrand" placeholder="Yamaha" /></div>
-      <div class="field"><label>Model</label><input id="tModel" placeholder="YZF-R1" /></div>
-      <div class="field"><label>Year</label><input id="tYear" placeholder="2020" /></div>
-      <button class="btn-main" type="button" id="tradeBtn">Get estimate</button>
-    </section>
-
     <section class="panel" id="view-dealers">
-      <h2 data-i18n="dealers">Dealers</h2>
-      <p>Leave details — we help ask the local dealer (demo).</p>
-      <div class="field"><label>Name</label><input id="dName" placeholder="e.g. Amir" /></div>
-      <div class="field"><label>WhatsApp</label><input id="dPhone" placeholder="+1…" /></div>
-      <div class="field"><label>Question</label><textarea id="dQ" rows="3" placeholder="Your question"></textarea></div>
-      <button class="btn-main" type="button" id="dSend">Send</button>
+      <div id="dealerAd"></div>
+      <h2 data-i18n="askTitle">Ask about a motorcycle</h2>
+      <p id="dealerHint" data-i18n="askHint">Send your question and we will reply on WhatsApp.</p>
+      <div id="dealerForm">
+        <div class="field"><label for="dName" data-i18n="fName">Name</label><input id="dName" autocomplete="name" data-i18n-ph="entryNamePh" placeholder="e.g. Alex" /></div>
+        <div class="field"><label for="dPhone">WhatsApp</label><input id="dPhone" type="tel" autocomplete="tel" placeholder="+1…" /></div>
+        <div class="field"><label for="dQ" data-i18n="fQuestion">Question</label><textarea id="dQ" rows="3" data-i18n-ph="fQuestionPh" placeholder="Which motorcycle, and what would you like to know?"></textarea></div>
+        <button class="btn-main" type="button" id="dSend" data-i18n="fSend">Send on WhatsApp</button>
+      </div>
     </section>
 
     <section class="panel" id="view-subscribe">
       <h2 data-i18n="subscribe">Subscribe updates</h2>
-      <div class="field"><label>Email</label><input id="subEmail" type="email" placeholder="name@company.com" /></div>
-      <button class="btn-main" type="button" id="subBtn">Subscribe</button>
+      <p id="subHint" data-i18n="subHint">Get new models and launches on WhatsApp.</p>
+      <div id="subForm">
+        <div class="field"><label for="subEmail">Email</label><input id="subEmail" type="email" autocomplete="email" placeholder="name@company.com" /></div>
+        <button class="btn-main" type="button" id="subBtn" data-i18n="fSend">Send on WhatsApp</button>
+      </div>
     </section>
   </div>
 </main>
 
-<footer class="footer">Motorsport Full Platform Sample · 71 heavy motorcycles · 36 languages · USD pricing</footer>
+<footer class="footer">Motorsport · 71 heavy motorcycles · 36 languages · USD pricing</footer>
 
 <div class="safari-gate" id="safariGate" role="alertdialog" aria-modal="true" aria-labelledby="safariTitle">
   <div class="safari-bg" aria-hidden="true">
@@ -571,9 +582,20 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     ko: { heroSub:"글로벌 슈퍼바이크 정보 · USD 가격 · 딜러 WhatsApp.", search:"브랜드 또는 모델 검색…", browse:"모델 보기 →", filterSuper:"슈퍼바이크", launchHint:"슈퍼바이크 발표 15건. 소개, 마력, 구성을 담았습니다.", entryNamePh:"예: 민수", entryTitle:"간단한 질문", entryHint:"라이딩 취향을 알려 주세요.", entryName:"이름 (선택)", entryExp:"경험", entryExpPh:"얼마나 오래 타셨나요?", entryExpNew:"초보", entryExpMid:"1–3년", entryExpPlus:"3년 이상", entryExpTrack:"트랙 경험", entryUse:"주요 용도", entryUsePh:"주로 어디에 쓰나요?", entryUseCity:"도심 출퇴근", entryUseWeekend:"주말 라이딩", entryUseTour:"투어링", entryUseTrack:"트랙 데이", entryStyle:"스타일", entryStylePh:"어떤 스타일을 선호하나요?", entryStyleSuper:"슈퍼스포츠", entryStyleNaked:"네이키드", entryStyleAdv:"어드벤처", entryStyleAny:"모두 괜찮음", entryFocus:"우선순위", entryFocusPh:"무엇이 가장 중요한가요?", entryFocusPower:"성능", entryFocusComfort:"편안함", entryFocusPrice:"가격", entryFocusLooks:"디자인", ask:"딜러에게 문의", entryClose:"닫기", entryNeed:"남은 항목을 고른 뒤 계속하세요.", entryOnce:"한 번만 입력하면 이후에는 바로 이용할 수 있습니다.", save:"저장하고 계속 →" }
   };
 
+  // Enquiries open in WhatsApp to this number: digits only, with country code. Empty = form hidden.
+  const WHATSAPP = "";
+  const ENQUIRY = {
+    en: { worldKicker:"Motorsport worldwide", worldTitle:"Superbikes for riders everywhere", worldText:"71 models from 5 brands, in 36 languages, all priced in USD.", worldOpen:"Enquiries welcome from every country.", worldAsk:"Ask now", worldBrowse:"Browse superbikes", askTitle:"Ask about a motorcycle", askHint:"Send your question and we will reply on WhatsApp.", askSoon:"Enquiries open soon.", subHint:"Get new models and launches on WhatsApp.", fName:"Name", fQuestion:"Question", fQuestionPh:"Which motorcycle, and what would you like to know?", fSend:"Send on WhatsApp", fNeed:"Please fill in this field", fInterested:"Interested in", finHint:"Estimated monthly payment, before interest and fees.", finBike:"Motorcycle", finDown:"Down payment %", finTerm:"Term (months)", finCalc:"Estimate" },
+    "zh-CN": { worldKicker:"Motorsport 全球", worldTitle:"面向全球车友的超级摩托", worldText:"5 大品牌、71 款车型、36 种语言，全部以美金标价。", worldOpen:"欢迎各国车友询问。", worldAsk:"立即询问", worldBrowse:"浏览超级摩托", askTitle:"咨询车款", askHint:"发送你的问题，我们会在 WhatsApp 回复你。", askSoon:"询问即将开放。", subHint:"通过 WhatsApp 接收新车和发布会消息。", fName:"姓名", fQuestion:"问题", fQuestionPh:"想了解哪款车？想问什么？", fSend:"用 WhatsApp 发送", fNeed:"请填写这一栏", fInterested:"我想了解", finHint:"预计每月供款，未计利息和费用。", finBike:"车款", finDown:"首付 %", finTerm:"期数（月）", finCalc:"计算" },
+    "zh-TW": { worldKicker:"Motorsport 全球", worldTitle:"面向全球車友的超級摩托", worldText:"5 大品牌、71 款車型、36 種語言，全部以美金標價。", worldOpen:"歡迎各國車友詢問。", worldAsk:"立即詢問", worldBrowse:"瀏覽超級摩托", askTitle:"諮詢車款", askHint:"傳送你的問題，我們會在 WhatsApp 回覆你。", askSoon:"詢問即將開放。", subHint:"透過 WhatsApp 接收新車與發表會消息。", fName:"姓名", fQuestion:"問題", fQuestionPh:"想了解哪款車？想問什麼？", fSend:"用 WhatsApp 傳送", fNeed:"請填寫這一欄", fInterested:"我想了解", finHint:"預計每月付款，未計利息與費用。", finBike:"車款", finDown:"頭期款 %", finTerm:"期數（月）", finCalc:"計算" },
+    ms: { worldKicker:"Motorsport seluruh dunia", worldTitle:"Superbike untuk penunggang di seluruh dunia", worldText:"71 model daripada 5 jenama, dalam 36 bahasa, semua harga dalam USD.", worldOpen:"Pertanyaan dari semua negara dialu-alukan.", worldAsk:"Tanya sekarang", worldBrowse:"Lihat superbike", askTitle:"Tanya tentang motosikal", askHint:"Hantar soalan anda dan kami akan balas di WhatsApp.", askSoon:"Pertanyaan akan dibuka tidak lama lagi.", subHint:"Terima berita model baharu dan pelancaran di WhatsApp.", fName:"Nama", fQuestion:"Soalan", fQuestionPh:"Motosikal mana, dan apa yang anda ingin tahu?", fSend:"Hantar di WhatsApp", fNeed:"Sila isi ruangan ini", fInterested:"Saya berminat dengan", finHint:"Anggaran bayaran bulanan, sebelum faedah dan caj.", finBike:"Motosikal", finDown:"Bayaran pendahuluan %", finTerm:"Tempoh (bulan)", finCalc:"Kira" },
+    ja: { worldKicker:"Motorsport ワールドワイド", worldTitle:"世界中のライダーにスーパーバイクを", worldText:"5ブランド71車種、36言語対応、価格はすべて米ドル表示。", worldOpen:"どの国からのお問い合わせも歓迎します。", worldAsk:"問い合わせる", worldBrowse:"スーパーバイクを見る", askTitle:"車種について問い合わせる", askHint:"ご質問をお送りください。WhatsAppで返信します。", askSoon:"お問い合わせは近日受付開始です。", subHint:"新型車と発表のお知らせをWhatsAppで受け取れます。", fName:"お名前", fQuestion:"ご質問", fQuestionPh:"どの車種について、何を知りたいですか？", fSend:"WhatsAppで送信", fNeed:"この項目を入力してください", fInterested:"興味のある車種：", finHint:"毎月のお支払い目安（利息・手数料を除く）。", finBike:"車種", finDown:"頭金 %", finTerm:"期間（月）", finCalc:"計算する" },
+    ko: { worldKicker:"Motorsport 월드와이드", worldTitle:"전 세계 라이더를 위한 슈퍼바이크", worldText:"5개 브랜드 71개 모델, 36개 언어, 모든 가격은 USD로 표시됩니다.", worldOpen:"모든 국가의 문의를 환영합니다.", worldAsk:"지금 문의", worldBrowse:"슈퍼바이크 보기", askTitle:"모델 문의", askHint:"질문을 보내 주시면 WhatsApp으로 답변드립니다.", askSoon:"문의 접수가 곧 시작됩니다.", subHint:"신모델과 발표 소식을 WhatsApp으로 받아 보세요.", fName:"이름", fQuestion:"질문", fQuestionPh:"어떤 모델이 궁금하신가요?", fSend:"WhatsApp으로 보내기", fNeed:"이 항목을 입력해 주세요", fInterested:"관심 모델:", finHint:"예상 월 납입금(이자 및 수수료 제외).", finBike:"모델", finDown:"선수금 %", finTerm:"기간(개월)", finCalc:"계산" }
+  };
+
   const UI = {};
   Object.keys(UI_BASE).forEach((code) => {
-    UI[code] = Object.assign({}, UI_BASE[code], MOTOR[code] || MOTOR.en);
+    UI[code] = Object.assign({}, UI_BASE[code], MOTOR[code] || MOTOR.en, ENQUIRY[code] || ENQUIRY.en);
     if (!MOTOR[code]) UI[code].filterSuper = UI[code].filterSuper === "Supercar" ? "Superbike" : (UI[code].filterSuper || "Superbike");
   });
 
@@ -935,11 +957,27 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     );
   }
 
+  function worldAdHtml(withButton) {
+    const u = ui();
+    return '<section class="world-ad">' +
+      '<svg class="world-globe" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="100" cy="100" r="96"/><ellipse cx="100" cy="100" rx="62" ry="96"/><ellipse cx="100" cy="100" rx="24" ry="96"/><path d="M4 100h192M17 52h166M17 148h166M46 20h108M46 180h108"/></svg>' +
+      '<div class="world-copy"><p class="world-kicker">' + u.worldKicker + "</p><h3>" + u.worldTitle + "</h3><p>" + u.worldText + (WHATSAPP ? " " + u.worldOpen : "") + "</p>" +
+      (withButton ? '<button type="button" data-world="' + (WHATSAPP ? "ask" : "browse") + '">' + (WHATSAPP ? u.worldAsk : u.worldBrowse) + "</button>" : "") +
+      '</div><img src="images/hero/suzuki-hayabusa.webp" alt="Suzuki Hayabusa" loading="lazy" decoding="async" /></section>';
+  }
+  document.getElementById("adStrip").addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-world]");
+    if (!btn) return;
+    if (btn.getAttribute("data-world") === "ask") showView("dealers");
+    else document.getElementById("cars").scrollIntoView({ behavior: "smooth" });
+  });
+
   function renderAds() {
     const pool = BIKES.filter((c) => c.tier === "superbike").slice(0, 8);
     if (pool.length < 2) return;
     const a = pool[0], b = pool[1];
-    document.getElementById("adStrip").innerHTML =
+    document.getElementById("dealerAd").innerHTML = worldAdHtml(false);
+    document.getElementById("adStrip").innerHTML = worldAdHtml(true) +
       '<article class="ad-main" data-open="' + a.id + '"><img src="' + a.photos[0] + '" alt="' + a.name + '" loading="lazy" decoding="async" /><div class="ad-copy"><div class="kicker">Launch ad · Superbike</div><h3>' + a.name + '</h3><p>' + priceOf(a) + " · " + a.highlights[0] + "</p></div></article>" +
       '<article class="ad-side" data-open="' + b.id + '"><img src="' + b.photos[0] + '" alt="' + b.name + '" loading="lazy" decoding="async" /><div class="ad-copy"><div class="kicker">Featured drop</div><h3>' + b.name + '</h3><p>' + priceOf(b) + "</p></div></article>";
   }
@@ -1023,7 +1061,7 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
       b.onclick = (e) => {
         e.stopPropagation();
         showView("dealers");
-        document.getElementById("dQ").value = "Interested in " + b.getAttribute("data-ask");
+        document.getElementById("dQ").value = ui().fInterested + " " + b.getAttribute("data-ask");
       };
     });
     document.querySelectorAll("[data-open]").forEach((b) => {
@@ -1124,7 +1162,7 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     closeDetail();
     if (detailBike) {
       showView("dealers");
-      document.getElementById("dQ").value = "Interested in " + detailBike.name;
+      document.getElementById("dQ").value = ui().fInterested + " " + detailBike.name;
     }
   };
 
@@ -1211,11 +1249,34 @@ body.safari-hold #safariGate{display:flex;visibility:visible!important}
     const financed = c ? c.usd * (1 - down) : 0;
     const monthly = term ? Math.round(financed / term) : 0;
     document.getElementById("finOut").textContent =
-      (c ? c.name + " · " + priceOf(c) : "") + " · demo " + Math.round(down * 100) + "% down / " + term + " mo · about " + formatUsd(monthly) + " USD / mo";
+      (c ? c.name + " · " + priceOf(c) : "") + " · " + Math.round(down * 100) + "% down / " + term + " mo · about " + formatUsd(monthly) + " USD / mo";
   });
-  document.getElementById("tradeBtn").addEventListener("click", () => toast("Trade-in estimate recorded (demo)"));
-  document.getElementById("dSend").addEventListener("click", () => toast("Dealer enquiry sent (demo)"));
-  document.getElementById("subBtn").addEventListener("click", () => toast("Subscribed (demo)"));
+  function openWhatsApp(lines) {
+    const url = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(lines.filter(Boolean).join("\n"));
+    if (!window.open(url, "_blank")) location.href = url;
+  }
+  function needField(el) {
+    const empty = !el.value.trim();
+    el.classList.toggle("need", empty);
+    if (empty) { el.focus(); toast(ui().fNeed); }
+    return empty;
+  }
+  if (!WHATSAPP) {
+    [["dealerForm", "dealerHint"], ["subForm", "subHint"]].forEach((x) => {
+      document.getElementById(x[0]).hidden = true;
+      document.getElementById(x[1]).setAttribute("data-i18n", "askSoon");
+    });
+  }
+  document.getElementById("dSend").addEventListener("click", () => {
+    const name = document.getElementById("dName"), phone = document.getElementById("dPhone"), q = document.getElementById("dQ");
+    if (needField(name) || needField(q)) return;
+    openWhatsApp(["Motorsport", ui().fName + ": " + name.value.trim(), phone.value.trim() && "WhatsApp: " + phone.value.trim(), q.value.trim()]);
+  });
+  document.getElementById("subBtn").addEventListener("click", () => {
+    const mail = document.getElementById("subEmail");
+    if (needField(mail)) return;
+    openWhatsApp(["Motorsport · " + (ui().subscribe || "Subscribe"), "Email: " + mail.value.trim()]);
+  });
 
   const entry = document.getElementById("entryOverlay");
   const eExp = document.getElementById("eExp");
